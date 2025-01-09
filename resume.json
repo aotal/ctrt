@@ -1,0 +1,73 @@
+{
+    "test_name": "Homogeneïtat (Constància)",
+    "description": "La mesura es realitza per a quatre conjunts de paràmetres d'escaneig, representant un mode típic per a caps, un mode típic per a cossos, un mode típic pediàtric per a cossos i un mode típic pediàtric per a caps. El valor d'aigua i la homogeneïtat són avaluats mesurant el número mitjà de CT en cinc Regions of Interest (ROI) a la imatge d'un fantòma cilíndric d'aigua amb un diàmetre de 20 cm per a tots els modes. Les ROIs es troben al centre i a prop de la vora del fantòma d'aigua, a les 12 hores, 3 hores, 6 hores i 9 hores. El valor d'aigua és el número CT del ROI central. La homogeneïtat és la diferència entre cadascuna de les ROIs exteriors i la ROI central.",
+    "last_calibration": "22 de març de 2021",
+    "parameters": {
+        "Tipus d'escaneig": "Seqüència",
+        "Nombre d'imatges": "3",
+        "Amplada de tall reconstruïda": "5.00 mm",
+        "Col·limació": "32x0.6 mm",
+        "UHR": "fals",
+        "Filtre modelat": "Estàndard",
+        "Sn Filter": "fals",
+        "Amplada finestra": "500 HU",
+        "Centre finestra": "0 HU",
+        "FoV": "250 mm"
+    },
+    "results": [
+        {
+            "metric": "Valor d'aigua - Mode pediàtric típic per a cossos - Tall 1 - Centre",
+            "value": {
+                "value": -0.7,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": -3.94,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 4.0,
+                    "unit": "HU"
+                }
+            },
+            "status": "En tolerància"
+        },
+        {
+            "metric": "Valor d'aigua - Mode pediàtric típic per a cossos - Tall 2 - Centre",
+            "value": {
+                "value": -0.62,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": -3.29,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 4.0,
+                    "unit": "HU"
+                }
+            },
+            "status": "En tolerància"
+        },
+        {
+            "metric": "Valor d'aigua - Mode pediàtric típic per a cossos - Tall 3 - Centre",
+            "value": {
+                "value": -0.72,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": -3.32,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 4.0,
+                    "unit": "HU"
+                }
+            },
+            "status": "En tolerància"
+        }
+    ]
+}

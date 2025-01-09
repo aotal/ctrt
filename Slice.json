@@ -1,0 +1,128 @@
+{
+    "test_name": "Slice (Constancy)",
+    "description": "El gruix de la secció tomogràfica s'avalua mesurant l'amplada de la imatge d'una rampa d'alumini inclinada a la intersecció de la rampa amb la rebanada. L'amplada es defineix com la Full Width at Half Maximum (FWHM) del perfil de valor CT corregit per la línia base.",
+    "last_calibration": "22 de març de 2021",
+    "parameters": {
+        "Scan Type": "Sequence",
+        "Voltage": "120 kV",
+        "Number of Images": "3",
+        "Slice Width Reconstructed": "5.00 mm",
+        "Collimation": "32x0.6 mm",
+        "UHR": "false",
+        "Shaped Filter": "Standard",
+        "Sn Filter": "false",
+        "Window Width": "500 HU",
+        "Window Center": "50 HU",
+        "FoV": "120 mm"
+    },
+    "results": [
+        {
+            "metric": "Slice 1",
+            "value": {
+                "value": 5.18,
+                "unit": "mm"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.14,
+                    "unit": "mm"
+                },
+                "upper_bound": {
+                    "value": 6.0,
+                    "unit": "mm"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 2",
+            "value": {
+                "value": 4.93,
+                "unit": "mm"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.0,
+                    "unit": "mm"
+                },
+                "upper_bound": {
+                    "value": 5.96,
+                    "unit": "mm"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 3",
+            "value": {
+                "value": 5.06,
+                "unit": "mm"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.0,
+                    "unit": "mm"
+                },
+                "upper_bound": {
+                    "value": 6.0,
+                    "unit": "mm"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 1 (head mode)",
+            "value": {
+                "value": 5.07,
+                "unit": "mm"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.1,
+                    "unit": "mm"
+                },
+                "upper_bound": {
+                    "value": 6.0,
+                    "unit": "mm"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 2 (head mode)",
+            "value": {
+                "value": 4.9,
+                "unit": "mm"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.0,
+                    "unit": "mm"
+                },
+                "upper_bound": {
+                    "value": 5.93,
+                    "unit": "mm"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 3 (head mode)",
+            "value": {
+                "value": 5.03,
+                "unit": "mm"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.0,
+                    "unit": "mm"
+                },
+                "upper_bound": {
+                    "value": 5.98,
+                    "unit": "mm"
+                }
+            },
+            "status": "In Tol."
+        }
+    ]
+}

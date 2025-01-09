@@ -1,0 +1,28 @@
+{
+    "test_name": "Lightmarker (Constancy)",
+    "description": "Per a la prova dels llumins, el fantoma del sistema està centrat i alineat perquè els llumins impactin als esglaons gravats al fantoma. Es comprova la congruència dels esglaons gravats amb el pla d'escaneig, així com els plans sagital i coronal.",
+    "last_calibration": "22 de març de 2021",
+    "parameters": {
+        "Mode": "120kV; 32x0.6mm; Body; Aa"
+    },
+    "results": [
+        {
+            "metric": "Resultado",
+            "value": {
+                "value": 0.0,
+                "unit": "mm"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": -2.0,
+                    "unit": "mm"
+                },
+                "upper_bound": {
+                    "value": 2.0,
+                    "unit": "mm"
+                }
+            },
+            "status": "OK"
+        }
+    ]
+}

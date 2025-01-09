@@ -1,0 +1,110 @@
+{
+    "test_name": "Homogeneïtat (Constància)",
+    "description": "La mesura es realitza per a quatre conjunts de paràmetres d'escaneig, representant un mode típic de cap, un mode típic de cos, un mode típic de cos pediàtric i un mode típic de cap pediàtric. Esvalora el valor de l'aigua i la homogeneïtat mesurant el número CT mitjà en cinc Regions of Interest (ROI) a la imatge d'un fantoma d'aigua cilíndric amb un diàmetre de 20 cm per a tots els modes.",
+    "last_calibration": "22 de març de 2021",
+    "parameters": {
+        "Equipament": "Fantoma d'aigua 128058Water",
+        "Tipus d'escaneig": "Seqüència",
+        "Número d'imatges": "3",
+        "Amplada de tall reconstruïda": "5.00 mm",
+        "Col·limació": "32x0.6 mm",
+        "UHR": "false",
+        "Filtre modelat": "Estàndard",
+        "Filtre Sn": "false",
+        "Amplada de finestra": "500 HU",
+        "Centre de finestra": "0 HU",
+        "FoV": "250 mm"
+    },
+    "results": [
+        {
+            "metric": "Valor de l'aigua per Sistema A",
+            "value": {
+                "value": -0.7,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": -3.94,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 4.0,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Diferència en ROI 3",
+            "value": {
+                "value": 0.8,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": -2.01,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 1.99,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Diferència en ROI 6",
+            "value": {
+                "value": 1.15,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": -2.18,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 1.82,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Diferència en ROI 9",
+            "value": {
+                "value": 0.78,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": -1.84,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 2.16,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Diferència en ROI 12",
+            "value": {
+                "value": 1.13,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": -1.79,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 2.21,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        }
+    ]
+}

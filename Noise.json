@@ -1,0 +1,178 @@
+{
+    "test_name": "Noise (Constancy)",
+    "description": "La mesura es realitza per a quatre conjunts de paràmetres d'escaneig, representant un mode típic de cap, un mode típic de cos, un mode típic de cos pediàtric i un mode típic de cap pediàtric. El soroll de la imatge s'evalua mesurant la desviació estàndard dels números CT en una Regió d'Interès (ROI) a la imatge d'un fantoma cilíndric d'aigua amb un diàmetre de 20 cm per a tots els modes. La ROI es troba al centre del fantoma. Per suprimir la influència de la inhomogeneïtat de la imatge i dels artefactes de anell, l'avaluació es realitza per la diferència entre les imatges de dues escanejades successives.",
+    "last_calibration": "22 de març de 2021",
+    "parameters": {
+        "Voltage": "120 kV",
+        "Current": "286 mA",
+        "Scan Time": "0.5 s",
+        "Rotation Time": "0.5 s",
+        "Body Region": "Body",
+        "Kernel": "Br40f",
+        "Radius of ROIs": "40 mm"
+    },
+    "results": [
+        {
+            "metric": "Slice 1 - Noise",
+            "value": {
+                "value": 4.91,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.53,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 5.53,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 2 - Noise",
+            "value": {
+                "value": 4.85,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.34,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 5.3,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 3 - Noise",
+            "value": {
+                "value": 4.64,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.35,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 5.31,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 1 - Noise (pediàtric)",
+            "value": {
+                "value": 4.87,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.47,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 5.47,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 2 - Noise (pediàtric)",
+            "value": {
+                "value": 4.92,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.61,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 5.61,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 3 - Noise (pediàtric)",
+            "value": {
+                "value": 4.75,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 4.49,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 5.49,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 1 - Noise (caps)",
+            "value": {
+                "value": 3.32,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 3.05,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 3.73,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 2 - Noise (caps)",
+            "value": {
+                "value": 3.38,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 2.98,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 3.64,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        },
+        {
+            "metric": "Slice 3 - Noise (caps)",
+            "value": {
+                "value": 3.34,
+                "unit": "HU"
+            },
+            "tolerance": {
+                "lower_bound": {
+                    "value": 3.07,
+                    "unit": "HU"
+                },
+                "upper_bound": {
+                    "value": 3.75,
+                    "unit": "HU"
+                }
+            },
+            "status": "In Tol."
+        }
+    ]
+}
