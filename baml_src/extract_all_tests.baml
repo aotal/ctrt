@@ -18,6 +18,13 @@ class Result {
   status string
 }
 
+class LightmarkerTest {
+  test_name string
+  description string
+  last_measurement string
+  results Result[]
+}
+
 // Define una clase que saque capítulos del texto. El input es un fichero markdown con capítulos anidados
 // y el output es una lista de capítulos.
 
@@ -37,7 +44,7 @@ class Test {
   results Result[] // Resultados.
 }
 
-function ExtractChapterDetails(report: string) -> Chapter {
+function ExtractChapters(report: string) -> Chapter {
   client CustomGPT4oMini
   
   //  Usamos un prompt enriquecido con Jinja
@@ -84,44 +91,80 @@ function FillChapterDetails(report: string, chapters: Chapter) -> Chapter {
   "#
 }
 
-
-// Función genérica para extraer pruebas del informe.
-function ExtractTest(report: string, section_name: string) -> Test {
+function FillChapterDetalles(chapter: Chapter, chapter_content: string) -> Chapter {
   client CustomGPT4oMini
-  prompt #" La salida de la función debería ser en catalán. El texto está en formato markdown.
-            Las fechas deben ir en un formato como el siguiente. Si es el 1/1/2022 12:00:00 debe aperecer como 1 de enero de 2022. 
-            
-            La tolerancia ha de estar en un formato como el siguiente: 4.00 ... 6.00 mm y en la misma columna. Solamente pon los resultados de las cantidades que tengan tolerancias. 
-    Extract the test data for the section: {{ section_name }}. Hay dos apartados en la parte de results, uno de ellos es el de la sección Typical head mode y la otra Typical pediatric head mode.
-    For each test, include:
-      - Test name
-      - Description
-      - Equipment
-      - Parameters (key-value pairs)
-      - Last reference measurement
-      - Results with:
-        - Metric name
-        - Value (numerical with unit)
-        - Tolerance (lower and upper bounds with units)
-        - Status
-    Input report:
-    {{ report }}
-    {{ ctx.output_format }}
+
+  prompt #" Extrae los detalles del capítulo
+
+  Estás procesando un capítulo de un informe técnico. Tu objetivo es extraer la información relevante del capítulo y estructurarla en un formato JSON.
+
+  Aquí tienes la información del capítulo:
+
+  * **Título:** {{ chapter.title }}
+  * **Tipo:** {{ chapter.type }}
+  * **Contenido del capítulo:** 
+  {{ chapter_content }}
+
+  Debes extraer la información del capítulo según su tipo:
+
+  * **Si el tipo es "Description":**
+      * Extrae el texto descriptivo del capítulo.
+      * Guarda el texto en un objeto JSON con la estructura:
+          ```json
+          {
+              "text": "texto descriptivo"
+          }
+          ```
+  * **Si el tipo es "Parameters":**
+      * Extrae los parámetros del capítulo. Los parámetros son pares clave-valor.
+      * Guarda los parámetros en un objeto JSON con la estructura:
+          ```json
+          {
+              "parameters": {
+                  "clave1": "valor1",
+                  "clave2": "valor2",
+                  ...
+              }
+          }
+          ```
+  * **Si el tipo es "Test Data":**
+      * Extrae los datos de las pruebas. Cada prueba tiene un nombre (`metric`), un valor (`value`), una tolerancia (`tolerance`) y un estado (`status`).
+      * El valor y la tolerancia tienen un valor numérico y una unidad.
+      * Guarda los datos de las pruebas en un objeto JSON con la estructura:
+          ```json
+          {
+              "results": [
+                  {
+                      "metric": "nombre de la prueba",
+                      "value": {
+                          "value": valor numérico,
+                          "unit": "unidad"
+                      },
+                      "tolerance": {
+                          "lower_bound": {
+                              "value": valor numérico,
+                              "unit": "unidad"
+                          },
+                          "upper_bound": {
+                              "value": valor numérico,
+                              "unit": "unidad"
+                          }
+                      },
+                      "status": "estado de la prueba"
+                  },
+                  ...
+              ]
+          }
+          ```
+
+  Formato de salida:
+
+  ```json
+  {{ ctx.output_format }}
   "#
 }
 
-function ExtractChapters(report: string) -> Chapter {
-  client CustomGPT4oMini
-  prompt #" Extrae los capítulos del informe. Puede haber hasta 5 niveles de anidamiento. La variable type
-    indica el tipo de capítulo. Puede ser Description, Parameters o Test Data.
-
-
-    {{ report }}
-    {{ ctx.output_format }}
-  "#
-}
-
-test example_ctrt_report {
+test example_ctrt_report2 {
   functions [ExtractTest]
 args {
     report #"

@@ -34,6 +34,12 @@ class Chapter(BaseModel):
     type: Optional[str] = None
     subchapters: List["Chapter"]
 
+class LightmarkerTest(BaseModel):
+    test_name: Optional[str] = None
+    description: Optional[str] = None
+    last_measurement: Optional[str] = None
+    results: List["Result"]
+
 class Result(BaseModel):
     metric: Optional[str] = None
     value: Optional["ValueWithUnit"] = None

@@ -44,6 +44,12 @@ class Chapter(BaseModel):
     type: str
     subchapters: List["Chapter"]
 
+class LightmarkerTest(BaseModel):
+    test_name: str
+    description: str
+    last_measurement: str
+    results: List["Result"]
+
 class Result(BaseModel):
     metric: str
     value: "ValueWithUnit"

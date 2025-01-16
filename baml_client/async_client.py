@@ -50,29 +50,6 @@ class BamlAsyncClient:
 
 
     
-    async def ExtractChapterDetails(
-        self,
-        report: str,
-        baml_options: BamlCallOptions = {},
-    ) -> types.Chapter:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = await self.__runtime.call_function(
-        "ExtractChapterDetails",
-        {
-          "report": report,
-        },
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-      return cast(types.Chapter, raw.cast_to(types, types))
-    
     async def ExtractChapters(
         self,
         report: str,
@@ -95,6 +72,29 @@ class BamlAsyncClient:
         __cr__,
       )
       return cast(types.Chapter, raw.cast_to(types, types))
+    
+    async def ExtractLightmarkerTests(
+        self,
+        report: str,cap: str,
+        baml_options: BamlCallOptions = {},
+    ) -> List[types.LightmarkerTest]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = await self.__runtime.call_function(
+        "ExtractLightmarkerTests",
+        {
+          "report": report,"cap": cap,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(List[types.LightmarkerTest], raw.cast_to(types, types))
     
     async def ExtractResume(
         self,
@@ -119,29 +119,6 @@ class BamlAsyncClient:
       )
       return cast(types.Resume, raw.cast_to(types, types))
     
-    async def ExtractTest(
-        self,
-        report: str,section_name: str,
-        baml_options: BamlCallOptions = {},
-    ) -> types.Test:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = await self.__runtime.call_function(
-        "ExtractTest",
-        {
-          "report": report,"section_name": section_name,
-        },
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-      return cast(types.Test, raw.cast_to(types, types))
-    
     async def FillChapterDetails(
         self,
         report: str,chapters: types.Chapter,
@@ -165,6 +142,29 @@ class BamlAsyncClient:
       )
       return cast(types.Chapter, raw.cast_to(types, types))
     
+    async def FillChapterDetalles(
+        self,
+        chapter: types.Chapter,chapter_content: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Chapter:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = await self.__runtime.call_function(
+        "FillChapterDetalles",
+        {
+          "chapter": chapter,"chapter_content": chapter_content,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Chapter, raw.cast_to(types, types))
+    
 
 
 class BamlStreamClient:
@@ -175,36 +175,6 @@ class BamlStreamClient:
       self.__runtime = runtime
       self.__ctx_manager = ctx_manager
 
-    
-    def ExtractChapterDetails(
-        self,
-        report: str,
-        baml_options: BamlCallOptions = {},
-    ) -> baml_py.BamlStream[partial_types.Chapter, types.Chapter]:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.stream_function(
-        "ExtractChapterDetails",
-        {
-          "report": report,
-        },
-        None,
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-
-      return baml_py.BamlStream[partial_types.Chapter, types.Chapter](
-        raw,
-        lambda x: cast(partial_types.Chapter, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Chapter, x.cast_to(types, types)),
-        self.__ctx_manager.get(),
-      )
     
     def ExtractChapters(
         self,
@@ -233,6 +203,37 @@ class BamlStreamClient:
         raw,
         lambda x: cast(partial_types.Chapter, x.cast_to(types, partial_types)),
         lambda x: cast(types.Chapter, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def ExtractLightmarkerTests(
+        self,
+        report: str,cap: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlStream[List[partial_types.LightmarkerTest], List[types.LightmarkerTest]]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function(
+        "ExtractLightmarkerTests",
+        {
+          "report": report,
+          "cap": cap,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlStream[List[partial_types.LightmarkerTest], List[types.LightmarkerTest]](
+        raw,
+        lambda x: cast(List[partial_types.LightmarkerTest], x.cast_to(types, partial_types)),
+        lambda x: cast(List[types.LightmarkerTest], x.cast_to(types, types)),
         self.__ctx_manager.get(),
       )
     
@@ -266,37 +267,6 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
       )
     
-    def ExtractTest(
-        self,
-        report: str,section_name: str,
-        baml_options: BamlCallOptions = {},
-    ) -> baml_py.BamlStream[partial_types.Test, types.Test]:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.stream_function(
-        "ExtractTest",
-        {
-          "report": report,
-          "section_name": section_name,
-        },
-        None,
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-
-      return baml_py.BamlStream[partial_types.Test, types.Test](
-        raw,
-        lambda x: cast(partial_types.Test, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Test, x.cast_to(types, types)),
-        self.__ctx_manager.get(),
-      )
-    
     def FillChapterDetails(
         self,
         report: str,chapters: types.Chapter,
@@ -314,6 +284,37 @@ class BamlStreamClient:
         {
           "report": report,
           "chapters": chapters,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlStream[partial_types.Chapter, types.Chapter](
+        raw,
+        lambda x: cast(partial_types.Chapter, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Chapter, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def FillChapterDetalles(
+        self,
+        chapter: types.Chapter,chapter_content: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlStream[partial_types.Chapter, types.Chapter]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function(
+        "FillChapterDetalles",
+        {
+          "chapter": chapter,
+          "chapter_content": chapter_content,
         },
         None,
         self.__ctx_manager.get(),
