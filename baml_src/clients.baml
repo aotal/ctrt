@@ -8,6 +8,14 @@ client<llm> CustomGPT4o {
   }
 }
 
+client<llm> Gemini {
+  provider google-ai
+  options{
+    model "gemini-1.5-flash"
+    api_key env.GOOGLE_API_KEY
+  }
+}
+
 client<llm> CustomGPT4oMini {
   provider openai
   retry_policy Exponential

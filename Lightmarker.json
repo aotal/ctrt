@@ -1,13 +1,24 @@
 {
-    "test_name": "Lightmarker (Constancy)",
-    "description": "Per a la prova dels llumins, el fantoma del sistema està centrat i alineat perquè els llumins impactin als esglaons gravats al fantoma. Es comprova la congruència dels esglaons gravats amb el pla d'escaneig, així com els plans sagital i coronal.",
+    "test_name": "Lightmarker",
+    "tipo": "Constancy",
+    "description": "Per a la prova dels marcadors lluminosos, el fantome del sistema està centrat i alineat de manera que els marcadors lluminosos impactin les marques gravades al fantome. A partir de la imatge del fantome, escanejada amb una col·limació estreta, es comprova la congruència de les marques gravades amb el pla d'escaneig, així com els plans sagital i coronal.",
     "last_calibration": "22 de març de 2021",
+    "Equipment": {
+        "Fantó de llesques": "128058Slice"
+    },
     "parameters": {
-        "Mode": "120kV; 32x0.6mm; Body; Aa"
+        "Tipus d'escaneig": "Seqüència",
+        "Voltatge": "120 kV",
+        "Nombre d'imatges": "3",
+        "Amplada de llesques reconstruïdes": "5.00 mm",
+        "Col·limació": "32x0.6 mm",
+        "UHR": "fals",
+        "Filtre modelat": "Estàndard",
+        "Filtre Sn": "fals"
     },
     "results": [
         {
-            "metric": "Resultado",
+            "metric": "Resultat",
             "value": {
                 "value": 0.0,
                 "unit": "mm"

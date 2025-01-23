@@ -1,7 +1,11 @@
 {
-    "test_name": "Slice (Constancy)",
-    "description": "El gruix de la secció tomogràfica s'avalua mesurant l'amplada de la imatge d'una rampa d'alumini inclinada a la intersecció de la rampa amb la rebanada. L'amplada es defineix com la Full Width at Half Maximum (FWHM) del perfil de valor CT corregit per la línia base.",
+    "test_name": "Slice",
+    "tipo": "Constancy",
+    "description": "L'espessor de la secció tomogràfica s'avalua mesurant l'amplada de la imatge d'una rampa d'alumini inclinada a la intersecció de la rampa amb la llesca. L'amplada es defineix com l'Amplada Completa a la Mitja Màxima (FWHM) del perfil de valor de TC corregit per la línia base. Es considera la influència del nucli de reconstrucció i la influència de l'angle del con en l'amplada mesurada. La mesura es realitza per a dos conjunts de paràmetres d'escaneig, que representen un mode de cap típic i un mode de cos típic. L'avaluació es realitza per almenys la llesca exterior d'un extrem, la llesca exterior de l'altre extrem i una de les llesques centrals.",
     "last_calibration": "22 de març de 2021",
+    "Equipment": {
+        "Slice Phantom": "128058Slice"
+    },
     "parameters": {
         "Scan Type": "Sequence",
         "Voltage": "120 kV",
@@ -17,7 +21,7 @@
     },
     "results": [
         {
-            "metric": "Slice 1",
+            "metric": "Slice System A",
             "value": {
                 "value": 5.18,
                 "unit": "mm"
@@ -35,7 +39,7 @@
             "status": "In Tol."
         },
         {
-            "metric": "Slice 2",
+            "metric": "Slice System A",
             "value": {
                 "value": 4.93,
                 "unit": "mm"
@@ -53,7 +57,7 @@
             "status": "In Tol."
         },
         {
-            "metric": "Slice 3",
+            "metric": "Slice System A",
             "value": {
                 "value": 5.06,
                 "unit": "mm"
@@ -71,7 +75,7 @@
             "status": "In Tol."
         },
         {
-            "metric": "Slice 1 (head mode)",
+            "metric": "Slice System A",
             "value": {
                 "value": 5.07,
                 "unit": "mm"
@@ -89,7 +93,7 @@
             "status": "In Tol."
         },
         {
-            "metric": "Slice 2 (head mode)",
+            "metric": "Slice System A",
             "value": {
                 "value": 4.9,
                 "unit": "mm"
@@ -107,7 +111,7 @@
             "status": "In Tol."
         },
         {
-            "metric": "Slice 3 (head mode)",
+            "metric": "Slice System A",
             "value": {
                 "value": 5.03,
                 "unit": "mm"

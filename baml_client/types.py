@@ -39,12 +39,87 @@ def all_succeeded(checks: Dict[CheckName, Check]) -> bool:
 
 
 
+class CTDI(BaseModel):
+    DLPCenter: "ValueWithUnit"
+    DLPSurface: "ValueWithUnit"
+    Result: List["ResultwithReference"]
+    status: str
+
+class CTDIair(BaseModel):
+    DLP: "ValueWithUnit"
+    Result: List["ResultwithReference"]
+    status: str
+
 class Chapter(BaseModel):
     title: str
     type: str
     subchapters: List["Chapter"]
 
+class CommonParameters(BaseModel):
+    Equipment: Dict[str, str]
+    Last_calibration: str
+    parameters: List["Parameter"]
+
+class Contrast(BaseModel):
+    name: str
+    Water: "Result"
+    CTair: "Result"
+    Contrast: "Result"
+
+class Contrast_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_contrast"
+
+class Ctdibody_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_ctdibody"
+
+class Ctdidose_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_ctdidose"
+
+class Ctdihead_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_ctdihead"
+
+class Description(BaseModel):
+    description: str
+
+class Homogeneity_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_homogeneity"
+
+class Mtf_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_mtf"
+
+class Noise_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_noise"
+
+class Parameter(BaseModel):
+    metric: str
+    value: Union["ValueWithUnit", str]
+
 class Result(BaseModel):
+    metric: str
+    value: "ValueWithUnit"
+    tolerance: "Tolerance"
+
+class ResultwithReference(BaseModel):
+    metric: str
+    value: "ValueWithUnit"
+    tolerance: "Tolerance"
+    reference: float
+
+class ResultwithStatus(BaseModel):
     metric: str
     value: "ValueWithUnit"
     tolerance: "Tolerance"
@@ -56,18 +131,196 @@ class Resume(BaseModel):
     experience: List[str]
     skills: List[str]
 
+class Slice(BaseModel):
+    name: str
+    Center: "ResultwithReference"
+    Diff3: "ResultwithReference"
+    Diff6: "ResultwithReference"
+    Diff9: "ResultwithReference"
+    Diff12: "ResultwithReference"
+
+class Slice_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_slice"
+
+class Table(BaseModel):
+    name: str
+    Continous: "Result"
+    Stepwise: "Result"
+
+class Table_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_table"
+
 class Test(BaseModel):
     test_name: str
+    tipo: str
     description: str
     last_calibration: str
     Equipment: Dict[str, str]
     parameters: Dict[str, str]
     results: List["Result"]
 
+class TestData_contrast(BaseModel):
+    body: "Typicalbodymode_contrast"
+
+class TestData_ctdibody(BaseModel):
+    body: "Typicalbodymode_ctdibody"
+    bodypediatric: "Typicalbodypediatricmode_ctdibody"
+
+class TestData_ctdidose(BaseModel):
+    body: "Typicalbodymode_ctdidose"
+    bodypediatric: "Typicalbodypediatricmode_ctdidose"
+    head: "Typicalheadmode_ctdidose"
+    headpediatric: "Typicalpediatricheadmode_ctdidose"
+
+class TestData_ctdihead(BaseModel):
+    head: "Typicalheadmode_ctdihead"
+    headpediatric: "Typicalpediatricheadmode_ctdihead"
+
+class TestData_homogeneity(BaseModel):
+    bodypediatric: "Typicalbodypediatricmode_homogeneity"
+    head: "Typicalheadmode_homogeneity"
+    headpediatric: "Typicalpediatricheadmode_homogeneity"
+    body: "Typicalbodymode_homogeneity"
+
+class TestData_mtf(BaseModel):
+    bodypediatric: "Typicalbodypediatricmode_mtf"
+    head: "Typicalheadmode_mtf"
+    headpediatric: "Typicalpediatricheadmode_mtf"
+    body: "Typicalbodymode_mtf"
+
+class TestData_noise(BaseModel):
+    bodypediatric: "Typicalbodypediatricmode_noise"
+    head: "Typicalheadmode_noise"
+    headpediatric: "Typicalpediatricheadmode_noise"
+    body: "Typicalbodymode_noise"
+
+class TestData_slice(BaseModel):
+    body: "Typicalbodymode_slice"
+    head: "Typicalheadmode_slice"
+
+class TestData_table(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["Table"]
+
+class TestData_tube(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["Tube"]
+
 class Tolerance(BaseModel):
     lower_bound: "ValueWithUnit"
     upper_bound: "ValueWithUnit"
 
+class Tube(BaseModel):
+    Voltage: "ValueWithUnit"
+    Current: "ValueWithUnit"
+    Result: List["ResultwithStatus"]
+    status: str
+
+class Tube_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    testdata: "TestData_tube"
+
+class Typicalbodymode_contrast(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["Contrast"]
+
+class Typicalbodymode_ctdibody(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["CTDIair"]
+
+class Typicalbodymode_ctdidose(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["CTDIair"]
+
+class Typicalbodymode_homogeneity(BaseModel):
+    parameters: List["Parameter"]
+    resultadogeneral: List["ResultwithReference"]
+    resultados: List["Slice"]
+
+class Typicalbodymode_mtf(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
+class Typicalbodymode_noise(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
+class Typicalbodymode_slice(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
+class Typicalbodypediatricmode_ctdibody(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["CTDIair"]
+
+class Typicalbodypediatricmode_ctdidose(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["CTDIair"]
+
+class Typicalbodypediatricmode_homogeneity(BaseModel):
+    parameters: List["Parameter"]
+    resultadogeneral: List["ResultwithReference"]
+    resultados: List["Slice"]
+
+class Typicalbodypediatricmode_mtf(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
+class Typicalbodypediatricmode_noise(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
+class Typicalheadmode_ctdidose(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["CTDIair"]
+
+class Typicalheadmode_ctdihead(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["CTDI"]
+
+class Typicalheadmode_homogeneity(BaseModel):
+    parameters: List["Parameter"]
+    resultadogeneral: List["ResultwithReference"]
+    resultados: List["Slice"]
+
+class Typicalheadmode_mtf(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
+class Typicalheadmode_noise(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
+class Typicalheadmode_slice(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
+class Typicalpediatricheadmode_ctdidose(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["CTDIair"]
+
+class Typicalpediatricheadmode_ctdihead(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["CTDI"]
+
+class Typicalpediatricheadmode_homogeneity(BaseModel):
+    parameters: List["Parameter"]
+    resultadogeneral: List["ResultwithReference"]
+    resultados: List["Slice"]
+
+class Typicalpediatricheadmode_mtf(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
+class Typicalpediatricheadmode_noise(BaseModel):
+    parameters: List["Parameter"]
+    resultados: List["ResultwithReference"]
+
 class ValueWithUnit(BaseModel):
-    value: float
+    value: Union[float, List[float]]
     unit: str

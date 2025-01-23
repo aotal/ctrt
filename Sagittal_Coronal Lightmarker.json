@@ -1,17 +1,20 @@
 {
-    "test_name": "Sagittal/Coronal Lightmarker (Constancy)",
-    "description": "Per al test dels llum markers, el fantoma del sistema està centrat i alineat perquè els llum markers colpegin les muesca gravades al fantoma. S'examina la congruència de les muesca gravades amb el pla d'escaneig, així com els plans sagittal i coronal.",
+    "test_name": "Sagittal/Coronal Lightmarker",
+    "tipo": "Constancy",
+    "description": "Per a la prova dels marcadors lluminosos, el fantome del sistema està centrat i alineat de manera que els marcadors lluminosos impactin les marques gravades al fantome. A partir de la imatge del fantome, escanejada amb una col·limació estreta, es comprova la congruència de les marques gravades amb el pla d'escaneig, així com els plans sagital i coronal.",
     "last_calibration": "22 de març de 2021",
+    "Equipment": {
+        "Fantôme": "128058Slice"
+    },
     "parameters": {
-        "Equipament": "Slice Phantom 128058Slice",
-        "Tensió": "120kV",
-        "Collimació": "32x0.6mm",
-        "Tipus de cos": "Body",
+        "Voltatge": "120 kV",
+        "Col·limació": "32x0.6 mm",
+        "Regio": "Cos",
         "Mode": "Aa"
     },
     "results": [
         {
-            "metric": "Sagittal Lightmarker",
+            "metric": "Marcador lluminós sagital",
             "value": {
                 "value": 0.0,
                 "unit": "mm"
@@ -29,7 +32,7 @@
             "status": "OK"
         },
         {
-            "metric": "Coronal Lightmarker",
+            "metric": "Marcador lluminós coronal",
             "value": {
                 "value": 1.0,
                 "unit": "mm"

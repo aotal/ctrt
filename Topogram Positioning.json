@@ -1,13 +1,12 @@
 {
-    "test_name": "Posicionament del Topograma (Constància)",
-    "description": "En la imatge del topograma del fantoma del sistema, es selecciona la posició d'una tomografia amb col·limació estreta per als esglaons gravats al fantoma. Es revisa la congruència dels esglaons gravats amb el pla de scan.",
+    "test_name": "Topogram Positioning",
+    "tipo": "Constancy",
+    "description": "A la imatge de Topograma del fantoma del sistema, es selecciona la posició d'una exploració de tomograma amb col·limació estreta per a les marques gravades al fantoma. A partir de la imatge de tomograma enregistrada del fantoma, s'inspecciona la congruència de les marques gravades amb el pla d'exploració.",
     "last_calibration": "22 de març de 2021",
-    "parameters": {
-        "Tensió": "120 kV",
-        "Collimació": "32x0.6 mm",
-        "Regió": "Cos",
-        "Mode": "Aa"
+    "Equipment": {
+        "Fantoma de seccions": "128058Slice"
     },
+    "parameters": {},
     "results": [
         {
             "metric": "Resultat",
