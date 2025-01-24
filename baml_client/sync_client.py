@@ -47,7 +47,30 @@ class BamlSyncClient:
       return self.__stream_client
 
     
-    def Contrast_test(
+    def CTRT_Calibration_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Calibration:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Calibration_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Calibration, raw.cast_to(types, types))
+    
+    def CTRT_Contrast_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
@@ -60,7 +83,7 @@ class BamlSyncClient:
       __cr__ = baml_options.get("client_registry", None)
 
       raw = self.__runtime.call_function_sync(
-        "Contrast_test",
+        "CTRT_Contrast_test",
         {
           "resume": resume,
         },
@@ -70,7 +93,7 @@ class BamlSyncClient:
       )
       return cast(types.Contrast_results, raw.cast_to(types, types))
     
-    def Ctdibody_test(
+    def CTRT_Ctdibody_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
@@ -83,7 +106,7 @@ class BamlSyncClient:
       __cr__ = baml_options.get("client_registry", None)
 
       raw = self.__runtime.call_function_sync(
-        "Ctdibody_test",
+        "CTRT_Ctdibody_test",
         {
           "resume": resume,
         },
@@ -93,7 +116,7 @@ class BamlSyncClient:
       )
       return cast(types.Ctdibody_results, raw.cast_to(types, types))
     
-    def Ctdidose_test(
+    def CTRT_Ctdidose_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
@@ -106,7 +129,7 @@ class BamlSyncClient:
       __cr__ = baml_options.get("client_registry", None)
 
       raw = self.__runtime.call_function_sync(
-        "Ctdidose_test",
+        "CTRT_Ctdidose_test",
         {
           "resume": resume,
         },
@@ -116,7 +139,7 @@ class BamlSyncClient:
       )
       return cast(types.Ctdidose_results, raw.cast_to(types, types))
     
-    def Ctdihead_test(
+    def CTRT_Ctdihead_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
@@ -129,7 +152,7 @@ class BamlSyncClient:
       __cr__ = baml_options.get("client_registry", None)
 
       raw = self.__runtime.call_function_sync(
-        "Ctdihead_test",
+        "CTRT_Ctdihead_test",
         {
           "resume": resume,
         },
@@ -138,6 +161,236 @@ class BamlSyncClient:
         __cr__,
       )
       return cast(types.Ctdihead_results, raw.cast_to(types, types))
+    
+    def CTRT_Homogeneity_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Homogeneity_results:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Homogeneity_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Homogeneity_results, raw.cast_to(types, types))
+    
+    def CTRT_Indice(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Indice:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Indice",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Indice, raw.cast_to(types, types))
+    
+    def CTRT_Lightmarker_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Lightmarker_results:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Lightmarker_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Lightmarker_results, raw.cast_to(types, types))
+    
+    def CTRT_Mtf_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Mtf_results:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Mtf_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Mtf_results, raw.cast_to(types, types))
+    
+    def CTRT_Noise_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Noise_results:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Noise_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Noise_results, raw.cast_to(types, types))
+    
+    def CTRT_Sagitalcoronal_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Sagitalcoronal_results:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Sagitalcoronal_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Sagitalcoronal_results, raw.cast_to(types, types))
+    
+    def CTRT_Slice_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Slice_results:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Slice_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Slice_results, raw.cast_to(types, types))
+    
+    def CTRT_Table_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Table_results:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Table_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Table_results, raw.cast_to(types, types))
+    
+    def CTRT_Topogram_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Topogram_results:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Topogram_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Topogram_results, raw.cast_to(types, types))
+    
+    def CTRT_Tube_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Tube_results:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Tube_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Tube_results, raw.cast_to(types, types))
     
     def ExtractChapterDetails(
         self,
@@ -254,144 +507,6 @@ class BamlSyncClient:
       )
       return cast(types.Chapter, raw.cast_to(types, types))
     
-    def Homogeneity_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> types.Homogeneity_results:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.call_function_sync(
-        "Homogeneity_test",
-        {
-          "resume": resume,
-        },
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-      return cast(types.Homogeneity_results, raw.cast_to(types, types))
-    
-    def Mtf_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> types.Mtf_results:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.call_function_sync(
-        "Mtf_test",
-        {
-          "resume": resume,
-        },
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-      return cast(types.Mtf_results, raw.cast_to(types, types))
-    
-    def Noise_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> types.Noise_results:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.call_function_sync(
-        "Noise_test",
-        {
-          "resume": resume,
-        },
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-      return cast(types.Noise_results, raw.cast_to(types, types))
-    
-    def Slice_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> types.Slice_results:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.call_function_sync(
-        "Slice_test",
-        {
-          "resume": resume,
-        },
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-      return cast(types.Slice_results, raw.cast_to(types, types))
-    
-    def Table_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> types.Table_results:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.call_function_sync(
-        "Table_test",
-        {
-          "resume": resume,
-        },
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-      return cast(types.Table_results, raw.cast_to(types, types))
-    
-    def Tube_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> types.Tube_results:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.call_function_sync(
-        "Tube_test",
-        {
-          "resume": resume,
-        },
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-      return cast(types.Tube_results, raw.cast_to(types, types))
-    
 
 
 
@@ -404,7 +519,37 @@ class BamlStreamClient:
       self.__ctx_manager = ctx_manager
 
     
-    def Contrast_test(
+    def CTRT_Calibration_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Calibration, types.Calibration]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Calibration_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Calibration, types.Calibration](
+        raw,
+        lambda x: cast(partial_types.Calibration, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Calibration, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Contrast_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
@@ -417,7 +562,7 @@ class BamlStreamClient:
       __cr__ = baml_options.get("client_registry", None)
 
       raw = self.__runtime.stream_function_sync(
-        "Contrast_test",
+        "CTRT_Contrast_test",
         {
           "resume": resume,
         },
@@ -434,7 +579,7 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
       )
     
-    def Ctdibody_test(
+    def CTRT_Ctdibody_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
@@ -447,7 +592,7 @@ class BamlStreamClient:
       __cr__ = baml_options.get("client_registry", None)
 
       raw = self.__runtime.stream_function_sync(
-        "Ctdibody_test",
+        "CTRT_Ctdibody_test",
         {
           "resume": resume,
         },
@@ -464,7 +609,7 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
       )
     
-    def Ctdidose_test(
+    def CTRT_Ctdidose_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
@@ -477,7 +622,7 @@ class BamlStreamClient:
       __cr__ = baml_options.get("client_registry", None)
 
       raw = self.__runtime.stream_function_sync(
-        "Ctdidose_test",
+        "CTRT_Ctdidose_test",
         {
           "resume": resume,
         },
@@ -494,7 +639,7 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
       )
     
-    def Ctdihead_test(
+    def CTRT_Ctdihead_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
@@ -507,7 +652,7 @@ class BamlStreamClient:
       __cr__ = baml_options.get("client_registry", None)
 
       raw = self.__runtime.stream_function_sync(
-        "Ctdihead_test",
+        "CTRT_Ctdihead_test",
         {
           "resume": resume,
         },
@@ -521,6 +666,306 @@ class BamlStreamClient:
         raw,
         lambda x: cast(partial_types.Ctdihead_results, x.cast_to(types, partial_types)),
         lambda x: cast(types.Ctdihead_results, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Homogeneity_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Homogeneity_results, types.Homogeneity_results]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Homogeneity_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Homogeneity_results, types.Homogeneity_results](
+        raw,
+        lambda x: cast(partial_types.Homogeneity_results, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Homogeneity_results, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Indice(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Indice, types.Indice]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Indice",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Indice, types.Indice](
+        raw,
+        lambda x: cast(partial_types.Indice, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Indice, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Lightmarker_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Lightmarker_results, types.Lightmarker_results]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Lightmarker_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Lightmarker_results, types.Lightmarker_results](
+        raw,
+        lambda x: cast(partial_types.Lightmarker_results, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Lightmarker_results, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Mtf_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Mtf_results, types.Mtf_results]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Mtf_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Mtf_results, types.Mtf_results](
+        raw,
+        lambda x: cast(partial_types.Mtf_results, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Mtf_results, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Noise_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Noise_results, types.Noise_results]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Noise_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Noise_results, types.Noise_results](
+        raw,
+        lambda x: cast(partial_types.Noise_results, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Noise_results, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Sagitalcoronal_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Sagitalcoronal_results, types.Sagitalcoronal_results]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Sagitalcoronal_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Sagitalcoronal_results, types.Sagitalcoronal_results](
+        raw,
+        lambda x: cast(partial_types.Sagitalcoronal_results, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Sagitalcoronal_results, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Slice_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Slice_results, types.Slice_results]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Slice_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Slice_results, types.Slice_results](
+        raw,
+        lambda x: cast(partial_types.Slice_results, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Slice_results, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Table_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Table_results, types.Table_results]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Table_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Table_results, types.Table_results](
+        raw,
+        lambda x: cast(partial_types.Table_results, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Table_results, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Topogram_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Topogram_results, types.Topogram_results]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Topogram_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Topogram_results, types.Topogram_results](
+        raw,
+        lambda x: cast(partial_types.Topogram_results, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Topogram_results, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Tube_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Tube_results, types.Tube_results]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Tube_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Tube_results, types.Tube_results](
+        raw,
+        lambda x: cast(partial_types.Tube_results, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Tube_results, x.cast_to(types, types)),
         self.__ctx_manager.get(),
       )
     
@@ -673,186 +1118,6 @@ class BamlStreamClient:
         raw,
         lambda x: cast(partial_types.Chapter, x.cast_to(types, partial_types)),
         lambda x: cast(types.Chapter, x.cast_to(types, types)),
-        self.__ctx_manager.get(),
-      )
-    
-    def Homogeneity_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> baml_py.BamlSyncStream[partial_types.Homogeneity_results, types.Homogeneity_results]:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.stream_function_sync(
-        "Homogeneity_test",
-        {
-          "resume": resume,
-        },
-        None,
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-
-      return baml_py.BamlSyncStream[partial_types.Homogeneity_results, types.Homogeneity_results](
-        raw,
-        lambda x: cast(partial_types.Homogeneity_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Homogeneity_results, x.cast_to(types, types)),
-        self.__ctx_manager.get(),
-      )
-    
-    def Mtf_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> baml_py.BamlSyncStream[partial_types.Mtf_results, types.Mtf_results]:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.stream_function_sync(
-        "Mtf_test",
-        {
-          "resume": resume,
-        },
-        None,
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-
-      return baml_py.BamlSyncStream[partial_types.Mtf_results, types.Mtf_results](
-        raw,
-        lambda x: cast(partial_types.Mtf_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Mtf_results, x.cast_to(types, types)),
-        self.__ctx_manager.get(),
-      )
-    
-    def Noise_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> baml_py.BamlSyncStream[partial_types.Noise_results, types.Noise_results]:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.stream_function_sync(
-        "Noise_test",
-        {
-          "resume": resume,
-        },
-        None,
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-
-      return baml_py.BamlSyncStream[partial_types.Noise_results, types.Noise_results](
-        raw,
-        lambda x: cast(partial_types.Noise_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Noise_results, x.cast_to(types, types)),
-        self.__ctx_manager.get(),
-      )
-    
-    def Slice_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> baml_py.BamlSyncStream[partial_types.Slice_results, types.Slice_results]:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.stream_function_sync(
-        "Slice_test",
-        {
-          "resume": resume,
-        },
-        None,
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-
-      return baml_py.BamlSyncStream[partial_types.Slice_results, types.Slice_results](
-        raw,
-        lambda x: cast(partial_types.Slice_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Slice_results, x.cast_to(types, types)),
-        self.__ctx_manager.get(),
-      )
-    
-    def Table_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> baml_py.BamlSyncStream[partial_types.Table_results, types.Table_results]:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.stream_function_sync(
-        "Table_test",
-        {
-          "resume": resume,
-        },
-        None,
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-
-      return baml_py.BamlSyncStream[partial_types.Table_results, types.Table_results](
-        raw,
-        lambda x: cast(partial_types.Table_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Table_results, x.cast_to(types, types)),
-        self.__ctx_manager.get(),
-      )
-    
-    def Tube_test(
-        self,
-        resume: str,
-        baml_options: BamlCallOptions = {},
-    ) -> baml_py.BamlSyncStream[partial_types.Tube_results, types.Tube_results]:
-      __tb__ = baml_options.get("tb", None)
-      if __tb__ is not None:
-        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
-      else:
-        tb = None
-      __cr__ = baml_options.get("client_registry", None)
-
-      raw = self.__runtime.stream_function_sync(
-        "Tube_test",
-        {
-          "resume": resume,
-        },
-        None,
-        self.__ctx_manager.get(),
-        tb,
-        __cr__,
-      )
-
-      return baml_py.BamlSyncStream[partial_types.Tube_results, types.Tube_results](
-        raw,
-        lambda x: cast(partial_types.Tube_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Tube_results, x.cast_to(types, types)),
         self.__ctx_manager.get(),
       )
     

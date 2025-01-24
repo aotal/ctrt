@@ -54,7 +54,7 @@ class Mtf_results{
 }
 
 
-function Mtf_test(resume: string) -> Mtf_results {
+function CTRT_Mtf_test(resume: string) -> Mtf_results {
     client Gemini
     prompt #"
     Extraer de este contenido. La salida debe ir en la forma y orden:
@@ -73,7 +73,7 @@ function Mtf_test(resume: string) -> Mtf_results {
 }
 
 test vaibhav_resume {
-  functions [Mtf_test]
+  functions [CTRT_Mtf_test]
   args {
     resume #"## 8 MTF (Constancy)
 

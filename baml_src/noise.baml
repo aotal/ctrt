@@ -54,7 +54,7 @@ class Noise_results{
 }
 
 
-function Noise_test(resume: string) -> Noise_results {
+function CTRT_Noise_test(resume: string) -> Noise_results {
     client Gemini
     prompt #"
     Extraer de este contenido. La salida debe ir en la forma y orden:
@@ -73,7 +73,7 @@ function Noise_test(resume: string) -> Noise_results {
 }
 
 test vaibhav_resume {
-  functions [Noise_test]
+  functions [CTRT_Noise_test]
   args {
     resume #"## 7 Noise (Constancy)
 

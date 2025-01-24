@@ -55,7 +55,7 @@ class Ctdidose_results{
 }
 
 
-function Ctdidose_test(resume: string) -> Ctdidose_results {
+function CTRT_Ctdidose_test(resume: string) -> Ctdidose_results {
     client Gemini
     prompt #"
     Extraer de este contenido. La salida debe ir en la forma y orden:
@@ -74,7 +74,7 @@ function Ctdidose_test(resume: string) -> Ctdidose_results {
 }
 
 test vaibhav_resume {
-  functions [Ctdidose_test]
+  functions [CTRT_Ctdidose_test]
   args {
     resume #"## 11CTDI Dose (Constancy)
 

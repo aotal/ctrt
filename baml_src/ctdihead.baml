@@ -32,7 +32,7 @@ class Ctdihead_results{
 }
 
 
-function Ctdihead_test(resume: string) -> Ctdihead_results {
+function CTRT_Ctdihead_test(resume: string) -> Ctdihead_results {
     client Gemini
     prompt #"
     Extraer de este contenido. La salida debe ir en la forma y orden:
@@ -49,7 +49,7 @@ function Ctdihead_test(resume: string) -> Ctdihead_results {
 }
 
 test vaibhav_resume {
-  functions [Ctdihead_test]
+  functions [CTRT_Ctdihead_test]
   args {
     resume #"12CTDI Head (Constancy)
 Last Constancy Reference Measurement

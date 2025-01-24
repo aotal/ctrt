@@ -50,6 +50,11 @@ class CTDIair(BaseModel):
     Result: List["ResultwithReference"]
     status: str
 
+class Calibration(BaseModel):
+    Mode: str
+    starttime: str
+    status: str
+
 class Chapter(BaseModel):
     title: str
     type: str
@@ -94,6 +99,17 @@ class Homogeneity_results(BaseModel):
     commonParameters: "CommonParameters"
     testdata: "TestData_homogeneity"
 
+class Indice(BaseModel):
+    name: List[str]
+
+class Lightmarker_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    modedescription: str
+    result: "ValueWithUnit"
+    tolerance: "Tolerance"
+    status: str
+
 class Mtf_results(BaseModel):
     description: "Description"
     commonParameters: "CommonParameters"
@@ -130,6 +146,14 @@ class Resume(BaseModel):
     email: str
     experience: List[str]
     skills: List[str]
+
+class Sagitalcoronal_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    modedescription: str
+    result: "ValueWithUnit"
+    tolerance: "Tolerance"
+    status: str
 
 class Slice(BaseModel):
     name: str
@@ -213,6 +237,14 @@ class TestData_tube(BaseModel):
 class Tolerance(BaseModel):
     lower_bound: "ValueWithUnit"
     upper_bound: "ValueWithUnit"
+
+class Topogram_results(BaseModel):
+    description: "Description"
+    commonParameters: "CommonParameters"
+    modedescription: str
+    result: "ValueWithUnit"
+    tolerance: "Tolerance"
+    status: str
 
 class Tube(BaseModel):
     Voltage: "ValueWithUnit"

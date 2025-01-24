@@ -31,7 +31,7 @@ class Slice_results{
     testdata TestData_slice
 }
 
-function Slice_test(resume: string) -> Slice_results {
+function CTRT_Slice_test(resume: string) -> Slice_results {
     client Gemini
     prompt #"
     Extract from this content:
@@ -41,7 +41,7 @@ function Slice_test(resume: string) -> Slice_results {
 }
 
 test slice_test {
-  functions [Slice_test]
+  functions [CTRT_Slice_test]
   args {
     resume #"5 Slice (Constancy)
 5.1 Test Description

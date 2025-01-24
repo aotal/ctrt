@@ -40,6 +40,11 @@ class CTDIair(BaseModel):
     Result: List["ResultwithReference"]
     status: Optional[str] = None
 
+class Calibration(BaseModel):
+    Mode: Optional[str] = None
+    starttime: Optional[str] = None
+    status: Optional[str] = None
+
 class Chapter(BaseModel):
     title: Optional[str] = None
     type: Optional[str] = None
@@ -84,6 +89,17 @@ class Homogeneity_results(BaseModel):
     commonParameters: Optional["CommonParameters"] = None
     testdata: Optional["TestData_homogeneity"] = None
 
+class Indice(BaseModel):
+    name: List[Optional[str]]
+
+class Lightmarker_results(BaseModel):
+    description: Optional["Description"] = None
+    commonParameters: Optional["CommonParameters"] = None
+    modedescription: Optional[str] = None
+    result: Optional["ValueWithUnit"] = None
+    tolerance: Optional["Tolerance"] = None
+    status: Optional[str] = None
+
 class Mtf_results(BaseModel):
     description: Optional["Description"] = None
     commonParameters: Optional["CommonParameters"] = None
@@ -120,6 +136,14 @@ class Resume(BaseModel):
     email: Optional[str] = None
     experience: List[Optional[str]]
     skills: List[Optional[str]]
+
+class Sagitalcoronal_results(BaseModel):
+    description: Optional["Description"] = None
+    commonParameters: Optional["CommonParameters"] = None
+    modedescription: Optional[str] = None
+    result: Optional["ValueWithUnit"] = None
+    tolerance: Optional["Tolerance"] = None
+    status: Optional[str] = None
 
 class Slice(BaseModel):
     name: Optional[str] = None
@@ -203,6 +227,14 @@ class TestData_tube(BaseModel):
 class Tolerance(BaseModel):
     lower_bound: Optional["ValueWithUnit"] = None
     upper_bound: Optional["ValueWithUnit"] = None
+
+class Topogram_results(BaseModel):
+    description: Optional["Description"] = None
+    commonParameters: Optional["CommonParameters"] = None
+    modedescription: Optional[str] = None
+    result: Optional["ValueWithUnit"] = None
+    tolerance: Optional["Tolerance"] = None
+    status: Optional[str] = None
 
 class Tube(BaseModel):
     Voltage: Optional["ValueWithUnit"] = None

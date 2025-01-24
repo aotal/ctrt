@@ -1,0 +1,16 @@
+ {
+        "Calibration": "CTRT_Calibration_test",
+        "Lightmarker": "CTRT_Lightmarker_test",
+        "Sagittal/Coronal Lightmarker": "CTRT_Sagitalcoronal_test",
+        "Topogram Positioning": "CTRT_Topogram_test",
+        "Slice": "CTRT_Slice_test",
+        "Homogeneity": "CTRT_Tube_test",
+        "Noise": "CTRT_Noise_test",
+        "MTF": "CTRT_Mtf_test",
+        "Contrast": "CTRT_Contrast_test",
+        "Table Positioning": "CTRT_Table_test",
+        "CTDI Dose": "CTRT_Ctdidose_test",
+        "CTDI Head": "CTRT_Ctdihead_test",
+        "CTDI Body": "CTRT_Ctdibody_test"
+
+    }

@@ -24,10 +24,10 @@ class Contrast_results{
 }
 
 
-function Contrast_test(resume: string) -> Contrast_results {
+function CTRT_Contrast_test(resume: string) -> Contrast_results {
     client Gemini
     prompt #"
-    Extraer de este contenido. La salida debe ir en la forma y orden:
+    Extraer de la parte de este contenido el capítulo 9 Contrast, si existe el capítulo. La salida debe ir en la forma y orden:
     - description: Descripción
     - commonParameters: Parámetros comunes
     - testdata: Hay 4 secciones:
@@ -43,7 +43,7 @@ function Contrast_test(resume: string) -> Contrast_results {
 }
 
 test vaibhav_resume {
-  functions [Contrast_test]
+  functions [CTRT_Contrast_test]
   args {
     resume #"## 9 Contrast (Constancy)
 

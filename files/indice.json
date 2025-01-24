@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Calibration",
+        "function": "CTRT_Calibration_test"
+    },
+    {
+        "name": "Lightmarker",
+        "function": "CTRT_Lightmarker_test"
+    },
+    {
+        "name": "Sagittal/Coronal Lightmarker",
+        "function": "CTRT_Sagitalcoronal_test"
+    },
+    {
+        "name": "Topogram Positioning",
+        "function": "CTRT_Topogram_test"
+    },
+    {
+        "name": "Slice",
+        "function": "CTRT_Slice_test"
+    },
+    {
+        "name": "Homogeneity",
+        "function": "CTRT_Tube_test"
+    },
+    {
+        "name": "Noise",
+        "function": "CTRT_Noise_test"
+    },
+    {
+        "name": "MTF",
+        "function": "CTRT_Mtf_test"
+    },
+    {
+        "name": "Contrast",
+        "function": "CTRT_Contrast_test"
+    },
+    {
+        "name": "Table Positioning",
+        "function": "CTRT_Table_test"
+    },
+    {
+        "name": "CTDI Dose",
+        "function": "CTRT_Ctdidose_test"
+    },
+    {
+        "name": "CTDI Head",
+        "function": "CTRT_Ctdihead_test"
+    },
+    {
+        "name": "CTDI Body",
+        "function": "CTRT_Ctdibody_test"
+    },
+    {
+        "name": "Tube Voltage",
+        "function": "CTRT_Tube_test"
+    }
+]

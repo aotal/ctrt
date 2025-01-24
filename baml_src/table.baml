@@ -17,7 +17,7 @@ class Table_results{
 }
 
 
-function Table_test(resume: string) -> Table_results {
+function CTRT_Table_test(resume: string) -> Table_results {
     client Gemini
     prompt #"
     Extraer de este contenido:
@@ -31,7 +31,7 @@ function Table_test(resume: string) -> Table_results {
 }
 
 test vaibhav_resume {
-  functions [Table_test]
+  functions [CTRT_Table_test]
   args {
     resume #"## 10Table Positioning (Constancy)
 

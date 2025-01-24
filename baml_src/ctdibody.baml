@@ -34,7 +34,7 @@ class Ctdibody_results{
 }
 
 
-function Ctdibody_test(resume: string) -> Ctdibody_results {
+function CTRT_Ctdibody_test(resume: string) -> Ctdibody_results {
     client Gemini
     prompt #"
     Extraer de este contenido. La salida debe ir en la forma y orden:
@@ -50,7 +50,7 @@ function Ctdibody_test(resume: string) -> Ctdibody_results {
 }
 
 test vaibhav_resume {
-  functions [Ctdibody_test]
+  functions [CTRT_Ctdibody_test]
   args {
     resume #"13CTDI Body (Constancy)
 Last Constancy Reference Measurement

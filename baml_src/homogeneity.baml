@@ -67,7 +67,7 @@ class Homogeneity_results{
 }
 
 
-function Homogeneity_test(resume: string) -> Homogeneity_results {
+function CTRT_Homogeneity_test(resume: string) -> Homogeneity_results {
     client Gemini
     prompt #"
     Extraer de este contenido. La salida debe ir en la forma y orden:
@@ -86,7 +86,7 @@ function Homogeneity_test(resume: string) -> Homogeneity_results {
 }
 
 test vaibhav_resume {
-  functions [Homogeneity_test]
+  functions [CTRT_Homogeneity_test]
   args {
     resume #"6 Homogeneity (Constancy)
 ## 6 Homogeneity (Constancy)
