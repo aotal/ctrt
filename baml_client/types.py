@@ -43,7 +43,6 @@ class CTDI(BaseModel):
     DLPCenter: "ValueWithUnit"
     DLPSurface: "ValueWithUnit"
     Result: List["ResultwithReference"]
-    status: str
 
 class CTDIair(BaseModel):
     DLP: "ValueWithUnit"
@@ -54,6 +53,9 @@ class Calibration(BaseModel):
     Mode: str
     starttime: str
     status: str
+
+class Calibrations(BaseModel):
+    calibration: List["Calibration"]
 
 class Chapter(BaseModel):
     title: str
@@ -66,7 +68,7 @@ class CommonParameters(BaseModel):
     parameters: List["Parameter"]
 
 class Contrast(BaseModel):
-    name: str
+    Slice: int
     Water: "Result"
     CTair: "Result"
     Contrast: "Result"

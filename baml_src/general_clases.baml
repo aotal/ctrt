@@ -64,7 +64,7 @@ class Slice {
 }
 
 class Contrast {
-  name string
+  Slice int
   Water Result
   CTair Result
   Contrast Result
@@ -88,9 +88,8 @@ class CTDI {
   DLPCenter ValueWithUnit
   DLPSurface ValueWithUnit
   Result ResultwithReference[] @description(#"
-    Las unidades son mGy/100mAs.
+    Las unidades son mGy/100mAs. Viene en una tabla cuyo título es DLP.
   "#)
-  status string
 }
 
 class Tube {
@@ -107,6 +106,10 @@ class Calibration {
   starttime string @description(#"Las fechas deben ir en un formato como el siguiente. Si es el 1/1/2022 12:00:00 debe aperecer como 1 de enero de 2022. 
   "#)
   status string
+}
+
+class Calibrations {
+  calibration Calibration[]
 }
 
 

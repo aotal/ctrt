@@ -1,1 +1,4146 @@
-{"Calibration": "{\"Mode\":\"32x0.6mm 120kV 0.5s small (BASE)\",\"starttime\":\"15 de diciembre de 2023\",\"status\":\"OK\"}", "Lightmarker": "{\"description\":{\"description\":\"For the test of the lightmarkers, the system phantom is centered and aligned so that the lightmarkers hit the engraved notches on the phantom. From the image of the phantom, scanned with narrow collimation, the congruence of the engraved notches with the scan plane, as well as the sagittal and coronal planes, are tested.\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[]},\"modedescription\":\"120kV; 32x0.6mm; Body; Aa\",\"result\":{\"value\":0.0,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":-2.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":2.0,\"unit\":\"mm\"}},\"status\":\"OK\"}", "Sagittal/Coronal Lightmarker": "{\"description\":{\"description\":\"For the test of the lightmarkers, the system phantom is centered and aligned so that the lightmarkers hit the engraved notches on the phantom. From the image of the phantom, scanned with narrow collimation, the congruence of the engraved notches with the scan plane, as well as the sagittal and coronal planes, are tested.\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[]},\"modedescription\":\"120kV; 32x0.6mm; Body; Aa\",\"result\":{\"value\":[0.0,1.0],\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":-2.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":2.0,\"unit\":\"mm\"}},\"status\":\"OK\"}", "Topogram Positioning": "{\"description\":{\"description\":\"In the Topogram image of the system phantom, the position of a tomogram scan with narrow collimation is selected for the engraved notches in the phantom. From the recorded tomogram image of the phantom, the congruence of the engraved notches with the scan plane is inspected.\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[]},\"modedescription\":\"120kV; 32x0.6mm; Body; Aa;\",\"result\":{\"value\":0.0,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":-2.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":2.0,\"unit\":\"mm\"}},\"status\":\"OK\"}", "Slice": "{\"description\":{\"description\":\"This document contains the results of a constancy test performed on a SOMATOM go.Sim CT scanner.  The test covers various aspects of the scanner's performance, including lightmarker accuracy, slice thickness, homogeneity, noise, MTF, contrast, table positioning, and CTDI dose.\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\",\"Water Phantom\":\"128058Water\",\"Wire Phantom\":\"128058Wire\",\"Dosimeter\":\"130934\",\"CT-Ionisation Chamber\":\"001270\",\"CTDI Head phantom\":\"CTDI_H_171\",\"CTDI Body Phantom\":\"CTDI_B_171\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[{\"metric\":\"Scan Type\",\"value\":\"Sequence\"},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}},{\"metric\":\"UHR\",\"value\":\"false\"},{\"metric\":\"Shaped Filter\",\"value\":\"Standard\"},{\"metric\":\"Sn Filter\",\"value\":\"false\"}]},\"testdata\":{\"body\":{\"parameters\":[{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":286.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Kernel\",\"value\":\"Br40f\"},{\"metric\":\"Window Width\",\"value\":{\"value\":350.0,\"unit\":\"HU\"}},{\"metric\":\"Window Center\",\"value\":{\"value\":50.0,\"unit\":\"HU\"}},{\"metric\":\"FoV\",\"value\":{\"value\":250.0,\"unit\":\"mm\"}}],\"resultados\":[{\"metric\":\"DLP\",\"value\":{\"value\":25.82,\"unit\":\"mGy/100mAs\"},\"tolerance\":{\"lower_bound\":{\"value\":19.76,\"unit\":\"mGy/100mAs\"},\"upper_bound\":{\"value\":28.84,\"unit\":\"mGy/100mAs\"}},\"reference\":24.7}]},\"head\":{\"parameters\":[{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":345.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Head\"},{\"metric\":\"Kernel\",\"value\":\"Hr40f\"},{\"metric\":\"Window Width\",\"value\":{\"value\":500.0,\"unit\":\"HU\"}},{\"metric\":\"Window Center\",\"value\":{\"value\":0.0,\"unit\":\"HU\"}},{\"metric\":\"FoV\",\"value\":{\"value\":250.0,\"unit\":\"mm\"}}],\"resultados\":[{\"metric\":\"DLP\",\"value\":{\"value\":25.97,\"unit\":\"mGy/100mAs\"},\"tolerance\":{\"lower_bound\":{\"value\":19.86,\"unit\":\"mGy/100mAs\"},\"upper_bound\":{\"value\":28.84,\"unit\":\"mGy/100mAs\"}},\"reference\":24.82}]}}}", "Homogeneity": "{\"description\":{\"description\":\"Tube Voltage is measured with an internal voltage divider for scans with all nominal tube voltages.\"},\"commonParameters\":{\"Equipment\":{\"Scan Type\":\"Sequence\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[{\"metric\":\"Current\",\"value\":{\"value\":13.0,\"unit\":\"mA\"}},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"UHR\",\"value\":\"false\"},{\"metric\":\"Shaped Filter\",\"value\":\"Standard\"},{\"metric\":\"Sn Filter\",\"value\":\"false\"},{\"metric\":\"Body Region\",\"value\":\"Body\"}]},\"testdata\":{\"parameters\":[],\"resultados\":[{\"Voltage\":{\"value\":140.0,\"unit\":\"kV\"},\"Current\":{\"value\":13.0,\"unit\":\"mA\"},\"Result\":[{\"metric\":\"Result\",\"value\":{\"value\":139.98,\"unit\":\"kV\"},\"tolerance\":{\"lower_bound\":{\"value\":126.0,\"unit\":\"kV\"},\"upper_bound\":{\"value\":154.0,\"unit\":\"kV\"}},\"status\":\"In Tol.\"}],\"status\":\"OK\"},{\"Voltage\":{\"value\":120.0,\"unit\":\"kV\"},\"Current\":{\"value\":13.0,\"unit\":\"mA\"},\"Result\":[{\"metric\":\"Result\",\"value\":{\"value\":119.98,\"unit\":\"kV\"},\"tolerance\":{\"lower_bound\":{\"value\":108.0,\"unit\":\"kV\"},\"upper_bound\":{\"value\":132.0,\"unit\":\"kV\"}},\"status\":\"In Tol.\"}],\"status\":\"OK\"},{\"Voltage\":{\"value\":70.0,\"unit\":\"kV\"},\"Current\":{\"value\":13.0,\"unit\":\"mA\"},\"Result\":[{\"metric\":\"Result\",\"value\":{\"value\":69.97,\"unit\":\"kV\"},\"tolerance\":{\"lower_bound\":{\"value\":63.0,\"unit\":\"kV\"},\"upper_bound\":{\"value\":77.0,\"unit\":\"kV\"}},\"status\":\"In Tol.\"}],\"status\":\"OK\"}]}}", "Noise": "{\"description\":{\"description\":\"The tomographic section thickness is evaluated by measuring the width of the image of an inclined aluminium ramp at the intersection of the ramp with the slice. The width is defined as the Full Width at Half Maximum (FWHM) of the baseline-corrected CT value profile. The influence of the reconstruction kernel and the influence of the cone angle on the measured width are considered. The measurement is performed for two sets of scan parameters, representing a typical head mode and a typical body mode. The evaluation is performed for at least the outer slice of one edge, the outer slice of the other edge, and one of the central slices.\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[{\"metric\":\"Scan Type\",\"value\":\"Sequence\"},{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Number of Images\",\"value\":{\"value\":3.0,\"unit\":\"\"}},{\"metric\":\"Slice Width Reconstructed\",\"value\":{\"value\":5.0,\"unit\":\"mm\"}},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}},{\"metric\":\"UHR\",\"value\":\"false\"},{\"metric\":\"Shaped Filter\",\"value\":\"Standard\"},{\"metric\":\"Sn Filter\",\"value\":\"false\"},{\"metric\":\"Window Width\",\"value\":{\"value\":500.0,\"unit\":\"HU\"}},{\"metric\":\"Window Center\",\"value\":{\"value\":50.0,\"unit\":\"HU\"}},{\"metric\":\"FoV\",\"value\":{\"value\":120.0,\"unit\":\"mm\"}}]},\"testdata\":{\"bodypediatric\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Voltage\",\"value\":{\"value\":100.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":192.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Kernel\",\"value\":\"Br40f\"},{\"metric\":\"Radius of ROIs\",\"value\":{\"value\":[15.0,10.0],\"unit\":\"mm\"}}],\"resultados\":[]},\"head\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Current\",\"value\":{\"value\":345.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Head\"},{\"metric\":\"Kernel\",\"value\":\"Hr40f\"}],\"resultados\":[{\"metric\":\"Slice 1\",\"value\":{\"value\":5.07,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.1,\"unit\":\"mm\"},\"upper_bound\":{\"value\":6.0,\"unit\":\"mm\"}},\"reference\":5.1},{\"metric\":\"Slice 2\",\"value\":{\"value\":4.9,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":5.93,\"unit\":\"mm\"}},\"reference\":4.93},{\"metric\":\"Slice 3\",\"value\":{\"value\":5.03,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":5.98,\"unit\":\"mm\"}},\"reference\":4.98}]},\"headpediatric\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Voltage\",\"value\":{\"value\":100.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":256.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Head\"},{\"metric\":\"Kernel\",\"value\":\"Hr40f\"},{\"metric\":\"Radius of ROIs\",\"value\":{\"value\":[10.0,10.0],\"unit\":\"mm\"}}],\"resultados\":[]},\"body\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Current\",\"value\":{\"value\":286.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Kernel\",\"value\":\"Br40f\"}],\"resultados\":[{\"metric\":\"Slice 1\",\"value\":{\"value\":5.18,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.14,\"unit\":\"mm\"},\"upper_bound\":{\"value\":6.0,\"unit\":\"mm\"}},\"reference\":5.14},{\"metric\":\"Slice 2\",\"value\":{\"value\":4.93,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":5.96,\"unit\":\"mm\"}},\"reference\":4.96},{\"metric\":\"Slice 3\",\"value\":{\"value\":5.06,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":6.0,\"unit\":\"mm\"}},\"reference\":5.0}]}}}", "MTF": "{\"description\":{\"description\":\"The tomographic section thickness is evaluated by measuring the width of the image of an inclined aluminium ramp at the intersection of the ramp with the slice. The width is defined as the Full Width at Half Maximum (FWHM) of the baseline-corrected CT value profile. The influence of the reconstruction kernel and the influence of the cone angle on the measured width are considered. The measurement is performed for two sets of scan parameters, representing a typical head mode and a typical body mode. The evaluation is performed for at least the outer slice of one edge, the outer slice of the other edge, and one of the central slices.\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[{\"metric\":\"Scan Type\",\"value\":\"Sequence\"},{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Number of Images\",\"value\":{\"value\":3.0,\"unit\":\"\"}},{\"metric\":\"Slice Width Reconstructed\",\"value\":{\"value\":5.0,\"unit\":\"mm\"}},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}},{\"metric\":\"UHR\",\"value\":\"false\"},{\"metric\":\"Shaped Filter\",\"value\":\"Standard\"},{\"metric\":\"Sn Filter\",\"value\":\"false\"},{\"metric\":\"Window Width\",\"value\":{\"value\":500.0,\"unit\":\"HU\"}},{\"metric\":\"Window Center\",\"value\":{\"value\":50.0,\"unit\":\"HU\"}},{\"metric\":\"FoV\",\"value\":{\"value\":120.0,\"unit\":\"mm\"}}]},\"testdata\":{\"bodypediatric\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Voltage\",\"value\":{\"value\":100.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":192.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Kernel\",\"value\":\"Br40f\"},{\"metric\":\"Radius of ROIs\",\"value\":{\"value\":15.0,\"unit\":\"mm\"}},{\"metric\":\"Radius of Peripheral ROI\",\"value\":{\"value\":10.0,\"unit\":\"mm\"}}],\"resultados\":[]},\"head\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Current\",\"value\":{\"value\":345.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Head\"},{\"metric\":\"Kernel\",\"value\":\"Hr40f\"}],\"resultados\":[{\"metric\":\"Slice 1\",\"value\":{\"value\":5.07,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.1,\"unit\":\"mm\"},\"upper_bound\":{\"value\":6.0,\"unit\":\"mm\"}},\"reference\":5.1},{\"metric\":\"Slice 2\",\"value\":{\"value\":4.9,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":5.93,\"unit\":\"mm\"}},\"reference\":4.93},{\"metric\":\"Slice 3\",\"value\":{\"value\":5.03,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":5.98,\"unit\":\"mm\"}},\"reference\":4.98}]},\"headpediatric\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Voltage\",\"value\":{\"value\":100.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":256.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Head\"},{\"metric\":\"Kernel\",\"value\":\"Hr40f\"},{\"metric\":\"Radius of ROIs\",\"value\":{\"value\":10.0,\"unit\":\"mm\"}},{\"metric\":\"Radius of Peripheral ROI\",\"value\":{\"value\":10.0,\"unit\":\"mm\"}}],\"resultados\":[]},\"body\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Current\",\"value\":{\"value\":286.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Kernel\",\"value\":\"Br40f\"}],\"resultados\":[{\"metric\":\"Slice 1\",\"value\":{\"value\":5.18,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.14,\"unit\":\"mm\"},\"upper_bound\":{\"value\":6.0,\"unit\":\"mm\"}},\"reference\":5.14},{\"metric\":\"Slice 2\",\"value\":{\"value\":4.93,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":5.96,\"unit\":\"mm\"}},\"reference\":4.96},{\"metric\":\"Slice 3\",\"value\":{\"value\":5.06,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":4.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":6.0,\"unit\":\"mm\"}},\"reference\":5.0}]}}}", "Contrast": "{\"description\":{\"description\":\"Contrast Scale is evaluated from the mean CT numbers in a central Region of Interest (ROI), measured from a scan of a cylindrical water phantom of 20 cm diameter and a scan without phantom. Attenuation coefficients of 0 1/cm for air and 0.192 1/cm for water are taken for the evaluation. Evaluation is performed for a typical body mode.\"},\"commonParameters\":{\"Equipment\":{\"Water Phantom\":\"128058Water\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[{\"metric\":\"Scan Type\",\"value\":\"Sequence\"},{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":286.0,\"unit\":\"mA\"}},{\"metric\":\"Slice Width Reconstructed\",\"value\":{\"value\":5.0,\"unit\":\"mm\"}},{\"metric\":\"Number of Images\",\"value\":{\"value\":3.0,\"unit\":\"\"}},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"UHR\",\"value\":\"false\"},{\"metric\":\"Shaped Filter\",\"value\":\"Standard\"},{\"metric\":\"Sn Filter\",\"value\":\"false\"},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Window Width\",\"value\":{\"value\":500.0,\"unit\":\"HU\"}},{\"metric\":\"Window Center\",\"value\":{\"value\":0.0,\"unit\":\"HU\"}},{\"metric\":\"FoV\",\"value\":{\"value\":250.0,\"unit\":\"mm\"}},{\"metric\":\"Kernel\",\"value\":\"Br40f\"}]},\"testdata\":{\"body\":{\"parameters\":[],\"resultados\":[]}}}", "Table Positioning": "{\"description\":{\"description\":\"Este documento contiene los resultados de las pruebas de constancia realizadas en un equipo SOMATOM go.Sim con n\u00famero de serie 128058.  Las pruebas incluyen calibraci\u00f3n, verificaci\u00f3n de marcadores de luz, posicionamiento del tom\u00f3grafo, grosor de la secci\u00f3n, homogeneidad, ruido, MTF, contraste, posicionamiento de la mesa, dosis CTDI, y voltaje del tubo.\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\",\"Water Phantom\":\"128058Water\",\"Water Phantom Large\":\"-\",\"Wire Phantom\":\"128058Wire\",\"Dosimeter\":\"130934\",\"CT-Ionisation Chamber\":\"001270\",\"CTDI Head phantom\":\"CTDI_H_171\",\"CTDI Body Phantom\":\"CTDI_B_171\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[{\"metric\":\"Scan Type\",\"value\":\"Sequence\"},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}},{\"metric\":\"UHR\",\"value\":\"false\"},{\"metric\":\"Shaped Filter\",\"value\":\"Standard\"},{\"metric\":\"Sn Filter\",\"value\":\"false\"}]},\"testdata\":{\"parameters\":[{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":286.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Kernel\",\"value\":\"Br40f\"},{\"metric\":\"Window Width\",\"value\":{\"value\":350.0,\"unit\":\"HU\"}},{\"metric\":\"Window Center\",\"value\":{\"value\":50.0,\"unit\":\"HU\"}},{\"metric\":\"FoV\",\"value\":{\"value\":250.0,\"unit\":\"mm\"}}],\"resultados\":[{\"name\":\"Table Positioning\",\"Continous\":{\"metric\":\"Position 1\",\"value\":{\"value\":-300.0,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":-301.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":-299.0,\"unit\":\"mm\"}}},\"Stepwise\":{\"metric\":\"Position 1\",\"value\":{\"value\":-300.0,\"unit\":\"mm\"},\"tolerance\":{\"lower_bound\":{\"value\":-301.0,\"unit\":\"mm\"},\"upper_bound\":{\"value\":-299.0,\"unit\":\"mm\"}}}}]}}", "CTDI Dose": "{\"description\":{\"description\":\"The tomographic section thickness is evaluated by measuring the width of the image of an inclined aluminium ramp at the intersection of the ramp with the slice. The width is defined as the Full Width at Half Maximum (FWHM) of the baseline-corrected CT value profile. The influence of the reconstruction kernel and the influence of the cone angle on the measured width are considered. The measurement is performed for two sets of scan parameters, representing a typical head mode and a typical body mode. The evaluation is performed for at least the outer slice of one edge, the outer slice of the other edge, and one of the central slices.\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[{\"metric\":\"Scan Type\",\"value\":\"Sequence\"},{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Number of Images\",\"value\":{\"value\":3.0,\"unit\":\"\"}},{\"metric\":\"Slice Width Reconstructed\",\"value\":{\"value\":5.0,\"unit\":\"mm\"}},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}},{\"metric\":\"UHR\",\"value\":\"false\"},{\"metric\":\"Shaped Filter\",\"value\":\"Standard\"},{\"metric\":\"Sn Filter\",\"value\":\"false\"},{\"metric\":\"Window Width\",\"value\":{\"value\":500.0,\"unit\":\"HU\"}},{\"metric\":\"Window Center\",\"value\":{\"value\":50.0,\"unit\":\"HU\"}},{\"metric\":\"FoV\",\"value\":{\"value\":120.0,\"unit\":\"mm\"}}]},\"testdata\":{\"body\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Current\",\"value\":{\"value\":286.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Kernel\",\"value\":\"Br40f\"}],\"resultados\":[]},\"bodypediatric\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Voltage\",\"value\":{\"value\":100.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":192.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Kernel\",\"value\":\"Br40f\"},{\"metric\":\"Radius of ROIs\",\"value\":{\"value\":[15.0,10.0],\"unit\":\"mm\"}}],\"resultados\":[]},\"head\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":345.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Head\"},{\"metric\":\"Kernel\",\"value\":\"Hr40f\"},{\"metric\":\"Radius of ROIs\",\"value\":{\"value\":[10.0,10.0],\"unit\":\"mm\"}}],\"resultados\":[]},\"headpediatric\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Voltage\",\"value\":{\"value\":100.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":256.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Head\"},{\"metric\":\"Kernel\",\"value\":\"Hr40f\"},{\"metric\":\"Radius of ROIs\",\"value\":{\"value\":[10.0,10.0],\"unit\":\"mm\"}}],\"resultados\":[]}}}", "CTDI Head": "{\"description\":{\"description\":\"The tomographic section thickness is evaluated by measuring the width of the image of an inclined aluminium ramp at the intersection of the ramp with the slice. The width is defined as the Full Width at Half Maximum (FWHM) of the baseline-corrected CT value profile. The influence of the reconstruction kernel and the influence of the cone angle on the measured width are considered. The measurement is performed for two sets of scan parameters, representing a typical head mode and a typical body mode. The evaluation is performed for at least the outer slice of one edge, the outer slice of the other edge, and one of the central slices.\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[{\"metric\":\"Scan Type\",\"value\":\"Sequence\"},{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Number of Images\",\"value\":{\"value\":3.0,\"unit\":\"\"}},{\"metric\":\"Slice Width Reconstructed\",\"value\":{\"value\":5.0,\"unit\":\"mm\"}},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}},{\"metric\":\"UHR\",\"value\":\"false\"},{\"metric\":\"Shaped Filter\",\"value\":\"Standard\"},{\"metric\":\"Sn Filter\",\"value\":\"false\"},{\"metric\":\"Window Width\",\"value\":{\"value\":500.0,\"unit\":\"HU\"}},{\"metric\":\"Window Center\",\"value\":{\"value\":50.0,\"unit\":\"HU\"}},{\"metric\":\"FoV\",\"value\":{\"value\":120.0,\"unit\":\"mm\"}}]},\"testdata\":{\"head\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Current\",\"value\":{\"value\":345.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Head\"},{\"metric\":\"Kernel\",\"value\":\"Hr40f\"}],\"resultados\":[]},\"headpediatric\":{\"parameters\":[{\"metric\":\"System A\",\"value\":\"\"},{\"metric\":\"Voltage\",\"value\":{\"value\":100.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":256.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":1.0,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Head\"},{\"metric\":\"Kernel\",\"value\":\"Hr40f\"},{\"metric\":\"Radius of Central ROI\",\"value\":{\"value\":10.0,\"unit\":\"mm\"}},{\"metric\":\"Radius of Peripheral ROI\",\"value\":{\"value\":10.0,\"unit\":\"mm\"}}],\"resultados\":[]}}}", "CTDI Body": "{\"description\":{\"description\":\"SOMATOM go.Sim Constancy report. This report contains the results of the constancy tests performed on the SOMATOM go.Sim CT scanner. The tests performed include: Calibration, Lightmarker (Constancy), Sagittal/Coronal Lightmarker (Constancy), Topogram Positioning (Constancy), Slice (Constancy), Homogeneity (Constancy), Noise (Constancy), MTF (Constancy), Contrast (Constancy), Table Positioning (Constancy), CTDI Dose (Constancy), CTDI Head (Constancy), CTDI Body (Constancy), and Tube Voltage (Constancy).\"},\"commonParameters\":{\"Equipment\":{\"Slice Phantom\":\"128058Slice\",\"Water Phantom\":\"128058Water\",\"Water Phantom Large\":\"-\",\"Wire Phantom\":\"128058Wire\",\"Wire Phantom Type\":\"Wire in Air\",\"Dosimeter\":\"130934\",\"CT-Ionisation Chamber\":\"001270\",\"CTDI Head phantom\":\"CTDI_H_171\",\"CTDI Body Phantom\":\"CTDI_B_171\"},\"Last_calibration\":\"22 de marzo de 2021\",\"parameters\":[{\"metric\":\"Scan Type\",\"value\":\"Sequence\"},{\"metric\":\"UHR\",\"value\":\"false\"},{\"metric\":\"Shaped Filter\",\"value\":\"Standard\"},{\"metric\":\"Sn Filter\",\"value\":\"false\"}]},\"testdata\":{\"body\":{\"parameters\":[{\"metric\":\"Voltage\",\"value\":{\"value\":120.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":286.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Kernel\",\"value\":\"Br40f\"},{\"metric\":\"Window Width\",\"value\":{\"value\":350.0,\"unit\":\"HU\"}},{\"metric\":\"Window Center\",\"value\":{\"value\":50.0,\"unit\":\"HU\"}},{\"metric\":\"FoV\",\"value\":{\"value\":250.0,\"unit\":\"mm\"}},{\"metric\":\"Number of Images\",\"value\":{\"value\":3.0,\"unit\":\"\"}},{\"metric\":\"Slice Width Reconstructed\",\"value\":{\"value\":5.0,\"unit\":\"mm\"}},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}}],\"resultados\":[{\"DLP\":{\"value\":70.88,\"unit\":\"mGy*cm\"},\"Result\":[{\"metric\":\"Result\",\"value\":{\"value\":25.82,\"unit\":\"mGy/100mAs\"},\"tolerance\":{\"lower_bound\":{\"value\":19.76,\"unit\":\"mGy/100mAs\"},\"upper_bound\":{\"value\":28.84,\"unit\":\"mGy/100mAs\"}},\"reference\":24.7}],\"status\":\"OK\"}]},\"bodypediatric\":{\"parameters\":[{\"metric\":\"Voltage\",\"value\":{\"value\":100.0,\"unit\":\"kV\"}},{\"metric\":\"Current\",\"value\":{\"value\":192.0,\"unit\":\"mA\"}},{\"metric\":\"Scan Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Rotation Time\",\"value\":{\"value\":0.5,\"unit\":\"s\"}},{\"metric\":\"Body Region\",\"value\":\"Body\"},{\"metric\":\"Number of Images\",\"value\":{\"value\":3.0,\"unit\":\"\"}},{\"metric\":\"Slice Width Reconstructed\",\"value\":{\"value\":5.0,\"unit\":\"mm\"}},{\"metric\":\"Collimation\",\"value\":{\"value\":[32.0,0.6],\"unit\":\"mm\"}}],\"resultados\":[{\"DLP\":{\"value\":32.01,\"unit\":\"mGy*cm\"},\"Result\":[{\"metric\":\"Result\",\"value\":{\"value\":17.37,\"unit\":\"mGy/100mAs\"},\"tolerance\":{\"lower_bound\":{\"value\":13.27,\"unit\":\"mGy/100mAs\"},\"upper_bound\":{\"value\":19.25,\"unit\":\"mGy/100mAs\"}},\"reference\":16.59}],\"status\":\"OK\"}]}}}"}
+{
+    "Calibration": {
+        "calibration": [
+            {
+                "Mode": "32x0.6mm 120kV 0.5s small (BASE)",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "32x0.6mm 120kV 0.5s large",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "32x0.6mm (Sn) 100kV 0.5s small (BASE)",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "32x0.6mm (Sn) 100kV 0.5s large",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "1x5mm 120kV 0.5s small (BASE)",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "1x10mm 120kV 0.5s small (BASE)",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "1x10mm 120kV 0.5s large",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "3x5mm 120kV 0.5s small (BASE)",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "3x5mm 120kV 0.5s large",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "3x3mm 120kV 0.5s small (BASE)",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "3x3mm 120kV 0.5s large",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            },
+            {
+                "Mode": "6x0.6mm 130kV 1.0s small (BASE)",
+                "starttime": "15 de diciembre de 2023",
+                "status": "OK"
+            }
+        ]
+    },
+    "Lightmarker": {
+        "description": {
+            "description": "For the test of the lightmarkers, the system phantom is centered and aligned so that the lightmarkers hit the engraved notches on the phantom. From the image of the phantom, scanned with narrow collimation, the congruence of the engraved notches with the scan plane, as well as the sagittal and coronal planes, are tested."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": []
+        },
+        "modedescription": "120kV; 32x0.6mm; Body; Aa",
+        "result": {
+            "value": 0.0,
+            "unit": "mm"
+        },
+        "tolerance": {
+            "lower_bound": {
+                "value": -2.0,
+                "unit": "mm"
+            },
+            "upper_bound": {
+                "value": 2.0,
+                "unit": "mm"
+            }
+        },
+        "status": "OK"
+    },
+    "Sagittal/Coronal Lightmarker": {
+        "description": {
+            "description": "For the test of the lightmarkers, the system phantom is centered and aligned so that the lightmarkers hit the engraved notches on the phantom. From the image of the phantom, scanned with narrow collimation, the congruence of the engraved notches with the scan plane, as well as the sagittal and coronal planes, are tested."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": []
+        },
+        "modedescription": "120kV; 32x0.6mm; Body; Aa",
+        "result": {
+            "value": [
+                0.0,
+                1.0
+            ],
+            "unit": "mm"
+        },
+        "tolerance": {
+            "lower_bound": {
+                "value": -2.0,
+                "unit": "mm"
+            },
+            "upper_bound": {
+                "value": 2.0,
+                "unit": "mm"
+            }
+        },
+        "status": "OK"
+    },
+    "Topogram Positioning": {
+        "description": {
+            "description": "In the Topogram image of the system phantom, the position of a tomogram scan with narrow collimation is selected for the engraved notches in the phantom. From the recorded tomogram image of the phantom, the congruence of the engraved notches with the scan plane is inspected."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": []
+        },
+        "modedescription": "120kV; 32x0.6mm; Body; Aa;",
+        "result": {
+            "value": 0.0,
+            "unit": "mm"
+        },
+        "tolerance": {
+            "lower_bound": {
+                "value": -2.0,
+                "unit": "mm"
+            },
+            "upper_bound": {
+                "value": 2.0,
+                "unit": "mm"
+            }
+        },
+        "status": "OK"
+    },
+    "Slice": {
+        "description": {
+            "description": "This document contains the results of a constancy test performed on a SOMATOM go.Sim CT scanner.  The test covers various aspects of the scanner's performance, including lightmarker accuracy, slice thickness, image homogeneity, noise, MTF, contrast, table positioning, and CTDI dose."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice",
+                "Water Phantom": "128058Water",
+                "Wire Phantom": "128058Wire",
+                "Dosimeter": "130934",
+                "CT-Ionisation Chamber": "001270",
+                "CTDI Head phantom": "CTDI_H_171",
+                "CTDI Body Phantom": "CTDI_B_171"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Scan Type",
+                    "value": "Sequence"
+                },
+                {
+                    "metric": "Collimation",
+                    "value": {
+                        "value": [
+                            32.0,
+                            0.6
+                        ],
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                },
+                {
+                    "metric": "Number of Images",
+                    "value": {
+                        "value": 3.0,
+                        "unit": ""
+                    }
+                },
+                {
+                    "metric": "Slice Width Reconstructed",
+                    "value": {
+                        "value": 5.0,
+                        "unit": "mm"
+                    }
+                }
+            ]
+        },
+        "testdata": {
+            "body": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 286.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Body"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Br40f"
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "CTDI Dose",
+                        "value": {
+                            "value": 25.82,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 19.76,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 28.84,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 24.7
+                    },
+                    {
+                        "metric": "CTDI Body",
+                        "value": {
+                            "value": 8.34,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 6.21,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 9.21,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 7.77
+                    }
+                ]
+            },
+            "head": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 345.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Head"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Hr40f"
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "CTDI Dose",
+                        "value": {
+                            "value": 25.97,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 19.86,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 28.84,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 24.82
+                    },
+                    {
+                        "metric": "CTDI Head",
+                        "value": {
+                            "value": 17.64,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 13.31,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 19.36,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 16.63
+                    }
+                ]
+            }
+        }
+    },
+    "Homogeneity": {
+        "description": {
+            "description": "The tomographic section thickness is evaluated by measuring the width of the image of an inclined aluminium ramp at the intersection of the ramp with the slice. The width is defined as the Full Width at Half Maximum (FWHM) of the baseline-corrected CT value profile. The influence of the reconstruction kernel and the influence of the cone angle on the measured width are considered. The measurement is performed for two sets of scan parameters, representing a typical head mode and a typical body mode. The evaluation is performed for at least the outer slice of one edge, the outer slice of the other edge, and one of the central slices."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Scan Type",
+                    "value": "Sequence"
+                },
+                {
+                    "metric": "Voltage",
+                    "value": {
+                        "value": 120.0,
+                        "unit": "kV"
+                    }
+                },
+                {
+                    "metric": "Number of Images",
+                    "value": {
+                        "value": 3.0,
+                        "unit": ""
+                    }
+                },
+                {
+                    "metric": "Slice Width Reconstructed",
+                    "value": {
+                        "value": 5.0,
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "Collimation",
+                    "value": {
+                        "value": [
+                            32.0,
+                            0.6
+                        ],
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                },
+                {
+                    "metric": "Window Width",
+                    "value": {
+                        "value": 500.0,
+                        "unit": "HU"
+                    }
+                },
+                {
+                    "metric": "Window Center",
+                    "value": {
+                        "value": 50.0,
+                        "unit": "HU"
+                    }
+                },
+                {
+                    "metric": "FoV",
+                    "value": {
+                        "value": 120.0,
+                        "unit": "mm"
+                    }
+                }
+            ]
+        },
+        "testdata": {
+            "bodypediatric": {
+                "parameters": [
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 15.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultadogeneral": [
+                    {
+                        "metric": "Water Value Results for System A [HU]",
+                        "value": {
+                            "value": [
+                                -0.7,
+                                -0.62,
+                                -0.72
+                            ],
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -3.94,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 4.0,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 0.06
+                    }
+                ],
+                "resultados": [
+                    {
+                        "name": "Slice 1",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -0.7,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -3.94,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 4.0,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.06
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 0.8,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.01,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.99,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.01
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 1.15,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.18,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.82,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.18
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": 0.78,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.84,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.16,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.16
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 1.13,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.79,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.21,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.21
+                        }
+                    },
+                    {
+                        "name": "Slice 2",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -0.62,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -3.29,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 4.0,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.71
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 0.64,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.47,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.53,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.47
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 0.83,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.3,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.7,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.3
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": 0.9,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.59,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.41,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.59
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 0.81,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.55,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.45,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.55
+                        }
+                    },
+                    {
+                        "name": "Slice 3",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -0.72,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -3.32,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 4.0,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.68
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 0.46,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.98,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.02,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.98
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 0.23,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.58,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.42,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.58
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": 0.25,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.71,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.29,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.71
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 0.42,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.62,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.38,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.62
+                        }
+                    }
+                ]
+            },
+            "head": {
+                "parameters": [
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultadogeneral": [
+                    {
+                        "metric": "Water Value Results for System A [HU]",
+                        "value": {
+                            "value": [
+                                -1.8,
+                                -1.81,
+                                -2.35
+                            ],
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -4.0,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.11,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": -0.89
+                    }
+                ],
+                "resultados": [
+                    {
+                        "name": "Slice 1",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -1.8,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -4.0,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 3.11,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.89
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 1.25,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.62,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.38,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.38
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 1.49,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.39,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.61,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.61
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": 1.28,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.52,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.48,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.48
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 1.16,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.75,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.25,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.25
+                        }
+                    },
+                    {
+                        "name": "Slice 2",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -1.81,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -4.0,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.53,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -1.47
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 1.29,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.06,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.94,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.94
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 1.33,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.11,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.89,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.89
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": 1.18,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.13,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.87,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.87
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 1.14,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.17,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.83,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.83
+                        }
+                    },
+                    {
+                        "name": "Slice 3",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -2.35,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -4.0,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.3,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -1.7
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 1.66,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.33,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.67,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.67
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 1.53,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.24,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.76,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.76
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": 1.48,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.22,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.78,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.78
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 1.46,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.16,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.84,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.84
+                        }
+                    }
+                ]
+            },
+            "headpediatric": {
+                "parameters": [
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultadogeneral": [
+                    {
+                        "metric": "Water Value Results for System A [HU]",
+                        "value": {
+                            "value": [
+                                -1.2,
+                                -1.26,
+                                -1.44
+                            ],
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -4.0,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.32,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": -0.68
+                    }
+                ],
+                "resultados": [
+                    {
+                        "name": "Slice 1",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -1.2,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -4.0,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 3.32,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.68
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 0.64,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.13,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.87,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.13
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 0.22,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.08,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.92,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.08
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": 0.46,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.94,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.06,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.06
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 0.33,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.1,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.9,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.1
+                        }
+                    },
+                    {
+                        "name": "Slice 2",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -1.26,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -4.0,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 3.83,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.17
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 0.47,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.61,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.39,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.61
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 0.25,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.7,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.3,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.7
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": 0.33,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.56,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.44,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.56
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 0.43,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.5,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.5,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.5
+                        }
+                    },
+                    {
+                        "name": "Slice 3",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -1.44,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -4.0,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 3.6,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.4
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 0.22,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -3.07,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 0.93,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -1.07
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 0.15,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.98,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.02,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.98
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": -0.02,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.56,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.44,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.56
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 0.02,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -2.73,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 1.27,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.73
+                        }
+                    }
+                ]
+            },
+            "body": {
+                "parameters": [
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultadogeneral": [
+                    {
+                        "metric": "Water Value Results for System A [HU]",
+                        "value": {
+                            "value": [
+                                -0.76,
+                                -1.43,
+                                -1.33
+                            ],
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -4.0,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.52,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": -0.48
+                    }
+                ],
+                "resultados": [
+                    {
+                        "name": "Slice 1",
+                        "Center": {
+                            "metric": "Center",
+                            "value": {
+                                "value": -0.76,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -4.0,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 3.52,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": -0.48
+                        },
+                        "Diff3": {
+                            "metric": "Diff.3",
+                            "value": {
+                                "value": 1.13,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.42,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.58,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.58
+                        },
+                        "Diff6": {
+                            "metric": "Diff.6",
+                            "value": {
+                                "value": 0.86,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.28,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.72,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.72
+                        },
+                        "Diff9": {
+                            "metric": "Diff.9",
+                            "value": {
+                                "value": 0.93,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.43,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.57,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.57
+                        },
+                        "Diff12": {
+                            "metric": "Diff.12",
+                            "value": {
+                                "value": 1.04,
+                                "unit": "HU"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": -1.56,
+                                    "unit": "HU"
+                                },
+                                "upper_bound": {
+                                    "value": 2.44,
+                                    "unit": "HU"
+                                }
+                            },
+                            "reference": 0.44
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "Noise": {
+        "description": {
+            "description": "Constancy test for SOMATOM go.Sim.  The test evaluates various aspects of the system, including lightmarkers, topogram positioning, slice thickness, homogeneity, noise, MTF, contrast, table positioning, and CTDI dose.  Measurements are performed for typical body, typical pediatric body, typical head, and typical pediatric head modes."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice",
+                "Water Phantom": "128058Water",
+                "Wire Phantom": "128058Wire",
+                "Dosimeter": "130934",
+                "CT-Ionisation Chamber": "001270",
+                "CTDI Head phantom": "CTDI_H_171",
+                "CTDI Body Phantom": "CTDI_B_171"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Scan Type",
+                    "value": "Sequence"
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                }
+            ]
+        },
+        "testdata": {
+            "bodypediatric": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 100.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 192.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Body"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Br40f"
+                    },
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 15.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "Water Value",
+                        "value": {
+                            "value": -0.7,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -3.94,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 4.0,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 0.06
+                    },
+                    {
+                        "metric": "Noise",
+                        "value": {
+                            "value": 7.48,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 7.08,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 8.65,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 7.87
+                    },
+                    {
+                        "metric": "CTDI Body",
+                        "value": {
+                            "value": 5.15,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.83,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 5.63,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 4.78
+                    },
+                    {
+                        "metric": "MTF 50%",
+                        "value": {
+                            "value": 3.81,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.42,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 4.18,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 3.8
+                    },
+                    {
+                        "metric": "MTF 10%",
+                        "value": {
+                            "value": 6.27,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 5.63,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 6.89,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 6.26
+                    }
+                ]
+            },
+            "head": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 345.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Head"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Hr40f"
+                    },
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "Water Value",
+                        "value": {
+                            "value": -1.8,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -4.0,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.11,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": -0.89
+                    },
+                    {
+                        "metric": "Noise",
+                        "value": {
+                            "value": 3.32,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.05,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.73,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 3.39
+                    },
+                    {
+                        "metric": "CTDI Head",
+                        "value": {
+                            "value": 17.64,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 13.31,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 19.36,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 16.63
+                    },
+                    {
+                        "metric": "CTDI Dose",
+                        "value": {
+                            "value": 25.97,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 19.86,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 28.84,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 24.82
+                    },
+                    {
+                        "metric": "MTF 50%",
+                        "value": {
+                            "value": 3.38,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.07,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 3.75,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 3.39
+                    },
+                    {
+                        "metric": "MTF 10%",
+                        "value": {
+                            "value": 6.19,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 5.57,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 6.81,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 6.19
+                    }
+                ]
+            },
+            "headpediatric": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 100.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 256.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Head"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Hr40f"
+                    },
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "Water Value",
+                        "value": {
+                            "value": -1.2,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -4.0,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.32,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": -0.68
+                    },
+                    {
+                        "metric": "Noise",
+                        "value": {
+                            "value": 4.87,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 4.47,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 5.47,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 4.97
+                    },
+                    {
+                        "metric": "CTDI Head",
+                        "value": {
+                            "value": 11.25,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 8.48,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 12.31,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 10.6
+                    },
+                    {
+                        "metric": "CTDI Dose",
+                        "value": {
+                            "value": 17.38,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 13.28,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 19.25,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 16.6
+                    },
+                    {
+                        "metric": "MTF 50%",
+                        "value": {
+                            "value": 3.4,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.07,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 3.75,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 3.38
+                    },
+                    {
+                        "metric": "MTF 10%",
+                        "value": {
+                            "value": 6.2,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 5.57,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 6.81,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 6.19
+                    }
+                ]
+            },
+            "body": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 286.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Body"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Br40f"
+                    },
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "Water Value",
+                        "value": {
+                            "value": -0.76,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -4.0,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.52,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": -0.48
+                    },
+                    {
+                        "metric": "Noise",
+                        "value": {
+                            "value": 4.91,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 4.53,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 5.53,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 5.03
+                    },
+                    {
+                        "metric": "CTDI Body",
+                        "value": {
+                            "value": 8.34,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 6.21,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 9.21,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 7.77
+                    },
+                    {
+                        "metric": "CTDI Dose",
+                        "value": {
+                            "value": 25.82,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 19.76,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 28.84,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 24.7
+                    },
+                    {
+                        "metric": "Contrast Scale",
+                        "value": {
+                            "value": 0.000192,
+                            "unit": "1/HUcm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 0.000189,
+                                "unit": "1/HUcm"
+                            },
+                            "upper_bound": {
+                                "value": 0.000195,
+                                "unit": "1/HUcm"
+                            }
+                        },
+                        "reference": 0.0
+                    },
+                    {
+                        "metric": "MTF 50%",
+                        "value": {
+                            "value": 3.8,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.42,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 4.18,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 3.79
+                    },
+                    {
+                        "metric": "MTF 10%",
+                        "value": {
+                            "value": 6.27,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 5.63,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 6.89,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 6.25
+                    }
+                ]
+            }
+        }
+    },
+    "MTF": {
+        "description": {
+            "description": "Constancy test for SOMATOM go.Sim CT scanner."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice",
+                "Water Phantom": "128058Water",
+                "Wire Phantom": "128058Wire",
+                "Dosimeter": "130934",
+                "CT-Ionisation Chamber": "001270",
+                "CTDI Head phantom": "CTDI_H_171",
+                "CTDI Body Phantom": "CTDI_B_171"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Scan Type",
+                    "value": "Sequence"
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                }
+            ]
+        },
+        "testdata": {
+            "bodypediatric": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 100.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 192.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Body"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Br40f"
+                    },
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 15.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "Water Value",
+                        "value": {
+                            "value": -0.7,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -3.94,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 4.0,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 0.06
+                    },
+                    {
+                        "metric": "Noise",
+                        "value": {
+                            "value": 7.48,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 7.08,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 8.65,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 7.87
+                    },
+                    {
+                        "metric": "CTDI Body",
+                        "value": {
+                            "value": 5.15,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.83,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 5.63,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 4.78
+                    },
+                    {
+                        "metric": "MTF 50%",
+                        "value": {
+                            "value": 3.81,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.42,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 4.18,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 3.8
+                    },
+                    {
+                        "metric": "MTF 10%",
+                        "value": {
+                            "value": 6.27,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 5.63,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 6.89,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 6.26
+                    }
+                ]
+            },
+            "head": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 345.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Head"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Hr40f"
+                    },
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "Water Value",
+                        "value": {
+                            "value": -1.8,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -4.0,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.11,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": -0.89
+                    },
+                    {
+                        "metric": "Noise",
+                        "value": {
+                            "value": 3.32,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.05,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.73,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 3.39
+                    },
+                    {
+                        "metric": "CTDI Head",
+                        "value": {
+                            "value": 17.64,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 13.31,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 19.36,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 16.63
+                    },
+                    {
+                        "metric": "CTDI Dose",
+                        "value": {
+                            "value": 25.97,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 19.86,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 28.84,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 24.82
+                    },
+                    {
+                        "metric": "MTF 50%",
+                        "value": {
+                            "value": 3.38,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.07,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 3.75,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 3.39
+                    },
+                    {
+                        "metric": "MTF 10%",
+                        "value": {
+                            "value": 6.19,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 5.57,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 6.81,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 6.19
+                    }
+                ]
+            },
+            "headpediatric": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 100.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 256.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Head"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Hr40f"
+                    },
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "Water Value",
+                        "value": {
+                            "value": -1.2,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -4.0,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.32,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": -0.68
+                    },
+                    {
+                        "metric": "Noise",
+                        "value": {
+                            "value": 4.87,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 4.47,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 5.47,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 4.97
+                    },
+                    {
+                        "metric": "CTDI Head",
+                        "value": {
+                            "value": 11.25,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 8.48,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 12.31,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 10.6
+                    },
+                    {
+                        "metric": "CTDI Dose",
+                        "value": {
+                            "value": 17.38,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 13.28,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 19.25,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 16.6
+                    },
+                    {
+                        "metric": "MTF 50%",
+                        "value": {
+                            "value": 3.4,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.07,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 3.75,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 3.38
+                    },
+                    {
+                        "metric": "MTF 10%",
+                        "value": {
+                            "value": 6.2,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 5.57,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 6.81,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 6.19
+                    }
+                ]
+            },
+            "body": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 286.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Body"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Br40f"
+                    },
+                    {
+                        "metric": "Radius of Central ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Radius of Peripheral ROI",
+                        "value": {
+                            "value": 10.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "metric": "Water Value",
+                        "value": {
+                            "value": -0.76,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -4.0,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 3.52,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": -0.48
+                    },
+                    {
+                        "metric": "Noise",
+                        "value": {
+                            "value": 4.91,
+                            "unit": "HU"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 4.53,
+                                "unit": "HU"
+                            },
+                            "upper_bound": {
+                                "value": 5.53,
+                                "unit": "HU"
+                            }
+                        },
+                        "reference": 5.03
+                    },
+                    {
+                        "metric": "CTDI Body",
+                        "value": {
+                            "value": 8.34,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 6.21,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 9.21,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 7.77
+                    },
+                    {
+                        "metric": "CTDI Dose",
+                        "value": {
+                            "value": 25.82,
+                            "unit": "mGy/100mAs"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 19.76,
+                                "unit": "mGy/100mAs"
+                            },
+                            "upper_bound": {
+                                "value": 28.84,
+                                "unit": "mGy/100mAs"
+                            }
+                        },
+                        "reference": 24.7
+                    },
+                    {
+                        "metric": "MTF 50%",
+                        "value": {
+                            "value": 3.8,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 3.42,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 4.18,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 3.79
+                    },
+                    {
+                        "metric": "MTF 10%",
+                        "value": {
+                            "value": 6.27,
+                            "unit": "lp/cm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": 5.63,
+                                "unit": "lp/cm"
+                            },
+                            "upper_bound": {
+                                "value": 6.89,
+                                "unit": "lp/cm"
+                            }
+                        },
+                        "reference": 6.25
+                    }
+                ]
+            }
+        }
+    },
+    "Contrast": {
+        "description": {
+            "description": "Contrast Scale is evaluated from the mean CT numbers in a central Region of Interest (ROI), measured from a scan of a cylindrical water phantom of 20 cm diameter and a scan without phantom. Attenuation coefficients of 0 1/cm for air and 0.192 1/cm for water are taken for the evaluation. Evaluation is performed for a typical body mode."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Water Phantom": "128058Water"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Scan Type",
+                    "value": "Sequence"
+                },
+                {
+                    "metric": "Voltage",
+                    "value": {
+                        "value": 120.0,
+                        "unit": "kV"
+                    }
+                },
+                {
+                    "metric": "Current",
+                    "value": {
+                        "value": 286.0,
+                        "unit": "mA"
+                    }
+                },
+                {
+                    "metric": "Slice Width Reconstructed",
+                    "value": {
+                        "value": 5.0,
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "Number of Images",
+                    "value": {
+                        "value": 3.0,
+                        "unit": ""
+                    }
+                },
+                {
+                    "metric": "Collimation",
+                    "value": {
+                        "value": [
+                            32.0,
+                            0.6
+                        ],
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "Scan Time",
+                    "value": {
+                        "value": 0.5,
+                        "unit": "s"
+                    }
+                },
+                {
+                    "metric": "Rotation Time",
+                    "value": {
+                        "value": 0.5,
+                        "unit": "s"
+                    }
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                },
+                {
+                    "metric": "Body Region",
+                    "value": "Body"
+                },
+                {
+                    "metric": "Window Width",
+                    "value": {
+                        "value": 500.0,
+                        "unit": "HU"
+                    }
+                },
+                {
+                    "metric": "Window Center",
+                    "value": {
+                        "value": 0.0,
+                        "unit": "HU"
+                    }
+                },
+                {
+                    "metric": "FoV",
+                    "value": {
+                        "value": 250.0,
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "Kernel",
+                    "value": "Br40f"
+                }
+            ]
+        },
+        "testdata": {
+            "body": {
+                "parameters": [],
+                "resultados": []
+            }
+        }
+    },
+    "Table Positioning": {
+        "description": {
+            "description": "Este documento contiene los resultados de las pruebas de constancia realizadas en el equipo SOMATOM go.Sim con n\u00famero de serie 128058."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice",
+                "Water Phantom": "128058Water",
+                "Wire Phantom": "128058Wire",
+                "Dosimeter": "130934",
+                "CT-Ionisation Chamber": "001270",
+                "CTDI Head phantom": "CTDI_H_171",
+                "CTDI Body Phantom": "CTDI_B_171"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Scan Type",
+                    "value": "Sequence"
+                },
+                {
+                    "metric": "Collimation",
+                    "value": {
+                        "value": [
+                            32.0,
+                            0.6
+                        ],
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                }
+            ]
+        },
+        "testdata": {
+            "parameters": [
+                {
+                    "metric": "Voltage",
+                    "value": {
+                        "value": 120.0,
+                        "unit": "kV"
+                    }
+                },
+                {
+                    "metric": "Current",
+                    "value": {
+                        "value": 286.0,
+                        "unit": "mA"
+                    }
+                },
+                {
+                    "metric": "Scan Time",
+                    "value": {
+                        "value": 0.5,
+                        "unit": "s"
+                    }
+                },
+                {
+                    "metric": "Rotation Time",
+                    "value": {
+                        "value": 0.5,
+                        "unit": "s"
+                    }
+                },
+                {
+                    "metric": "Body Region",
+                    "value": "Body"
+                },
+                {
+                    "metric": "Kernel",
+                    "value": "Br40f"
+                }
+            ],
+            "resultados": [
+                {
+                    "name": "Table Positioning",
+                    "Continous": {
+                        "metric": "Position 1",
+                        "value": {
+                            "value": -300.0,
+                            "unit": "mm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -301.0,
+                                "unit": "mm"
+                            },
+                            "upper_bound": {
+                                "value": -299.0,
+                                "unit": "mm"
+                            }
+                        }
+                    },
+                    "Stepwise": {
+                        "metric": "Position 1",
+                        "value": {
+                            "value": -300.0,
+                            "unit": "mm"
+                        },
+                        "tolerance": {
+                            "lower_bound": {
+                                "value": -301.0,
+                                "unit": "mm"
+                            },
+                            "upper_bound": {
+                                "value": -299.0,
+                                "unit": "mm"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "CTDI Dose": {
+        "description": {
+            "description": "Constancy test for SOMATOM go.Sim.  The report includes tests for various parameters such as lightmarkers, slice thickness, homogeneity, noise, MTF, contrast, table positioning, and CTDI dose.  The tests are performed in typical body, typical pediatric body, typical head, and typical pediatric head modes."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice",
+                "Water Phantom": "128058Water",
+                "Wire Phantom": "128058Wire",
+                "Dosimeter": "130934",
+                "CT-Ionisation Chamber": "001270",
+                "CTDI Head phantom": "CTDI_H_171",
+                "CTDI Body Phantom": "CTDI_B_171"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Scan Type",
+                    "value": "Sequence"
+                },
+                {
+                    "metric": "Collimation",
+                    "value": {
+                        "value": [
+                            32.0,
+                            0.6
+                        ],
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                }
+            ]
+        },
+        "testdata": {
+            "body": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 286.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Body"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Br40f"
+                    },
+                    {
+                        "metric": "Window Width",
+                        "value": {
+                            "value": 350.0,
+                            "unit": "HU"
+                        }
+                    },
+                    {
+                        "metric": "Window Center",
+                        "value": {
+                            "value": 50.0,
+                            "unit": "HU"
+                        }
+                    },
+                    {
+                        "metric": "FoV",
+                        "value": {
+                            "value": 250.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "DLP": {
+                            "value": 70.88,
+                            "unit": "mGy*cm"
+                        },
+                        "Result": [
+                            {
+                                "metric": "Result",
+                                "value": {
+                                    "value": 25.82,
+                                    "unit": "mGy/100mAs"
+                                },
+                                "tolerance": {
+                                    "lower_bound": {
+                                        "value": 19.76,
+                                        "unit": "mGy/100mAs"
+                                    },
+                                    "upper_bound": {
+                                        "value": 28.84,
+                                        "unit": "mGy/100mAs"
+                                    }
+                                },
+                                "reference": 24.7
+                            }
+                        ],
+                        "status": "OK"
+                    }
+                ]
+            },
+            "bodypediatric": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 100.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 192.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Body"
+                    }
+                ],
+                "resultados": [
+                    {
+                        "DLP": {
+                            "value": 32.01,
+                            "unit": "mGy*cm"
+                        },
+                        "Result": [
+                            {
+                                "metric": "Result",
+                                "value": {
+                                    "value": 17.37,
+                                    "unit": "mGy/100mAs"
+                                },
+                                "tolerance": {
+                                    "lower_bound": {
+                                        "value": 13.27,
+                                        "unit": "mGy/100mAs"
+                                    },
+                                    "upper_bound": {
+                                        "value": 19.25,
+                                        "unit": "mGy/100mAs"
+                                    }
+                                },
+                                "reference": 16.59
+                            }
+                        ],
+                        "status": "OK"
+                    }
+                ]
+            },
+            "head": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 345.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Head"
+                    }
+                ],
+                "resultados": [
+                    {
+                        "DLP": {
+                            "value": 172.0,
+                            "unit": "mGy*cm"
+                        },
+                        "Result": [
+                            {
+                                "metric": "Result",
+                                "value": {
+                                    "value": 25.97,
+                                    "unit": "mGy/100mAs"
+                                },
+                                "tolerance": {
+                                    "lower_bound": {
+                                        "value": 19.86,
+                                        "unit": "mGy/100mAs"
+                                    },
+                                    "upper_bound": {
+                                        "value": 28.84,
+                                        "unit": "mGy/100mAs"
+                                    }
+                                },
+                                "reference": 24.82
+                            }
+                        ],
+                        "status": "OK"
+                    }
+                ]
+            },
+            "headpediatric": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 100.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 256.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Head"
+                    }
+                ],
+                "resultados": [
+                    {
+                        "DLP": {
+                            "value": 85.43,
+                            "unit": "mGy*cm"
+                        },
+                        "Result": [
+                            {
+                                "metric": "Result",
+                                "value": {
+                                    "value": 17.38,
+                                    "unit": "mGy/100mAs"
+                                },
+                                "tolerance": {
+                                    "lower_bound": {
+                                        "value": 13.28,
+                                        "unit": "mGy/100mAs"
+                                    },
+                                    "upper_bound": {
+                                        "value": 19.25,
+                                        "unit": "mGy/100mAs"
+                                    }
+                                },
+                                "reference": 16.6
+                            }
+                        ],
+                        "status": "OK"
+                    }
+                ]
+            }
+        }
+    },
+    "CTDI Head": {
+        "description": {
+            "description": "Este documento contiene los resultados de las pruebas de constancia realizadas en un equipo SOMATOM go.Sim con n\u00famero de serie 128058. Las pruebas incluyen calibraci\u00f3n, lightmarker, posicionamiento del topograma, slice, homogeneidad, ruido, MTF, contraste, posicionamiento de la mesa, CTDI dosis, CTDI cabeza y CTDI cuerpo, y voltaje del tubo.  Se realizan pruebas para modos t\u00edpicos de cabeza y cuerpo, as\u00ed como para modos pedi\u00e1tricos."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice",
+                "Water Phantom": "128058Water",
+                "Water Phantom Large": "-",
+                "Wire Phantom": "128058Wire",
+                "Wire Phantom Type": "Wire in Air",
+                "Dosimeter": "130934",
+                "CT-Ionisation Chamber": "001270",
+                "CTDI Head phantom": "CTDI_H_171",
+                "CTDI Body Phantom": "CTDI_B_171"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Scan Type",
+                    "value": "Sequence"
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                }
+            ]
+        },
+        "testdata": {
+            "head": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 345.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Head"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Hr40f"
+                    },
+                    {
+                        "metric": "Slice Width Reconstructed",
+                        "value": {
+                            "value": 5.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Number of Images",
+                        "value": {
+                            "value": 3.0,
+                            "unit": ""
+                        }
+                    },
+                    {
+                        "metric": "Collimation",
+                        "value": {
+                            "value": [
+                                32.0,
+                                0.6
+                            ],
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Window Width",
+                        "value": {
+                            "value": 500.0,
+                            "unit": "HU"
+                        }
+                    },
+                    {
+                        "metric": "Window Center",
+                        "value": {
+                            "value": 0.0,
+                            "unit": "HU"
+                        }
+                    },
+                    {
+                        "metric": "FoV",
+                        "value": {
+                            "value": 250.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "DLPCenter": {
+                            "value": 112.3,
+                            "unit": "mGy*cm"
+                        },
+                        "DLPSurface": {
+                            "value": 119.1,
+                            "unit": "mGy*cm"
+                        },
+                        "Result": [
+                            {
+                                "metric": "Typical head mode",
+                                "value": {
+                                    "value": 17.64,
+                                    "unit": "mGy/100mAs"
+                                },
+                                "tolerance": {
+                                    "lower_bound": {
+                                        "value": 13.31,
+                                        "unit": "mGy/100mAs"
+                                    },
+                                    "upper_bound": {
+                                        "value": 19.36,
+                                        "unit": "mGy/100mAs"
+                                    }
+                                },
+                                "reference": 16.63
+                            }
+                        ]
+                    }
+                ]
+            },
+            "headpediatric": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 100.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 256.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 1.0,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Head"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Hr40f"
+                    },
+                    {
+                        "metric": "Slice Width Reconstructed",
+                        "value": {
+                            "value": 5.0,
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Number of Images",
+                        "value": {
+                            "value": 3.0,
+                            "unit": ""
+                        }
+                    },
+                    {
+                        "metric": "Collimation",
+                        "value": {
+                            "value": [
+                                32.0,
+                                0.6
+                            ],
+                            "unit": "mm"
+                        }
+                    },
+                    {
+                        "metric": "Window Width",
+                        "value": {
+                            "value": 500.0,
+                            "unit": "HU"
+                        }
+                    },
+                    {
+                        "metric": "Window Center",
+                        "value": {
+                            "value": 0.0,
+                            "unit": "HU"
+                        }
+                    },
+                    {
+                        "metric": "FoV",
+                        "value": {
+                            "value": 250.0,
+                            "unit": "mm"
+                        }
+                    }
+                ],
+                "resultados": [
+                    {
+                        "DLPCenter": {
+                            "value": 52.7,
+                            "unit": "mGy*cm"
+                        },
+                        "DLPSurface": {
+                            "value": 56.6,
+                            "unit": "mGy*cm"
+                        },
+                        "Result": [
+                            {
+                                "metric": "Typical pediatric head mode",
+                                "value": {
+                                    "value": 11.25,
+                                    "unit": "mGy/100mAs"
+                                },
+                                "tolerance": {
+                                    "lower_bound": {
+                                        "value": 8.48,
+                                        "unit": "mGy/100mAs"
+                                    },
+                                    "upper_bound": {
+                                        "value": 12.31,
+                                        "unit": "mGy/100mAs"
+                                    }
+                                },
+                                "reference": 10.6
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "CTDI Body": {
+        "description": {
+            "description": "Este documento contiene los resultados de las pruebas de constancia realizadas en un equipo SOMATOM go.Sim con n\u00famero de serie 128058.  Se incluyen pruebas de calibraci\u00f3n, luz marcadores, posicionamiento, homogeneidad, ruido, MTF, contraste, posicionamiento de la mesa y dosis CTDI."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Slice Phantom": "128058Slice",
+                "Water Phantom": "128058Water",
+                "Wire Phantom": "128058Wire",
+                "Dosimeter": "130934",
+                "CT-Ionisation Chamber": "001270",
+                "CTDI Head phantom": "CTDI_H_171",
+                "CTDI Body Phantom": "CTDI_B_171"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Scan Type",
+                    "value": "Sequence"
+                },
+                {
+                    "metric": "Collimation",
+                    "value": {
+                        "value": [
+                            32.0,
+                            0.6
+                        ],
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                },
+                {
+                    "metric": "Window Width",
+                    "value": {
+                        "value": 500.0,
+                        "unit": "HU"
+                    }
+                },
+                {
+                    "metric": "Window Center",
+                    "value": {
+                        "value": 0.0,
+                        "unit": "HU"
+                    }
+                },
+                {
+                    "metric": "FoV",
+                    "value": {
+                        "value": 250.0,
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "Number of Images",
+                    "value": {
+                        "value": 3.0,
+                        "unit": ""
+                    }
+                },
+                {
+                    "metric": "Slice Width Reconstructed",
+                    "value": {
+                        "value": 5.0,
+                        "unit": "mm"
+                    }
+                }
+            ]
+        },
+        "testdata": {
+            "body": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 120.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 286.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Body"
+                    },
+                    {
+                        "metric": "Kernel",
+                        "value": "Br40f"
+                    }
+                ],
+                "resultados": [
+                    {
+                        "DLP": {
+                            "value": 70.88,
+                            "unit": "mGy*cm"
+                        },
+                        "Result": [
+                            {
+                                "metric": "Result",
+                                "value": {
+                                    "value": 25.82,
+                                    "unit": "mGy/100mAs"
+                                },
+                                "tolerance": {
+                                    "lower_bound": {
+                                        "value": 19.76,
+                                        "unit": "mGy/100mAs"
+                                    },
+                                    "upper_bound": {
+                                        "value": 28.84,
+                                        "unit": "mGy/100mAs"
+                                    }
+                                },
+                                "reference": 24.7
+                            }
+                        ],
+                        "status": "OK"
+                    }
+                ]
+            },
+            "bodypediatric": {
+                "parameters": [
+                    {
+                        "metric": "Voltage",
+                        "value": {
+                            "value": 100.0,
+                            "unit": "kV"
+                        }
+                    },
+                    {
+                        "metric": "Current",
+                        "value": {
+                            "value": 192.0,
+                            "unit": "mA"
+                        }
+                    },
+                    {
+                        "metric": "Scan Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Rotation Time",
+                        "value": {
+                            "value": 0.5,
+                            "unit": "s"
+                        }
+                    },
+                    {
+                        "metric": "Body Region",
+                        "value": "Body"
+                    }
+                ],
+                "resultados": [
+                    {
+                        "DLP": {
+                            "value": 32.01,
+                            "unit": "mGy*cm"
+                        },
+                        "Result": [
+                            {
+                                "metric": "Result",
+                                "value": {
+                                    "value": 17.37,
+                                    "unit": "mGy/100mAs"
+                                },
+                                "tolerance": {
+                                    "lower_bound": {
+                                        "value": 13.27,
+                                        "unit": "mGy/100mAs"
+                                    },
+                                    "upper_bound": {
+                                        "value": 19.25,
+                                        "unit": "mGy/100mAs"
+                                    }
+                                },
+                                "reference": 16.59
+                            }
+                        ],
+                        "status": "OK"
+                    }
+                ]
+            }
+        }
+    },
+    "Tube Voltage": {
+        "description": {
+            "description": "Tube Voltage is measured with an internal voltage divider for scans with all nominal tube voltages."
+        },
+        "commonParameters": {
+            "Equipment": {
+                "Scan Type": "Sequence"
+            },
+            "Last_calibration": "22 de marzo de 2021",
+            "parameters": [
+                {
+                    "metric": "Current",
+                    "value": {
+                        "value": 13.0,
+                        "unit": "mA"
+                    }
+                },
+                {
+                    "metric": "Collimation",
+                    "value": {
+                        "value": [
+                            32.0,
+                            0.6
+                        ],
+                        "unit": "mm"
+                    }
+                },
+                {
+                    "metric": "Scan Time",
+                    "value": {
+                        "value": 0.5,
+                        "unit": "s"
+                    }
+                },
+                {
+                    "metric": "Rotation Time",
+                    "value": {
+                        "value": 0.5,
+                        "unit": "s"
+                    }
+                },
+                {
+                    "metric": "UHR",
+                    "value": "false"
+                },
+                {
+                    "metric": "Shaped Filter",
+                    "value": "Standard"
+                },
+                {
+                    "metric": "Sn Filter",
+                    "value": "false"
+                },
+                {
+                    "metric": "Body Region",
+                    "value": "Body"
+                }
+            ]
+        },
+        "testdata": {
+            "parameters": [],
+            "resultados": [
+                {
+                    "Voltage": {
+                        "value": 140.0,
+                        "unit": "kV"
+                    },
+                    "Current": {
+                        "value": 13.0,
+                        "unit": "mA"
+                    },
+                    "Result": [
+                        {
+                            "metric": "Result",
+                            "value": {
+                                "value": 139.98,
+                                "unit": "kV"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": 126.0,
+                                    "unit": "kV"
+                                },
+                                "upper_bound": {
+                                    "value": 154.0,
+                                    "unit": "kV"
+                                }
+                            },
+                            "status": "In Tol."
+                        }
+                    ],
+                    "status": "OK"
+                },
+                {
+                    "Voltage": {
+                        "value": 120.0,
+                        "unit": "kV"
+                    },
+                    "Current": {
+                        "value": 13.0,
+                        "unit": "mA"
+                    },
+                    "Result": [
+                        {
+                            "metric": "Result",
+                            "value": {
+                                "value": 119.98,
+                                "unit": "kV"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": 108.0,
+                                    "unit": "kV"
+                                },
+                                "upper_bound": {
+                                    "value": 132.0,
+                                    "unit": "kV"
+                                }
+                            },
+                            "status": "In Tol."
+                        }
+                    ],
+                    "status": "OK"
+                },
+                {
+                    "Voltage": {
+                        "value": 70.0,
+                        "unit": "kV"
+                    },
+                    "Current": {
+                        "value": 13.0,
+                        "unit": "mA"
+                    },
+                    "Result": [
+                        {
+                            "metric": "Result",
+                            "value": {
+                                "value": 69.97,
+                                "unit": "kV"
+                            },
+                            "tolerance": {
+                                "lower_bound": {
+                                    "value": 63.0,
+                                    "unit": "kV"
+                                },
+                                "upper_bound": {
+                                    "value": 77.0,
+                                    "unit": "kV"
+                                }
+                            },
+                            "status": "In Tol."
+                        }
+                    ],
+                    "status": "OK"
+                }
+            ]
+        }
+    }
+}

@@ -33,7 +33,6 @@ class CTDI(BaseModel):
     DLPCenter: Optional["ValueWithUnit"] = None
     DLPSurface: Optional["ValueWithUnit"] = None
     Result: List["ResultwithReference"]
-    status: Optional[str] = None
 
 class CTDIair(BaseModel):
     DLP: Optional["ValueWithUnit"] = None
@@ -44,6 +43,9 @@ class Calibration(BaseModel):
     Mode: Optional[str] = None
     starttime: Optional[str] = None
     status: Optional[str] = None
+
+class Calibrations(BaseModel):
+    calibration: List["Calibration"]
 
 class Chapter(BaseModel):
     title: Optional[str] = None
@@ -56,7 +58,7 @@ class CommonParameters(BaseModel):
     parameters: List["Parameter"]
 
 class Contrast(BaseModel):
-    name: Optional[str] = None
+    Slice: Optional[int] = None
     Water: Optional["Result"] = None
     CTair: Optional["Result"] = None
     Contrast: Optional["Result"] = None

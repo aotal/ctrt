@@ -54,7 +54,7 @@ class BamlAsyncClient:
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
-    ) -> types.Calibration:
+    ) -> types.Calibrations:
       __tb__ = baml_options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
@@ -71,7 +71,7 @@ class BamlAsyncClient:
         tb,
         __cr__,
       )
-      return cast(types.Calibration, raw.cast_to(types, types))
+      return cast(types.Calibrations, raw.cast_to(types, types))
     
     async def CTRT_Contrast_test(
         self,
@@ -525,7 +525,7 @@ class BamlStreamClient:
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
-    ) -> baml_py.BamlStream[partial_types.Calibration, types.Calibration]:
+    ) -> baml_py.BamlStream[partial_types.Calibrations, types.Calibrations]:
       __tb__ = baml_options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
@@ -544,10 +544,10 @@ class BamlStreamClient:
         __cr__,
       )
 
-      return baml_py.BamlStream[partial_types.Calibration, types.Calibration](
+      return baml_py.BamlStream[partial_types.Calibrations, types.Calibrations](
         raw,
-        lambda x: cast(partial_types.Calibration, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Calibration, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Calibrations, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Calibrations, x.cast_to(types, types)),
         self.__ctx_manager.get(),
       )
     

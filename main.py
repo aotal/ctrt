@@ -1,7 +1,8 @@
 # Import the baml client (We call it `b` for short)
 from baml_client import b
 # Import the Resume type, which is now a Pydantic model!
-from baml_client.types import Resume, Test, Chapter, Calibration
+import baml_client.types as types
+from baml_client.types import *
 
 def pdf2text(ruta_pdf):
   """Extrae el contenido en texto de un archivo PDF.
@@ -42,13 +43,13 @@ def SacarJSON(resume_text=pdf2markdown('files/CTRT.pdf'),section_name="prueba"):
     print(new_section_name)
     #resume = b.ExtractTest(resume_text,section_name)
     #resume = b.ExtractChapterDetails(resume_text)
-    resume=getattr(b,"CTRT_Tube_test")(resume_text)
+    resume=getattr(b,"CTRT_Sagitalcoronal_test")(resume_text)
     #resume = b.CTRT_Contrast_test(resume_text)
     #resume = b.ExtractTest(resume_text, section_name)
     # Fully type-checked and validated!
     #assert isinstance(resume, Chapter)
     # save the resume to a json file
-    print(resume.model_dump_json())
+    #print(resume.model_dump_json())
     with open(new_section_name+'.json', 'w') as f:
         f.write(resume.model_dump_json())
     return None
@@ -69,13 +70,43 @@ def ObtainJSON(file, pruebas_path='files/llave.json'):
     index=dict(b.CTRT_Indice(texto))
     for prueba in pruebas:
       # Apply the function of b called prueba to texto
-      a=getattr(b,pruebas[prueba])(texto)
-      assert isinstance(a, Calibration)
-    # save the resume to a json file
+      a = getattr(b, pruebas[prueba])(texto)
+      # Parse the JSON string returned by model_dump_json()
+      # Append to output the parsed dictionary
       with open('tmp/'+pruebas[prueba]+'.json', 'w') as f:
-        json.dump(a.model_dump_json(), f)
+        f.write(a.model_dump_json())
+    # Converts all output files to a single JSON file
+    for prueba in pruebas:
+        with open('tmp/'+pruebas[prueba]+'.json', 'r') as f:
+            output[pruebas[prueba]] = json.load(f)
+    with open('output.json', 'w') as f:
+        json.dump(output, f, indent=4)
     return None
-    
+
+def ObtainJSON_file(file, pruebas_path='files/llave.json'):
+    import json
+    output = {}
+    with open(pruebas_path, 'r') as f:
+        pruebas = json.load(f)
+
+    texto = pdf2text(file)
+    index = dict(b.CTRT_Indice(texto))
+    print(index)
+
+    for prueba in pruebas:
+        # Apply the function of b called prueba to texto
+        a = getattr(b, pruebas[prueba]["test"])(texto)
+        # Parse the JSON string returned by model_dump_json()
+        # Append to output the parsed dictionary
+        expected_type = getattr(types, pruebas[prueba]["datatype"])
+        #print(prueba, expected_type)
+        assert isinstance(a, expected_type)
+        output[prueba] = json.loads(a.model_dump_json())
+
+    with open('output.json', 'w') as f:
+        json.dump(output, f, indent=4)
+
+    return None
 
 def main():
    #listarfunciones()
@@ -84,7 +115,7 @@ def main():
     # save the resume to a markdown file
     #with open('CTRT.txt', 'w') as f:
         #f.write(a)
-    ObtainJSON('files/CTRT.pdf')
+    ObtainJSON_file('files/CTRT.pdf')
     return None
 
 if __name__ == '__main__':

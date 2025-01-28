@@ -1,0 +1,1196 @@
+{
+    "description": {
+      "description": "El documento describe los resultados de las pruebas de constancia realizadas en un equipo de tomografía computarizada SOMATOM go.Sim.  Las pruebas incluyen calibración, verificación de marcadores de luz, posicionamiento de topogramas, espesor de corte, homogeneidad, ruido, MTF, contraste, posicionamiento de la mesa, y dosis CTDI."
+    },
+    "commonParameters": {
+      "Equipment": {
+        "Slice Phantom": "128058Slice",
+        "Water Phantom": "128058Water",
+        "Water Phantom Large": "-",
+        "Wire Phantom": "128058Wire",
+        "Wire Phantom Type": "Wire in Air",
+        "Dosimeter": "130934",
+        "CT-Ionisation Chamber": "001270",
+        "CTDI Head phantom": "CTDI_H_171",
+        "CTDI Body Phantom": "CTDI_B_171"
+      },
+      "Last_calibration": "22 de marzo de 2021",
+      "parameters": [
+        {
+          "metric": "Scan Type",
+          "value": "Sequence"
+        },
+        {
+          "metric": "UHR",
+          "value": "false"
+        },
+        {
+          "metric": "Shaped Filter",
+          "value": "Standard"
+        },
+        {
+          "metric": "Sn Filter",
+          "value": "false"
+        }
+      ]
+    },
+    "testdata": {
+      "bodypediatric": {
+        "parameters": [
+          {
+            "metric": "Voltage",
+            "value": {
+              "value": 100,
+              "unit": "kV"
+            }
+          },
+          {
+            "metric": "Current",
+            "value": {
+              "value": 192,
+              "unit": "mA"
+            }
+          },
+          {
+            "metric": "Scan Time",
+            "value": {
+              "value": 0.5,
+              "unit": "s"
+            }
+          },
+          {
+            "metric": "Rotation Time",
+            "value": {
+              "value": 0.5,
+              "unit": "s"
+            }
+          },
+          {
+            "metric": "Body Region",
+            "value": "Body"
+          },
+          {
+            "metric": "Kernel",
+            "value": "Br40f"
+          },
+          {
+            "metric": "Radius of Central ROI",
+            "value": {
+              "value": 15,
+              "unit": "mm"
+            }
+          },
+          {
+            "metric": "Radius of Peripheral ROI",
+            "value": {
+              "value": 10,
+              "unit": "mm"
+            }
+          }
+        ],
+        "resultadogeneral": [
+          {
+            "metric": "Water Value Results for System A [HU]",
+            "value": {
+              "value": [
+                -0.7,
+                -0.62,
+                -0.72
+              ],
+              "unit": "HU"
+            },
+            "tolerance": {
+              "lower_bound": {
+                "value": [
+                  -3.94,
+                  -3.29,
+                  -3.32
+                ],
+                "unit": "HU"
+              },
+              "upper_bound": {
+                "value": [
+                  4,
+                  4,
+                  4
+                ],
+                "unit": "HU"
+              }
+            },
+            "reference": 0.06
+          }
+        ],
+        "resultados": [
+          {
+            "name": "Slice 1",
+            "Center": {
+              "metric": "Center",
+              "value": {
+                "value": -0.7,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -3.94,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 4,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.06
+            },
+            "Diff3": {
+              "metric": "Diff.3",
+              "value": {
+                "value": 0.8,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.01,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.99,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.01
+            },
+            "Diff6": {
+              "metric": "Diff.6",
+              "value": {
+                "value": 1.15,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.18,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.82,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.18
+            },
+            "Diff9": {
+              "metric": "Diff.9",
+              "value": {
+                "value": 0.78,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.84,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.16,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.16
+            },
+            "Diff12": {
+              "metric": "Diff.12",
+              "value": {
+                "value": 1.13,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.79,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.21,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.21
+            }
+          },
+          {
+            "name": "Slice 2",
+            "Center": {
+              "metric": "Center",
+              "value": {
+                "value": -0.62,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -3.29,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 4,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.71
+            },
+            "Diff3": {
+              "metric": "Diff.3",
+              "value": {
+                "value": 0.64,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.47,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.53,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.47
+            },
+            "Diff6": {
+              "metric": "Diff.6",
+              "value": {
+                "value": 0.83,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.3,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.7,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.3
+            },
+            "Diff9": {
+              "metric": "Diff.9",
+              "value": {
+                "value": 0.9,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.59,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.41,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.59
+            },
+            "Diff12": {
+              "metric": "Diff.12",
+              "value": {
+                "value": 0.81,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.55,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.45,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.55
+            }
+          },
+          {
+            "name": "Slice 3",
+            "Center": {
+              "metric": "Center",
+              "value": {
+                "value": -0.72,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -3.32,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 4,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.68
+            },
+            "Diff3": {
+              "metric": "Diff.3",
+              "value": {
+                "value": 0.46,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.98,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.02,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.98
+            },
+            "Diff6": {
+              "metric": "Diff.6",
+              "value": {
+                "value": 0.23,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.58,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.42,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.58
+            },
+            "Diff9": {
+              "metric": "Diff.9",
+              "value": {
+                "value": 0.25,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.71,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.29,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.71
+            },
+            "Diff12": {
+              "metric": "Diff.12",
+              "value": {
+                "value": 0.42,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.62,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.38,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.62
+            }
+          }
+        ]
+      },
+      "head": {
+        "parameters": [
+          {
+            "metric": "Voltage",
+            "value": {
+              "value": 120,
+              "unit": "kV"
+            }
+          },
+          {
+            "metric": "Current",
+            "value": {
+              "value": 345,
+              "unit": "mA"
+            }
+          },
+          {
+            "metric": "Scan Time",
+            "value": {
+              "value": 1,
+              "unit": "s"
+            }
+          },
+          {
+            "metric": "Rotation Time",
+            "value": {
+              "value": 1,
+              "unit": "s"
+            }
+          },
+          {
+            "metric": "Body Region",
+            "value": "Head"
+          },
+          {
+            "metric": "Kernel",
+            "value": "Hr40f"
+          },
+          {
+            "metric": "Radius of Central ROI",
+            "value": {
+              "value": 10,
+              "unit": "mm"
+            }
+          },
+          {
+            "metric": "Radius of Peripheral ROI",
+            "value": {
+              "value": 10,
+              "unit": "mm"
+            }
+          }
+        ],
+        "resultadogeneral": [
+          {
+            "metric": "Water Value Results for System A [HU]",
+            "value": {
+              "value": [
+                -1.8,
+                -1.81,
+                -2.35
+              ],
+              "unit": "HU"
+            },
+            "tolerance": {
+              "lower_bound": {
+                "value": [
+                  -4,
+                  -4,
+                  -4
+                ],
+                "unit": "HU"
+              },
+              "upper_bound": {
+                "value": [
+                  3.11,
+                  2.53,
+                  2.3
+                ],
+                "unit": "HU"
+              }
+            },
+            "reference": -0.89
+          }
+        ],
+        "resultados": [
+          {
+            "name": "Slice 1",
+            "Center": {
+              "metric": "Center",
+              "value": {
+                "value": -1.8,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -4,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 3.11,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.89
+            },
+            "Diff3": {
+              "metric": "Diff.3",
+              "value": {
+                "value": 1.25,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.62,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.38,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.38
+            },
+            "Diff6": {
+              "metric": "Diff.6",
+              "value": {
+                "value": 1.49,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.39,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.61,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.61
+            },
+            "Diff9": {
+              "metric": "Diff.9",
+              "value": {
+                "value": 1.28,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.52,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.48,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.48
+            },
+            "Diff12": {
+              "metric": "Diff.12",
+              "value": {
+                "value": 1.16,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.75,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.25,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.25
+            }
+          },
+          {
+            "name": "Slice 2",
+            "Center": {
+              "metric": "Center",
+              "value": {
+                "value": -1.81,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -4,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.53,
+                  "unit": "HU"
+                }
+              },
+              "reference": -1.47
+            },
+            "Diff3": {
+              "metric": "Diff.3",
+              "value": {
+                "value": 1.29,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.06,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.94,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.94
+            },
+            "Diff6": {
+              "metric": "Diff.6",
+              "value": {
+                "value": 1.33,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.11,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.89,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.89
+            },
+            "Diff9": {
+              "metric": "Diff.9",
+              "value": {
+                "value": 1.18,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.13,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.87,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.87
+            },
+            "Diff12": {
+              "metric": "Diff.12",
+              "value": {
+                "value": 1.14,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.17,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.83,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.83
+            }
+          },
+          {
+            "name": "Slice 3",
+            "Center": {
+              "metric": "Center",
+              "value": {
+                "value": -2.35,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -4,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.3,
+                  "unit": "HU"
+                }
+              },
+              "reference": -1.7
+            },
+            "Diff3": {
+              "metric": "Diff.3",
+              "value": {
+                "value": 1.66,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.33,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.67,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.67
+            },
+            "Diff6": {
+              "metric": "Diff.6",
+              "value": {
+                "value": 1.53,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.24,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.76,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.76
+            },
+            "Diff9": {
+              "metric": "Diff.9",
+              "value": {
+                "value": 1.48,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.22,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.78,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.78
+            },
+            "Diff12": {
+              "metric": "Diff.12",
+              "value": {
+                "value": 1.46,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.16,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.84,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.84
+            }
+          }
+        ]
+      },
+      "headpediatric": {
+        "parameters": [
+          {
+            "metric": "Voltage",
+            "value": {
+              "value": 100,
+              "unit": "kV"
+            }
+          },
+          {
+            "metric": "Current",
+            "value": {
+              "value": 256,
+              "unit": "mA"
+            }
+          },
+          {
+            "metric": "Scan Time",
+            "value": {
+              "value": 1,
+              "unit": "s"
+            }
+          },
+          {
+            "metric": "Rotation Time",
+            "value": {
+              "value": 1,
+              "unit": "s"
+            }
+          },
+          {
+            "metric": "Body Region",
+            "value": "Head"
+          },
+          {
+            "metric": "Kernel",
+            "value": "Hr40f"
+          },
+          {
+            "metric": "Radius of Central ROI",
+            "value": {
+              "value": 10,
+              "unit": "mm"
+            }
+          },
+          {
+            "metric": "Radius of Peripheral ROI",
+            "value": {
+              "value": 10,
+              "unit": "mm"
+            }
+          }
+        ],
+        "resultadogeneral": [
+          {
+            "metric": "Water Value Results for System A [HU]",
+            "value": {
+              "value": [
+                -1.2,
+                -1.26,
+                -1.44
+              ],
+              "unit": "HU"
+            },
+            "tolerance": {
+              "lower_bound": {
+                "value": [
+                  -4,
+                  -4,
+                  -4
+                ],
+                "unit": "HU"
+              },
+              "upper_bound": {
+                "value": [
+                  3.32,
+                  3.83,
+                  3.6
+                ],
+                "unit": "HU"
+              }
+            },
+            "reference": -0.68
+          }
+        ],
+        "resultados": [
+          {
+            "name": "Slice 1",
+            "Center": {
+              "metric": "Center",
+              "value": {
+                "value": -1.2,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -4,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 3.32,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.68
+            },
+            "Diff3": {
+              "metric": "Diff.3",
+              "value": {
+                "value": 0.64,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.13,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.87,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.13
+            },
+            "Diff6": {
+              "metric": "Diff.6",
+              "value": {
+                "value": 0.22,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.08,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.92,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.08
+            },
+            "Diff9": {
+              "metric": "Diff.9",
+              "value": {
+                "value": 0.46,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -1.94,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 2.06,
+                  "unit": "HU"
+                }
+              },
+              "reference": 0.06
+            },
+            "Diff12": {
+              "metric": "Diff.12",
+              "value": {
+                "value": 0.33,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.1,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.9,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.1
+            }
+          },
+          {
+            "name": "Slice 2",
+            "Center": {
+              "metric": "Center",
+              "value": {
+                "value": -1.26,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -4,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 3.83,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.17
+            },
+            "Diff3": {
+              "metric": "Diff.3",
+              "value": {
+                "value": 0.47,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.61,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.39,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.61
+            },
+            "Diff6": {
+              "metric": "Diff.6",
+              "value": {
+                "value": 0.25,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.7,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.3,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.7
+            },
+            "Diff9": {
+              "metric": "Diff.9",
+              "value": {
+                "value": 0.33,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.56,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.44,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.56
+            },
+            "Diff12": {
+              "metric": "Diff.12",
+              "value": {
+                "value": 0.43,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.5,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.5,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.5
+            }
+          },
+          {
+            "name": "Slice 3",
+            "Center": {
+              "metric": "Center",
+              "value": {
+                "value": -1.44,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -4,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 3.6,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.4
+            },
+            "Diff3": {
+              "metric": "Diff.3",
+              "value": {
+                "value": 0.22,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -3.07,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 0.93,
+                  "unit": "HU"
+                }
+              },
+              "reference": -1.07
+            },
+            "Diff6": {
+              "metric": "Diff.6",
+              "value": {
+                "value": 0.15,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.98,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.02,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.98
+            },
+            "Diff9": {
+              "metric": "Diff.9",
+              "value": {
+                "value": -0.02,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.56,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.44,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.56
+            },
+            "Diff12": {
+              "metric": "Diff.12",
+              "value": {
+                "value": 0.02,
+                "unit": "HU"
+              },
+              "tolerance": {
+                "lower_bound": {
+                  "value": -2.73,
+                  "unit": "HU"
+                },
+                "upper_bound": {
+                  "value": 1.27,
+                  "unit": "HU"
+                }
+              },
+              "reference": -0.73
+            }
+          }
+        ]
+      },
+      "body": {
+        "parameters": [
+          {
+            "metric": "Voltage",
+            "value": {
+              "value": 120,
+              "unit": "kV"
+            }
+          },
+          {
+            "metric": "Current",
+            "value": {
+              "value": 286,
+              "unit": "mA"
+            }
+          },
+          {
+            "metric": "Scan Time",
+            "value": {
+              "value": 0.5,
+              "unit": "s"
+            }
+          },
+          {
+            "metric": "Rotation Time",
+            "value": {
+              "value": 0.5,
+              "unit": "s"
+            }
+          },
+          {
+            "metric": "Body Region",
+            "value": "Body"
+          },
+          {
+            "metric": "Kernel",
+            "value": "Br40f"
+          },
+          {
+            "metric": "Radius of Central ROI",
+            "value": {
+              "value": 10,
+              "unit": "mm"
+            }
+          },
+          {
+            "metric": "Radius of Peripheral ROI",
+            "value": {
+              "value": 10,
+              "unit": "mm"
+            }
+          }
+        ],
+        "resultadogeneral": [],
+        "resultados": []
+      }
+    }
+  }
