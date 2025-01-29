@@ -58,7 +58,7 @@ class Ctdidose_results{
 function CTRT_Ctdidose_test(resume: string) -> Ctdidose_results {
     client Gemini
     prompt #"
-    Extraer de este contenido. La salida debe ir en la forma y orden:
+    Extraer de este contenido. Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo. La salida debe ir en la forma y orden:
     - description: Descripción
     - commonParameters: Parámetros comunes
     - testdata: Hay 4 secciones:

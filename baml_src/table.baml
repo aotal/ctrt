@@ -20,7 +20,7 @@ class Table_results{
 function CTRT_Table_test(resume: string) -> Table_results {
     client Gemini
     prompt #"
-    Extraer de este contenido:
+    Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo. Extraer de este contenido:
     - description: Descripción
     - commonParameters: Parámetros comunes
     - testdata: Datos de la prueba

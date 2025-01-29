@@ -92,8 +92,11 @@ def ObtainJSON_file(file, pruebas_path='files/llave.json'):
     texto = pdf2text(file)
     index = dict(b.CTRT_Indice(texto))
     print(index)
-
-    for prueba in pruebas:
+    constancy=b.CTRT_Constancy_test(texto)
+    assert isinstance(constancy, Constancy)
+    output["Constancy"] = json.loads(constancy.model_dump_json())
+    #for prueba in pruebas:
+    for prueba in index['name']:
         # Apply the function of b called prueba to texto
         a = getattr(b, pruebas[prueba]["test"])(texto)
         # Parse the JSON string returned by model_dump_json()
@@ -115,7 +118,7 @@ def main():
     # save the resume to a markdown file
     #with open('CTRT.txt', 'w') as f:
         #f.write(a)
-    ObtainJSON_file('files/CTRT.pdf')
+    ObtainJSON_file('files/kaka.pdf')
     return None
 
 if __name__ == '__main__':

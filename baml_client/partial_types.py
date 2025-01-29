@@ -57,8 +57,13 @@ class CommonParameters(BaseModel):
     Last_calibration: Optional[str] = None
     parameters: List["Parameter"]
 
+class Constancy(BaseModel):
+    demographical: Optional["DemographicalData"] = None
+    summary: List["Summary"]
+    serialNumber: List["SerialNumber"]
+
 class Contrast(BaseModel):
-    Slice: Optional[int] = None
+    Slice: Optional[str] = None
     Water: Optional["Result"] = None
     CTair: Optional["Result"] = None
     Contrast: Optional["Result"] = None
@@ -82,6 +87,23 @@ class Ctdihead_results(BaseModel):
     description: Optional["Description"] = None
     commonParameters: Optional["CommonParameters"] = None
     testdata: Optional["TestData_ctdihead"] = None
+
+class Customer(BaseModel):
+    CustomerName: Optional[str] = None
+    CustomerID: Optional[int] = None
+    HospitalName: Optional[str] = None
+    Street: Optional[str] = None
+    StreetNumber: Optional[str] = None
+    ZipCode: Optional[int] = None
+    City: Optional[str] = None
+    District: Optional[str] = None
+    Country: Optional[str] = None
+    CustomerPhoneNumber: Optional[str] = None
+
+class DemographicalData(BaseModel):
+    customer: Optional["Customer"] = None
+    system: Optional["System"] = None
+    service: Optional["Service"] = None
 
 class Description(BaseModel):
     description: Optional[str] = None
@@ -147,6 +169,24 @@ class Sagitalcoronal_results(BaseModel):
     tolerance: Optional["Tolerance"] = None
     status: Optional[str] = None
 
+class SerialNumber(BaseModel):
+    Component: Optional[str] = None
+    serialNumber: Optional[str] = None
+    RevisionLevel: Optional[str] = None
+
+class Service(BaseModel):
+    TesterName: Optional[str] = None
+    ServiceCenterName: Optional[str] = None
+    Street: Optional[str] = None
+    StreetNumber: Optional[int] = None
+    ZipCode: Optional[int] = None
+    City: Optional[str] = None
+    District: Optional[str] = None
+    Country: Optional[str] = None
+    Phone: Optional[str] = None
+    Fax: Optional[str] = None
+    Email: Optional[str] = None
+
 class Slice(BaseModel):
     name: Optional[str] = None
     Center: Optional["ResultwithReference"] = None
@@ -159,6 +199,20 @@ class Slice_results(BaseModel):
     description: Optional["Description"] = None
     commonParameters: Optional["CommonParameters"] = None
     testdata: Optional["TestData_slice"] = None
+
+class Summary(BaseModel):
+    Function: Optional[str] = None
+    Starttime: Optional[str] = None
+    Result: Optional[str] = None
+
+class System(BaseModel):
+    ProductName: Optional[str] = None
+    MaterialNumber: Optional[str] = None
+    SerialNumber: Optional[str] = None
+    EquipmentNumber: Optional[str] = None
+    Modality: Optional[str] = None
+    HandedOverDate: Optional[str] = None
+    SoftwareVersion: Optional[str] = None
 
 class Table(BaseModel):
     name: Optional[str] = None

@@ -20,7 +20,7 @@ class Tube_results{
 function CTRT_Tube_test(resume: string) -> Tube_results {
     client Gemini
     prompt #"
-    Extraer de la parte de este contenido el capítulo Tube Voltage, si existe el capítulo:
+    Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo. Extraer de la parte de este contenido el capítulo Tube Voltage, si existe el capítulo:
     - description: Descripción
     - commonParameters: Parámetros comunes
     - testdata: Datos de la prueba

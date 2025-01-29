@@ -14,7 +14,7 @@ class Sagitalcoronal_results{
 function CTRT_Sagitalcoronal_test(resume: string) -> Sagitalcoronal_results {
     client Gemini
     prompt #"
-    Extraer de la parte de este contenido el capítulo Sagital/Coronal.
+    Extraer de la parte de este contenido el capítulo Sagital/Coronal. Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo.
         
     {{ resume }}
     {{ ctx.output_format }}

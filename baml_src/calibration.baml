@@ -3,7 +3,7 @@
 function CTRT_Calibration_test(resume: string) -> Calibrations {
     client Gemini
     prompt #"
-    Extraer de la parte de este contenido el capítulo Calibration.
+    Extraer de la parte de este contenido el capítulo Calibration. Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo.
         
     {{ resume }}
     {{ ctx.output_format }}

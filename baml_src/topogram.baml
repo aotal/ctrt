@@ -14,7 +14,7 @@ class Topogram_results{
 function CTRT_Topogram_test(resume: string) -> Topogram_results {
     client Gemini
     prompt #"
-    Extraer de la parte de este contenido el capítulo Topogram Positioning.
+    Extraer de la parte de este contenido el capítulo Topogram Positioning. Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo
         
     {{ resume }}
     {{ ctx.output_format }}

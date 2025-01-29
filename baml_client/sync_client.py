@@ -70,6 +70,29 @@ class BamlSyncClient:
       )
       return cast(types.Calibrations, raw.cast_to(types, types))
     
+    def CTRT_Constancy_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> types.Constancy:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.call_function_sync(
+        "CTRT_Constancy_test",
+        {
+          "resume": resume,
+        },
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+      return cast(types.Constancy, raw.cast_to(types, types))
+    
     def CTRT_Contrast_test(
         self,
         resume: str,
@@ -546,6 +569,36 @@ class BamlStreamClient:
         raw,
         lambda x: cast(partial_types.Calibrations, x.cast_to(types, partial_types)),
         lambda x: cast(types.Calibrations, x.cast_to(types, types)),
+        self.__ctx_manager.get(),
+      )
+    
+    def CTRT_Constancy_test(
+        self,
+        resume: str,
+        baml_options: BamlCallOptions = {},
+    ) -> baml_py.BamlSyncStream[partial_types.Constancy, types.Constancy]:
+      __tb__ = baml_options.get("tb", None)
+      if __tb__ is not None:
+        tb = __tb__._tb # type: ignore (we know how to use this private attribute)
+      else:
+        tb = None
+      __cr__ = baml_options.get("client_registry", None)
+
+      raw = self.__runtime.stream_function_sync(
+        "CTRT_Constancy_test",
+        {
+          "resume": resume,
+        },
+        None,
+        self.__ctx_manager.get(),
+        tb,
+        __cr__,
+      )
+
+      return baml_py.BamlSyncStream[partial_types.Constancy, types.Constancy](
+        raw,
+        lambda x: cast(partial_types.Constancy, x.cast_to(types, partial_types)),
+        lambda x: cast(types.Constancy, x.cast_to(types, types)),
         self.__ctx_manager.get(),
       )
     

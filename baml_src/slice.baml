@@ -34,7 +34,7 @@ class Slice_results{
 function CTRT_Slice_test(resume: string) -> Slice_results {
     client Gemini
     prompt #"
-    Extract from this content:
+    Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo. Extract from this content:
     {{ resume }}
     {{ ctx.output_format }}
     "#

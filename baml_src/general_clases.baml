@@ -64,7 +64,7 @@ class Slice {
 }
 
 class Contrast {
-  Slice int
+  Slice string
   Water Result
   CTair Result
   Contrast Result
@@ -121,7 +121,7 @@ class Indice{
 function CTRT_Indice(resume: string) -> Indice {
     client Gemini
     prompt #"
-    Extraer del índice del documento. Elimina Constancy de lo encontrado.        
+    Extraer del índice del documento. Solamente los capítulos principales. Elimina Constancy de lo encontrado.        
     {{ resume }}
     {{ ctx.output_format }}
     "#

@@ -35,7 +35,7 @@ class Ctdihead_results{
 function CTRT_Ctdihead_test(resume: string) -> Ctdihead_results {
     client Gemini
     prompt #"
-    Extraer de este contenido. La salida debe ir en la forma y orden:
+    Extraer de este contenido. Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo. La salida debe ir en la forma y orden:
     - description: Descripción
     - commonParameters: Parámetros comunes
     - testdata: Hay 2 secciones:

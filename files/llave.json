@@ -1,4 +1,7 @@
-{
+{   "Constancy": {
+        "test": "CTRT_Constancy_test",
+        "datatype": "Constancy"
+    },
     "Calibration": {
         "test": "CTRT_Calibration_test",
         "datatype": "Calibrations"

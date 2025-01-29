@@ -67,8 +67,13 @@ class CommonParameters(BaseModel):
     Last_calibration: str
     parameters: List["Parameter"]
 
+class Constancy(BaseModel):
+    demographical: "DemographicalData"
+    summary: List["Summary"]
+    serialNumber: List["SerialNumber"]
+
 class Contrast(BaseModel):
-    Slice: int
+    Slice: str
     Water: "Result"
     CTair: "Result"
     Contrast: "Result"
@@ -92,6 +97,23 @@ class Ctdihead_results(BaseModel):
     description: "Description"
     commonParameters: "CommonParameters"
     testdata: "TestData_ctdihead"
+
+class Customer(BaseModel):
+    CustomerName: str
+    CustomerID: int
+    HospitalName: str
+    Street: str
+    StreetNumber: str
+    ZipCode: int
+    City: str
+    District: str
+    Country: str
+    CustomerPhoneNumber: str
+
+class DemographicalData(BaseModel):
+    customer: "Customer"
+    system: "System"
+    service: "Service"
 
 class Description(BaseModel):
     description: str
@@ -157,6 +179,24 @@ class Sagitalcoronal_results(BaseModel):
     tolerance: "Tolerance"
     status: str
 
+class SerialNumber(BaseModel):
+    Component: str
+    serialNumber: str
+    RevisionLevel: str
+
+class Service(BaseModel):
+    TesterName: str
+    ServiceCenterName: str
+    Street: str
+    StreetNumber: int
+    ZipCode: int
+    City: str
+    District: str
+    Country: str
+    Phone: str
+    Fax: str
+    Email: str
+
 class Slice(BaseModel):
     name: str
     Center: "ResultwithReference"
@@ -169,6 +209,20 @@ class Slice_results(BaseModel):
     description: "Description"
     commonParameters: "CommonParameters"
     testdata: "TestData_slice"
+
+class Summary(BaseModel):
+    Function: str
+    Starttime: str
+    Result: str
+
+class System(BaseModel):
+    ProductName: str
+    MaterialNumber: str
+    SerialNumber: str
+    EquipmentNumber: str
+    Modality: str
+    HandedOverDate: str
+    SoftwareVersion: str
 
 class Table(BaseModel):
     name: str

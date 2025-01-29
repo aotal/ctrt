@@ -14,7 +14,7 @@ class Lightmarker_results{
 function CTRT_Lightmarker_test(resume: string) -> Lightmarker_results {
     client Gemini
     prompt #"
-    Extraer de la parte de este contenido el capítulo Lightmarker.
+    Extraer de la parte de este contenido el capítulo Lightmarker. Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo.
         
     {{ resume }}
     {{ ctx.output_format }}

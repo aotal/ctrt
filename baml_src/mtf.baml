@@ -57,7 +57,7 @@ class Mtf_results{
 function CTRT_Mtf_test(resume: string) -> Mtf_results {
     client Gemini
     prompt #"
-    Extraer de este contenido. La salida debe ir en la forma y orden:
+    Extraer de este contenido. Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo. La salida debe ir en la forma y orden:
     - description: Descripción
     - commonParameters: Parámetros comunes
     - testdata: Hay 4 secciones:

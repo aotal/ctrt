@@ -27,7 +27,7 @@ class Contrast_results{
 function CTRT_Contrast_test(resume: string) -> Contrast_results {
     client Gemini
     prompt #"
-    Extraer de la parte de este contenido el capítulo 9 Contrast, si existe el capítulo. La salida debe ir en la forma y orden:
+    Extraer de la parte de este contenido el capítulo 9 Contrast, si existe el capítulo. Si algunos de los apartados quedan sin rellenar, vuelve a intentarlo. La salida debe ir en la forma y orden:
     - description: Descripción
     - commonParameters: Parámetros comunes
     - testdata: Hay 1 seccion:
