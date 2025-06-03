@@ -11,7 +11,7 @@ client<llm> CustomGPT4o {
 client<llm> Gemini {
   provider google-ai
   options{
-    model "gemini-1.5-flash"
+    model "gemini-2.0-flash"
     api_key env.GOOGLE_API_KEY
   }
 }

@@ -2,7 +2,7 @@
 #
 #  Welcome to Baml! To use this generated code, please run the following:
 #
-#  $ pip install baml
+#  $ pip install baml-py
 #
 ###############################################################################
 
@@ -13,8 +13,8 @@
 # flake8: noqa: E501,F401
 # pylint: disable=unused-import,line-too-long
 # fmt: off
-from typing import Any, Dict, List, Optional, TypeVar, Union, TypedDict, Type, Literal, cast
-from typing_extensions import NotRequired
+from typing import Any, Dict, List, Optional, TypeVar, Union, TypedDict, Type, cast
+from typing_extensions import NotRequired, Literal
 import pprint
 
 import baml_py
@@ -24,27 +24,78 @@ from . import partial_types, types
 from .types import Checked, Check
 from .type_builder import TypeBuilder
 from .globals import DO_NOT_USE_DIRECTLY_UNLESS_YOU_KNOW_WHAT_YOURE_DOING_CTX, DO_NOT_USE_DIRECTLY_UNLESS_YOU_KNOW_WHAT_YOURE_DOING_RUNTIME
+from .sync_request import HttpRequest, HttpStreamRequest
+from .parser import LlmResponseParser, LlmStreamParser
 
 OutputType = TypeVar('OutputType')
+
 
 # Define the TypedDict with optional parameters having default values
 class BamlCallOptions(TypedDict, total=False):
     tb: NotRequired[TypeBuilder]
     client_registry: NotRequired[baml_py.baml_py.ClientRegistry]
+    collector: NotRequired[Union[baml_py.baml_py.Collector, List[baml_py.baml_py.Collector]]]
+
 
 class BamlSyncClient:
     __runtime: baml_py.BamlRuntime
     __ctx_manager: baml_py.BamlCtxManager
     __stream_client: "BamlStreamClient"
+    __http_request: "HttpRequest"
+    __http_stream_request: "HttpStreamRequest"
+    __llm_response_parser: LlmResponseParser
+    __baml_options: BamlCallOptions
 
-    def __init__(self, runtime: baml_py.BamlRuntime, ctx_manager: baml_py.BamlCtxManager):
+    def __init__(self, runtime: baml_py.BamlRuntime, ctx_manager: baml_py.BamlCtxManager, baml_options: Optional[BamlCallOptions] = None):
       self.__runtime = runtime
       self.__ctx_manager = ctx_manager
-      self.__stream_client = BamlStreamClient(self.__runtime, self.__ctx_manager)
+      self.__stream_client = BamlStreamClient(self.__runtime, self.__ctx_manager, baml_options)
+      self.__http_request = HttpRequest(self.__runtime, self.__ctx_manager)
+      self.__http_stream_request = HttpStreamRequest(self.__runtime, self.__ctx_manager)
+      self.__llm_response_parser = LlmResponseParser(self.__runtime, self.__ctx_manager)
+      self.__llm_stream_parser = LlmStreamParser(self.__runtime, self.__ctx_manager)
+      self.__baml_options = baml_options or {}
 
     @property
     def stream(self):
       return self.__stream_client
+
+    @property
+    def request(self):
+      return self.__http_request
+
+    @property
+    def stream_request(self):
+      return self.__http_stream_request
+
+    @property
+    def parse(self):
+      return self.__llm_response_parser
+
+    @property
+    def parse_stream(self):
+      return self.__llm_stream_parser
+
+    def with_options(
+      self,
+      tb: Optional[TypeBuilder] = None,
+      client_registry: Optional[baml_py.baml_py.ClientRegistry] = None,
+      collector: Optional[Union[baml_py.baml_py.Collector, List[baml_py.baml_py.Collector]]] = None,
+    ) -> "BamlSyncClient":
+      """
+      Returns a new instance of BamlSyncClient with explicitly typed baml options
+      for Python 3.8 compatibility.
+      """
+      new_options: BamlCallOptions = self.__baml_options.copy()
+
+      # Override if any keyword arguments were provided.
+      if tb is not None:
+          new_options["tb"] = tb
+      if client_registry is not None:
+          new_options["client_registry"] = client_registry
+      if collector is not None:
+          new_options["collector"] = collector
+      return BamlSyncClient(self.__runtime, self.__ctx_manager, new_options)
 
     
     def CTRT_Calibration_test(
@@ -52,12 +103,15 @@ class BamlSyncClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Calibrations:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Calibration_test",
@@ -67,20 +121,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Calibrations, raw.cast_to(types, types))
+      return cast(types.Calibrations, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Constancy_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Constancy:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Constancy_test",
@@ -90,20 +148,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Constancy, raw.cast_to(types, types))
+      return cast(types.Constancy, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Contrast_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Contrast_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Contrast_test",
@@ -113,20 +175,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Contrast_results, raw.cast_to(types, types))
+      return cast(types.Contrast_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Ctdibody_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Ctdibody_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Ctdibody_test",
@@ -136,20 +202,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Ctdibody_results, raw.cast_to(types, types))
+      return cast(types.Ctdibody_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Ctdidose_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Ctdidose_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Ctdidose_test",
@@ -159,20 +229,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Ctdidose_results, raw.cast_to(types, types))
+      return cast(types.Ctdidose_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Ctdihead_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Ctdihead_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Ctdihead_test",
@@ -182,20 +256,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Ctdihead_results, raw.cast_to(types, types))
+      return cast(types.Ctdihead_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Homogeneity_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Homogeneity_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Homogeneity_test",
@@ -205,20 +283,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Homogeneity_results, raw.cast_to(types, types))
+      return cast(types.Homogeneity_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Indice(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Indice:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Indice",
@@ -228,20 +310,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Indice, raw.cast_to(types, types))
+      return cast(types.Indice, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Lightmarker_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Lightmarker_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Lightmarker_test",
@@ -251,20 +337,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Lightmarker_results, raw.cast_to(types, types))
+      return cast(types.Lightmarker_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Mtf_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Mtf_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Mtf_test",
@@ -274,20 +364,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Mtf_results, raw.cast_to(types, types))
+      return cast(types.Mtf_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Noise_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Noise_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Noise_test",
@@ -297,20 +391,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Noise_results, raw.cast_to(types, types))
+      return cast(types.Noise_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Sagitalcoronal_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Sagitalcoronal_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Sagitalcoronal_test",
@@ -320,20 +418,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Sagitalcoronal_results, raw.cast_to(types, types))
+      return cast(types.Sagitalcoronal_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Slice_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Slice_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Slice_test",
@@ -343,20 +445,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Slice_results, raw.cast_to(types, types))
+      return cast(types.Slice_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Table_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Table_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Table_test",
@@ -366,20 +472,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Table_results, raw.cast_to(types, types))
+      return cast(types.Table_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Topogram_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Topogram_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Topogram_test",
@@ -389,20 +499,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Topogram_results, raw.cast_to(types, types))
+      return cast(types.Topogram_results, raw.cast_to(types, types, partial_types, False))
     
     def CTRT_Tube_test(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Tube_results:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "CTRT_Tube_test",
@@ -412,20 +526,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Tube_results, raw.cast_to(types, types))
+      return cast(types.Tube_results, raw.cast_to(types, types, partial_types, False))
     
     def ExtractChapterDetails(
         self,
         report: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Chapter:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "ExtractChapterDetails",
@@ -435,20 +553,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Chapter, raw.cast_to(types, types))
+      return cast(types.Chapter, raw.cast_to(types, types, partial_types, False))
     
     def ExtractChapters(
         self,
         report: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Chapter:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "ExtractChapters",
@@ -458,20 +580,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Chapter, raw.cast_to(types, types))
+      return cast(types.Chapter, raw.cast_to(types, types, partial_types, False))
     
     def ExtractResume(
         self,
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Resume:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "ExtractResume",
@@ -481,20 +607,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Resume, raw.cast_to(types, types))
+      return cast(types.Resume, raw.cast_to(types, types, partial_types, False))
     
     def ExtractTest(
         self,
         report: str,section_name: str,
         baml_options: BamlCallOptions = {},
     ) -> types.Test:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "ExtractTest",
@@ -504,20 +634,24 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Test, raw.cast_to(types, types))
+      return cast(types.Test, raw.cast_to(types, types, partial_types, False))
     
     def FillChapterDetails(
         self,
         report: str,chapters: types.Chapter,
         baml_options: BamlCallOptions = {},
     ) -> types.Chapter:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.call_function_sync(
         "FillChapterDetails",
@@ -527,8 +661,9 @@ class BamlSyncClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
-      return cast(types.Chapter, raw.cast_to(types, types))
+      return cast(types.Chapter, raw.cast_to(types, types, partial_types, False))
     
 
 
@@ -536,10 +671,11 @@ class BamlSyncClient:
 class BamlStreamClient:
     __runtime: baml_py.BamlRuntime
     __ctx_manager: baml_py.BamlCtxManager
-
-    def __init__(self, runtime: baml_py.BamlRuntime, ctx_manager: baml_py.BamlCtxManager):
+    __baml_options: BamlCallOptions
+    def __init__(self, runtime: baml_py.BamlRuntime, ctx_manager: baml_py.BamlCtxManager, baml_options: Optional[BamlCallOptions] = None):
       self.__runtime = runtime
       self.__ctx_manager = ctx_manager
+      self.__baml_options = baml_options or {}
 
     
     def CTRT_Calibration_test(
@@ -547,12 +683,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Calibrations, types.Calibrations]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Calibration_test",
@@ -563,12 +702,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Calibrations, types.Calibrations](
         raw,
-        lambda x: cast(partial_types.Calibrations, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Calibrations, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Calibrations, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Calibrations, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -577,12 +717,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Constancy, types.Constancy]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Constancy_test",
@@ -593,12 +736,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Constancy, types.Constancy](
         raw,
-        lambda x: cast(partial_types.Constancy, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Constancy, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Constancy, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Constancy, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -607,12 +751,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Contrast_results, types.Contrast_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Contrast_test",
@@ -623,12 +770,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Contrast_results, types.Contrast_results](
         raw,
-        lambda x: cast(partial_types.Contrast_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Contrast_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Contrast_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Contrast_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -637,12 +785,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Ctdibody_results, types.Ctdibody_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Ctdibody_test",
@@ -653,12 +804,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Ctdibody_results, types.Ctdibody_results](
         raw,
-        lambda x: cast(partial_types.Ctdibody_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Ctdibody_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Ctdibody_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Ctdibody_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -667,12 +819,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Ctdidose_results, types.Ctdidose_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Ctdidose_test",
@@ -683,12 +838,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Ctdidose_results, types.Ctdidose_results](
         raw,
-        lambda x: cast(partial_types.Ctdidose_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Ctdidose_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Ctdidose_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Ctdidose_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -697,12 +853,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Ctdihead_results, types.Ctdihead_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Ctdihead_test",
@@ -713,12 +872,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Ctdihead_results, types.Ctdihead_results](
         raw,
-        lambda x: cast(partial_types.Ctdihead_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Ctdihead_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Ctdihead_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Ctdihead_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -727,12 +887,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Homogeneity_results, types.Homogeneity_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Homogeneity_test",
@@ -743,12 +906,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Homogeneity_results, types.Homogeneity_results](
         raw,
-        lambda x: cast(partial_types.Homogeneity_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Homogeneity_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Homogeneity_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Homogeneity_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -757,12 +921,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Indice, types.Indice]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Indice",
@@ -773,12 +940,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Indice, types.Indice](
         raw,
-        lambda x: cast(partial_types.Indice, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Indice, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Indice, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Indice, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -787,12 +955,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Lightmarker_results, types.Lightmarker_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Lightmarker_test",
@@ -803,12 +974,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Lightmarker_results, types.Lightmarker_results](
         raw,
-        lambda x: cast(partial_types.Lightmarker_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Lightmarker_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Lightmarker_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Lightmarker_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -817,12 +989,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Mtf_results, types.Mtf_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Mtf_test",
@@ -833,12 +1008,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Mtf_results, types.Mtf_results](
         raw,
-        lambda x: cast(partial_types.Mtf_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Mtf_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Mtf_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Mtf_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -847,12 +1023,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Noise_results, types.Noise_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Noise_test",
@@ -863,12 +1042,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Noise_results, types.Noise_results](
         raw,
-        lambda x: cast(partial_types.Noise_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Noise_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Noise_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Noise_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -877,12 +1057,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Sagitalcoronal_results, types.Sagitalcoronal_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Sagitalcoronal_test",
@@ -893,12 +1076,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Sagitalcoronal_results, types.Sagitalcoronal_results](
         raw,
-        lambda x: cast(partial_types.Sagitalcoronal_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Sagitalcoronal_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Sagitalcoronal_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Sagitalcoronal_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -907,12 +1091,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Slice_results, types.Slice_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Slice_test",
@@ -923,12 +1110,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Slice_results, types.Slice_results](
         raw,
-        lambda x: cast(partial_types.Slice_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Slice_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Slice_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Slice_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -937,12 +1125,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Table_results, types.Table_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Table_test",
@@ -953,12 +1144,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Table_results, types.Table_results](
         raw,
-        lambda x: cast(partial_types.Table_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Table_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Table_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Table_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -967,12 +1159,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Topogram_results, types.Topogram_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Topogram_test",
@@ -983,12 +1178,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Topogram_results, types.Topogram_results](
         raw,
-        lambda x: cast(partial_types.Topogram_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Topogram_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Topogram_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Topogram_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -997,12 +1193,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Tube_results, types.Tube_results]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "CTRT_Tube_test",
@@ -1013,12 +1212,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Tube_results, types.Tube_results](
         raw,
-        lambda x: cast(partial_types.Tube_results, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Tube_results, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Tube_results, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Tube_results, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -1027,12 +1227,15 @@ class BamlStreamClient:
         report: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Chapter, types.Chapter]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "ExtractChapterDetails",
@@ -1043,12 +1246,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Chapter, types.Chapter](
         raw,
-        lambda x: cast(partial_types.Chapter, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Chapter, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Chapter, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Chapter, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -1057,12 +1261,15 @@ class BamlStreamClient:
         report: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Chapter, types.Chapter]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "ExtractChapters",
@@ -1073,12 +1280,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Chapter, types.Chapter](
         raw,
-        lambda x: cast(partial_types.Chapter, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Chapter, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Chapter, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Chapter, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -1087,12 +1295,15 @@ class BamlStreamClient:
         resume: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Resume, types.Resume]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "ExtractResume",
@@ -1103,12 +1314,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Resume, types.Resume](
         raw,
-        lambda x: cast(partial_types.Resume, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Resume, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Resume, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Resume, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -1117,12 +1329,15 @@ class BamlStreamClient:
         report: str,section_name: str,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Test, types.Test]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "ExtractTest",
@@ -1134,12 +1349,13 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Test, types.Test](
         raw,
-        lambda x: cast(partial_types.Test, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Test, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Test, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Test, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
@@ -1148,12 +1364,15 @@ class BamlStreamClient:
         report: str,chapters: types.Chapter,
         baml_options: BamlCallOptions = {},
     ) -> baml_py.BamlSyncStream[partial_types.Chapter, types.Chapter]:
-      __tb__ = baml_options.get("tb", None)
+      options: BamlCallOptions = {**self.__baml_options, **(baml_options or {})}
+      __tb__ = options.get("tb", None)
       if __tb__ is not None:
         tb = __tb__._tb # type: ignore (we know how to use this private attribute)
       else:
         tb = None
-      __cr__ = baml_options.get("client_registry", None)
+      __cr__ = options.get("client_registry", None)
+      collector = options.get("collector", None)
+      collectors = collector if isinstance(collector, list) else [collector] if collector is not None else []
 
       raw = self.__runtime.stream_function_sync(
         "FillChapterDetails",
@@ -1165,15 +1384,17 @@ class BamlStreamClient:
         self.__ctx_manager.get(),
         tb,
         __cr__,
+        collectors,
       )
 
       return baml_py.BamlSyncStream[partial_types.Chapter, types.Chapter](
         raw,
-        lambda x: cast(partial_types.Chapter, x.cast_to(types, partial_types)),
-        lambda x: cast(types.Chapter, x.cast_to(types, types)),
+        lambda x: cast(partial_types.Chapter, x.cast_to(types, types, partial_types, True)),
+        lambda x: cast(types.Chapter, x.cast_to(types, types, partial_types, False)),
         self.__ctx_manager.get(),
       )
     
+
 
 b = BamlSyncClient(DO_NOT_USE_DIRECTLY_UNLESS_YOU_KNOW_WHAT_YOURE_DOING_RUNTIME, DO_NOT_USE_DIRECTLY_UNLESS_YOU_KNOW_WHAT_YOURE_DOING_CTX)
 

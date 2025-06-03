@@ -2,7 +2,7 @@
 #
 #  Welcome to Baml! To use this generated code, please run the following:
 #
-#  $ pip install baml
+#  $ pip install baml-py
 #
 ###############################################################################
 
@@ -15,8 +15,11 @@
 # fmt: off
 import baml_py
 from enum import Enum
+
 from pydantic import BaseModel, ConfigDict
-from typing import Dict, List, Optional, Union, Literal
+
+from typing_extensions import TypeAlias, Literal
+from typing import Dict, Generic, List, Optional, TypeVar, Union
 
 from . import types
 from .types import Checked, Check
@@ -27,6 +30,11 @@ from .types import Checked, Check
 #  is still being built up and any of its fields is not yet fully available.
 #
 ###############################################################################
+
+T = TypeVar('T')
+class StreamState(BaseModel, Generic[T]):
+    value: T
+    state: Literal["Pending", "Incomplete", "Complete"]
 
 
 class CTDI(BaseModel):
@@ -114,7 +122,7 @@ class Homogeneity_results(BaseModel):
     testdata: Optional["TestData_homogeneity"] = None
 
 class Indice(BaseModel):
-    name: List[Optional[str]]
+    name: List[str]
 
 class Lightmarker_results(BaseModel):
     description: Optional["Description"] = None
@@ -136,7 +144,7 @@ class Noise_results(BaseModel):
 
 class Parameter(BaseModel):
     metric: Optional[str] = None
-    value: Optional[Union["ValueWithUnit", Optional[str]]] = None
+    value: Optional[Union["ValueWithUnit", str]] = None
 
 class Result(BaseModel):
     metric: Optional[str] = None
@@ -158,8 +166,8 @@ class ResultwithStatus(BaseModel):
 class Resume(BaseModel):
     name: Optional[str] = None
     email: Optional[str] = None
-    experience: List[Optional[str]]
-    skills: List[Optional[str]]
+    experience: List[str]
+    skills: List[str]
 
 class Sagitalcoronal_results(BaseModel):
     description: Optional["Description"] = None
@@ -400,5 +408,5 @@ class Typicalpediatricheadmode_noise(BaseModel):
     resultados: List["ResultwithReference"]
 
 class ValueWithUnit(BaseModel):
-    value: Optional[Union[Optional[float], List[Optional[float]]]] = None
+    value: Optional[Union[float, List[float]]] = None
     unit: Optional[str] = None

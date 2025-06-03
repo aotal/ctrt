@@ -2,7 +2,7 @@
 #
 #  Welcome to Baml! To use this generated code, please run the following:
 #
-#  $ pip install baml
+#  $ pip install baml-py
 #
 ###############################################################################
 
@@ -15,7 +15,9 @@
 # fmt: off
 import typing
 from baml_py.baml_py import FieldType, EnumValueBuilder, EnumBuilder, ClassBuilder
-from baml_py.type_builder import TypeBuilder as _TypeBuilder, ClassPropertyBuilder
+from baml_py.type_builder import TypeBuilder as _TypeBuilder, ClassPropertyBuilder, ClassPropertyViewer, EnumValueViewer
+from .globals import DO_NOT_USE_DIRECTLY_UNLESS_YOU_KNOW_WHAT_YOURE_DOING_RUNTIME
+
 
 class TypeBuilder(_TypeBuilder):
     def __init__(self):
@@ -23,12 +25,3698 @@ class TypeBuilder(_TypeBuilder):
           ["CTDI","CTDIair","Calibration","Calibrations","Chapter","CommonParameters","Constancy","Contrast","Contrast_results","Ctdibody_results","Ctdidose_results","Ctdihead_results","Customer","DemographicalData","Description","Homogeneity_results","Indice","Lightmarker_results","Mtf_results","Noise_results","Parameter","Result","ResultwithReference","ResultwithStatus","Resume","Sagitalcoronal_results","SerialNumber","Service","Slice","Slice_results","Summary","System","Table","Table_results","Test","TestData_contrast","TestData_ctdibody","TestData_ctdidose","TestData_ctdihead","TestData_homogeneity","TestData_mtf","TestData_noise","TestData_slice","TestData_table","TestData_tube","Tolerance","Topogram_results","Tube","Tube_results","Typicalbodymode_contrast","Typicalbodymode_ctdibody","Typicalbodymode_ctdidose","Typicalbodymode_homogeneity","Typicalbodymode_mtf","Typicalbodymode_noise","Typicalbodymode_slice","Typicalbodypediatricmode_ctdibody","Typicalbodypediatricmode_ctdidose","Typicalbodypediatricmode_homogeneity","Typicalbodypediatricmode_mtf","Typicalbodypediatricmode_noise","Typicalheadmode_ctdidose","Typicalheadmode_ctdihead","Typicalheadmode_homogeneity","Typicalheadmode_mtf","Typicalheadmode_noise","Typicalheadmode_slice","Typicalpediatricheadmode_ctdidose","Typicalpediatricheadmode_ctdihead","Typicalpediatricheadmode_homogeneity","Typicalpediatricheadmode_mtf","Typicalpediatricheadmode_noise","ValueWithUnit",]
         ), enums=set(
           []
-        ))
+        ), runtime=DO_NOT_USE_DIRECTLY_UNLESS_YOU_KNOW_WHAT_YOURE_DOING_RUNTIME)
+
+
+    @property
+    def CTDI(self) -> "CTDIAst":
+        return CTDIAst(self)
+
+    @property
+    def CTDIair(self) -> "CTDIairAst":
+        return CTDIairAst(self)
+
+    @property
+    def Calibration(self) -> "CalibrationAst":
+        return CalibrationAst(self)
+
+    @property
+    def Calibrations(self) -> "CalibrationsAst":
+        return CalibrationsAst(self)
+
+    @property
+    def Chapter(self) -> "ChapterAst":
+        return ChapterAst(self)
+
+    @property
+    def CommonParameters(self) -> "CommonParametersAst":
+        return CommonParametersAst(self)
+
+    @property
+    def Constancy(self) -> "ConstancyAst":
+        return ConstancyAst(self)
+
+    @property
+    def Contrast(self) -> "ContrastAst":
+        return ContrastAst(self)
+
+    @property
+    def Contrast_results(self) -> "Contrast_resultsAst":
+        return Contrast_resultsAst(self)
+
+    @property
+    def Ctdibody_results(self) -> "Ctdibody_resultsAst":
+        return Ctdibody_resultsAst(self)
+
+    @property
+    def Ctdidose_results(self) -> "Ctdidose_resultsAst":
+        return Ctdidose_resultsAst(self)
+
+    @property
+    def Ctdihead_results(self) -> "Ctdihead_resultsAst":
+        return Ctdihead_resultsAst(self)
+
+    @property
+    def Customer(self) -> "CustomerAst":
+        return CustomerAst(self)
+
+    @property
+    def DemographicalData(self) -> "DemographicalDataAst":
+        return DemographicalDataAst(self)
+
+    @property
+    def Description(self) -> "DescriptionAst":
+        return DescriptionAst(self)
+
+    @property
+    def Homogeneity_results(self) -> "Homogeneity_resultsAst":
+        return Homogeneity_resultsAst(self)
+
+    @property
+    def Indice(self) -> "IndiceAst":
+        return IndiceAst(self)
+
+    @property
+    def Lightmarker_results(self) -> "Lightmarker_resultsAst":
+        return Lightmarker_resultsAst(self)
+
+    @property
+    def Mtf_results(self) -> "Mtf_resultsAst":
+        return Mtf_resultsAst(self)
+
+    @property
+    def Noise_results(self) -> "Noise_resultsAst":
+        return Noise_resultsAst(self)
+
+    @property
+    def Parameter(self) -> "ParameterAst":
+        return ParameterAst(self)
+
+    @property
+    def Result(self) -> "ResultAst":
+        return ResultAst(self)
+
+    @property
+    def ResultwithReference(self) -> "ResultwithReferenceAst":
+        return ResultwithReferenceAst(self)
+
+    @property
+    def ResultwithStatus(self) -> "ResultwithStatusAst":
+        return ResultwithStatusAst(self)
+
+    @property
+    def Resume(self) -> "ResumeAst":
+        return ResumeAst(self)
+
+    @property
+    def Sagitalcoronal_results(self) -> "Sagitalcoronal_resultsAst":
+        return Sagitalcoronal_resultsAst(self)
+
+    @property
+    def SerialNumber(self) -> "SerialNumberAst":
+        return SerialNumberAst(self)
+
+    @property
+    def Service(self) -> "ServiceAst":
+        return ServiceAst(self)
+
+    @property
+    def Slice(self) -> "SliceAst":
+        return SliceAst(self)
+
+    @property
+    def Slice_results(self) -> "Slice_resultsAst":
+        return Slice_resultsAst(self)
+
+    @property
+    def Summary(self) -> "SummaryAst":
+        return SummaryAst(self)
+
+    @property
+    def System(self) -> "SystemAst":
+        return SystemAst(self)
+
+    @property
+    def Table(self) -> "TableAst":
+        return TableAst(self)
+
+    @property
+    def Table_results(self) -> "Table_resultsAst":
+        return Table_resultsAst(self)
+
+    @property
+    def Test(self) -> "TestAst":
+        return TestAst(self)
+
+    @property
+    def TestData_contrast(self) -> "TestData_contrastAst":
+        return TestData_contrastAst(self)
+
+    @property
+    def TestData_ctdibody(self) -> "TestData_ctdibodyAst":
+        return TestData_ctdibodyAst(self)
+
+    @property
+    def TestData_ctdidose(self) -> "TestData_ctdidoseAst":
+        return TestData_ctdidoseAst(self)
+
+    @property
+    def TestData_ctdihead(self) -> "TestData_ctdiheadAst":
+        return TestData_ctdiheadAst(self)
+
+    @property
+    def TestData_homogeneity(self) -> "TestData_homogeneityAst":
+        return TestData_homogeneityAst(self)
+
+    @property
+    def TestData_mtf(self) -> "TestData_mtfAst":
+        return TestData_mtfAst(self)
+
+    @property
+    def TestData_noise(self) -> "TestData_noiseAst":
+        return TestData_noiseAst(self)
+
+    @property
+    def TestData_slice(self) -> "TestData_sliceAst":
+        return TestData_sliceAst(self)
+
+    @property
+    def TestData_table(self) -> "TestData_tableAst":
+        return TestData_tableAst(self)
+
+    @property
+    def TestData_tube(self) -> "TestData_tubeAst":
+        return TestData_tubeAst(self)
+
+    @property
+    def Tolerance(self) -> "ToleranceAst":
+        return ToleranceAst(self)
+
+    @property
+    def Topogram_results(self) -> "Topogram_resultsAst":
+        return Topogram_resultsAst(self)
+
+    @property
+    def Tube(self) -> "TubeAst":
+        return TubeAst(self)
+
+    @property
+    def Tube_results(self) -> "Tube_resultsAst":
+        return Tube_resultsAst(self)
+
+    @property
+    def Typicalbodymode_contrast(self) -> "Typicalbodymode_contrastAst":
+        return Typicalbodymode_contrastAst(self)
+
+    @property
+    def Typicalbodymode_ctdibody(self) -> "Typicalbodymode_ctdibodyAst":
+        return Typicalbodymode_ctdibodyAst(self)
+
+    @property
+    def Typicalbodymode_ctdidose(self) -> "Typicalbodymode_ctdidoseAst":
+        return Typicalbodymode_ctdidoseAst(self)
+
+    @property
+    def Typicalbodymode_homogeneity(self) -> "Typicalbodymode_homogeneityAst":
+        return Typicalbodymode_homogeneityAst(self)
+
+    @property
+    def Typicalbodymode_mtf(self) -> "Typicalbodymode_mtfAst":
+        return Typicalbodymode_mtfAst(self)
+
+    @property
+    def Typicalbodymode_noise(self) -> "Typicalbodymode_noiseAst":
+        return Typicalbodymode_noiseAst(self)
+
+    @property
+    def Typicalbodymode_slice(self) -> "Typicalbodymode_sliceAst":
+        return Typicalbodymode_sliceAst(self)
+
+    @property
+    def Typicalbodypediatricmode_ctdibody(self) -> "Typicalbodypediatricmode_ctdibodyAst":
+        return Typicalbodypediatricmode_ctdibodyAst(self)
+
+    @property
+    def Typicalbodypediatricmode_ctdidose(self) -> "Typicalbodypediatricmode_ctdidoseAst":
+        return Typicalbodypediatricmode_ctdidoseAst(self)
+
+    @property
+    def Typicalbodypediatricmode_homogeneity(self) -> "Typicalbodypediatricmode_homogeneityAst":
+        return Typicalbodypediatricmode_homogeneityAst(self)
+
+    @property
+    def Typicalbodypediatricmode_mtf(self) -> "Typicalbodypediatricmode_mtfAst":
+        return Typicalbodypediatricmode_mtfAst(self)
+
+    @property
+    def Typicalbodypediatricmode_noise(self) -> "Typicalbodypediatricmode_noiseAst":
+        return Typicalbodypediatricmode_noiseAst(self)
+
+    @property
+    def Typicalheadmode_ctdidose(self) -> "Typicalheadmode_ctdidoseAst":
+        return Typicalheadmode_ctdidoseAst(self)
+
+    @property
+    def Typicalheadmode_ctdihead(self) -> "Typicalheadmode_ctdiheadAst":
+        return Typicalheadmode_ctdiheadAst(self)
+
+    @property
+    def Typicalheadmode_homogeneity(self) -> "Typicalheadmode_homogeneityAst":
+        return Typicalheadmode_homogeneityAst(self)
+
+    @property
+    def Typicalheadmode_mtf(self) -> "Typicalheadmode_mtfAst":
+        return Typicalheadmode_mtfAst(self)
+
+    @property
+    def Typicalheadmode_noise(self) -> "Typicalheadmode_noiseAst":
+        return Typicalheadmode_noiseAst(self)
+
+    @property
+    def Typicalheadmode_slice(self) -> "Typicalheadmode_sliceAst":
+        return Typicalheadmode_sliceAst(self)
+
+    @property
+    def Typicalpediatricheadmode_ctdidose(self) -> "Typicalpediatricheadmode_ctdidoseAst":
+        return Typicalpediatricheadmode_ctdidoseAst(self)
+
+    @property
+    def Typicalpediatricheadmode_ctdihead(self) -> "Typicalpediatricheadmode_ctdiheadAst":
+        return Typicalpediatricheadmode_ctdiheadAst(self)
+
+    @property
+    def Typicalpediatricheadmode_homogeneity(self) -> "Typicalpediatricheadmode_homogeneityAst":
+        return Typicalpediatricheadmode_homogeneityAst(self)
+
+    @property
+    def Typicalpediatricheadmode_mtf(self) -> "Typicalpediatricheadmode_mtfAst":
+        return Typicalpediatricheadmode_mtfAst(self)
+
+    @property
+    def Typicalpediatricheadmode_noise(self) -> "Typicalpediatricheadmode_noiseAst":
+        return Typicalpediatricheadmode_noiseAst(self)
+
+    @property
+    def ValueWithUnit(self) -> "ValueWithUnitAst":
+        return ValueWithUnitAst(self)
 
 
 
 
 
+class CTDIAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("CTDI")
+        self._properties: typing.Set[str] = set([ "DLPCenter",  "DLPSurface",  "Result", ])
+        self._props = CTDIProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "CTDIProperties":
+        return self._props
+
+
+class CTDIViewer(CTDIAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class CTDIProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def DLPCenter(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("DLPCenter"))
+
+    @property
+    def DLPSurface(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("DLPSurface"))
+
+    @property
+    def Result(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Result"))
+
+    
+
+class CTDIairAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("CTDIair")
+        self._properties: typing.Set[str] = set([ "DLP",  "Result",  "status", ])
+        self._props = CTDIairProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "CTDIairProperties":
+        return self._props
+
+
+class CTDIairViewer(CTDIairAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class CTDIairProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def DLP(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("DLP"))
+
+    @property
+    def Result(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Result"))
+
+    @property
+    def status(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("status"))
+
+    
+
+class CalibrationAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Calibration")
+        self._properties: typing.Set[str] = set([ "Mode",  "starttime",  "status", ])
+        self._props = CalibrationProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "CalibrationProperties":
+        return self._props
+
+
+class CalibrationViewer(CalibrationAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class CalibrationProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def Mode(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Mode"))
+
+    @property
+    def starttime(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("starttime"))
+
+    @property
+    def status(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("status"))
+
+    
+
+class CalibrationsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Calibrations")
+        self._properties: typing.Set[str] = set([ "calibration", ])
+        self._props = CalibrationsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "CalibrationsProperties":
+        return self._props
+
+
+class CalibrationsViewer(CalibrationsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class CalibrationsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def calibration(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("calibration"))
+
+    
+
+class ChapterAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Chapter")
+        self._properties: typing.Set[str] = set([ "title",  "type",  "subchapters", ])
+        self._props = ChapterProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ChapterProperties":
+        return self._props
+
+
+class ChapterViewer(ChapterAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ChapterProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def title(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("title"))
+
+    @property
+    def type(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("type"))
+
+    @property
+    def subchapters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("subchapters"))
+
+    
+
+class CommonParametersAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("CommonParameters")
+        self._properties: typing.Set[str] = set([ "Equipment",  "Last_calibration",  "parameters", ])
+        self._props = CommonParametersProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "CommonParametersProperties":
+        return self._props
+
+
+class CommonParametersViewer(CommonParametersAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class CommonParametersProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def Equipment(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Equipment"))
+
+    @property
+    def Last_calibration(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Last_calibration"))
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    
+
+class ConstancyAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Constancy")
+        self._properties: typing.Set[str] = set([ "demographical",  "summary",  "serialNumber", ])
+        self._props = ConstancyProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ConstancyProperties":
+        return self._props
+
+
+class ConstancyViewer(ConstancyAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ConstancyProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def demographical(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("demographical"))
+
+    @property
+    def summary(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("summary"))
+
+    @property
+    def serialNumber(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("serialNumber"))
+
+    
+
+class ContrastAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Contrast")
+        self._properties: typing.Set[str] = set([ "Slice",  "Water",  "CTair",  "Contrast", ])
+        self._props = ContrastProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ContrastProperties":
+        return self._props
+
+
+class ContrastViewer(ContrastAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ContrastProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def Slice(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Slice"))
+
+    @property
+    def Water(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Water"))
+
+    @property
+    def CTair(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("CTair"))
+
+    @property
+    def Contrast(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Contrast"))
+
+    
+
+class Contrast_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Contrast_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Contrast_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Contrast_resultsProperties":
+        return self._props
+
+
+class Contrast_resultsViewer(Contrast_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Contrast_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class Ctdibody_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Ctdibody_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Ctdibody_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Ctdibody_resultsProperties":
+        return self._props
+
+
+class Ctdibody_resultsViewer(Ctdibody_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Ctdibody_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class Ctdidose_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Ctdidose_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Ctdidose_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Ctdidose_resultsProperties":
+        return self._props
+
+
+class Ctdidose_resultsViewer(Ctdidose_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Ctdidose_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class Ctdihead_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Ctdihead_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Ctdihead_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Ctdihead_resultsProperties":
+        return self._props
+
+
+class Ctdihead_resultsViewer(Ctdihead_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Ctdihead_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class CustomerAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Customer")
+        self._properties: typing.Set[str] = set([ "CustomerName",  "CustomerID",  "HospitalName",  "Street",  "StreetNumber",  "ZipCode",  "City",  "District",  "Country",  "CustomerPhoneNumber", ])
+        self._props = CustomerProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "CustomerProperties":
+        return self._props
+
+
+class CustomerViewer(CustomerAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class CustomerProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def CustomerName(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("CustomerName"))
+
+    @property
+    def CustomerID(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("CustomerID"))
+
+    @property
+    def HospitalName(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("HospitalName"))
+
+    @property
+    def Street(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Street"))
+
+    @property
+    def StreetNumber(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("StreetNumber"))
+
+    @property
+    def ZipCode(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("ZipCode"))
+
+    @property
+    def City(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("City"))
+
+    @property
+    def District(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("District"))
+
+    @property
+    def Country(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Country"))
+
+    @property
+    def CustomerPhoneNumber(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("CustomerPhoneNumber"))
+
+    
+
+class DemographicalDataAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("DemographicalData")
+        self._properties: typing.Set[str] = set([ "customer",  "system",  "service", ])
+        self._props = DemographicalDataProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "DemographicalDataProperties":
+        return self._props
+
+
+class DemographicalDataViewer(DemographicalDataAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class DemographicalDataProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def customer(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("customer"))
+
+    @property
+    def system(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("system"))
+
+    @property
+    def service(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("service"))
+
+    
+
+class DescriptionAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Description")
+        self._properties: typing.Set[str] = set([ "description", ])
+        self._props = DescriptionProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "DescriptionProperties":
+        return self._props
+
+
+class DescriptionViewer(DescriptionAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class DescriptionProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    
+
+class Homogeneity_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Homogeneity_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Homogeneity_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Homogeneity_resultsProperties":
+        return self._props
+
+
+class Homogeneity_resultsViewer(Homogeneity_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Homogeneity_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class IndiceAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Indice")
+        self._properties: typing.Set[str] = set([ "name", ])
+        self._props = IndiceProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "IndiceProperties":
+        return self._props
+
+
+class IndiceViewer(IndiceAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class IndiceProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def name(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("name"))
+
+    
+
+class Lightmarker_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Lightmarker_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "modedescription",  "result",  "tolerance",  "status", ])
+        self._props = Lightmarker_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Lightmarker_resultsProperties":
+        return self._props
+
+
+class Lightmarker_resultsViewer(Lightmarker_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Lightmarker_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def modedescription(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("modedescription"))
+
+    @property
+    def result(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("result"))
+
+    @property
+    def tolerance(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("tolerance"))
+
+    @property
+    def status(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("status"))
+
+    
+
+class Mtf_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Mtf_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Mtf_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Mtf_resultsProperties":
+        return self._props
+
+
+class Mtf_resultsViewer(Mtf_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Mtf_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class Noise_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Noise_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Noise_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Noise_resultsProperties":
+        return self._props
+
+
+class Noise_resultsViewer(Noise_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Noise_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class ParameterAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Parameter")
+        self._properties: typing.Set[str] = set([ "metric",  "value", ])
+        self._props = ParameterProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ParameterProperties":
+        return self._props
+
+
+class ParameterViewer(ParameterAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ParameterProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def metric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("metric"))
+
+    @property
+    def value(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("value"))
+
+    
+
+class ResultAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Result")
+        self._properties: typing.Set[str] = set([ "metric",  "value",  "tolerance", ])
+        self._props = ResultProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ResultProperties":
+        return self._props
+
+
+class ResultViewer(ResultAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ResultProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def metric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("metric"))
+
+    @property
+    def value(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("value"))
+
+    @property
+    def tolerance(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("tolerance"))
+
+    
+
+class ResultwithReferenceAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("ResultwithReference")
+        self._properties: typing.Set[str] = set([ "metric",  "value",  "tolerance",  "reference", ])
+        self._props = ResultwithReferenceProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ResultwithReferenceProperties":
+        return self._props
+
+
+class ResultwithReferenceViewer(ResultwithReferenceAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ResultwithReferenceProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def metric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("metric"))
+
+    @property
+    def value(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("value"))
+
+    @property
+    def tolerance(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("tolerance"))
+
+    @property
+    def reference(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("reference"))
+
+    
+
+class ResultwithStatusAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("ResultwithStatus")
+        self._properties: typing.Set[str] = set([ "metric",  "value",  "tolerance",  "status", ])
+        self._props = ResultwithStatusProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ResultwithStatusProperties":
+        return self._props
+
+
+class ResultwithStatusViewer(ResultwithStatusAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ResultwithStatusProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def metric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("metric"))
+
+    @property
+    def value(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("value"))
+
+    @property
+    def tolerance(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("tolerance"))
+
+    @property
+    def status(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("status"))
+
+    
+
+class ResumeAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Resume")
+        self._properties: typing.Set[str] = set([ "name",  "email",  "experience",  "skills", ])
+        self._props = ResumeProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ResumeProperties":
+        return self._props
+
+
+class ResumeViewer(ResumeAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ResumeProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def name(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("name"))
+
+    @property
+    def email(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("email"))
+
+    @property
+    def experience(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("experience"))
+
+    @property
+    def skills(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("skills"))
+
+    
+
+class Sagitalcoronal_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Sagitalcoronal_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "modedescription",  "result",  "tolerance",  "status", ])
+        self._props = Sagitalcoronal_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Sagitalcoronal_resultsProperties":
+        return self._props
+
+
+class Sagitalcoronal_resultsViewer(Sagitalcoronal_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Sagitalcoronal_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def modedescription(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("modedescription"))
+
+    @property
+    def result(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("result"))
+
+    @property
+    def tolerance(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("tolerance"))
+
+    @property
+    def status(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("status"))
+
+    
+
+class SerialNumberAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("SerialNumber")
+        self._properties: typing.Set[str] = set([ "Component",  "serialNumber",  "RevisionLevel", ])
+        self._props = SerialNumberProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "SerialNumberProperties":
+        return self._props
+
+
+class SerialNumberViewer(SerialNumberAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class SerialNumberProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def Component(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Component"))
+
+    @property
+    def serialNumber(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("serialNumber"))
+
+    @property
+    def RevisionLevel(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("RevisionLevel"))
+
+    
+
+class ServiceAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Service")
+        self._properties: typing.Set[str] = set([ "TesterName",  "ServiceCenterName",  "Street",  "StreetNumber",  "ZipCode",  "City",  "District",  "Country",  "Phone",  "Fax",  "Email", ])
+        self._props = ServiceProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ServiceProperties":
+        return self._props
+
+
+class ServiceViewer(ServiceAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ServiceProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def TesterName(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("TesterName"))
+
+    @property
+    def ServiceCenterName(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("ServiceCenterName"))
+
+    @property
+    def Street(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Street"))
+
+    @property
+    def StreetNumber(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("StreetNumber"))
+
+    @property
+    def ZipCode(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("ZipCode"))
+
+    @property
+    def City(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("City"))
+
+    @property
+    def District(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("District"))
+
+    @property
+    def Country(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Country"))
+
+    @property
+    def Phone(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Phone"))
+
+    @property
+    def Fax(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Fax"))
+
+    @property
+    def Email(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Email"))
+
+    
+
+class SliceAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Slice")
+        self._properties: typing.Set[str] = set([ "name",  "Center",  "Diff3",  "Diff6",  "Diff9",  "Diff12", ])
+        self._props = SliceProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "SliceProperties":
+        return self._props
+
+
+class SliceViewer(SliceAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class SliceProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def name(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("name"))
+
+    @property
+    def Center(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Center"))
+
+    @property
+    def Diff3(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Diff3"))
+
+    @property
+    def Diff6(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Diff6"))
+
+    @property
+    def Diff9(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Diff9"))
+
+    @property
+    def Diff12(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Diff12"))
+
+    
+
+class Slice_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Slice_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Slice_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Slice_resultsProperties":
+        return self._props
+
+
+class Slice_resultsViewer(Slice_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Slice_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class SummaryAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Summary")
+        self._properties: typing.Set[str] = set([ "Function",  "Starttime",  "Result", ])
+        self._props = SummaryProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "SummaryProperties":
+        return self._props
+
+
+class SummaryViewer(SummaryAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class SummaryProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def Function(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Function"))
+
+    @property
+    def Starttime(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Starttime"))
+
+    @property
+    def Result(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Result"))
+
+    
+
+class SystemAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("System")
+        self._properties: typing.Set[str] = set([ "ProductName",  "MaterialNumber",  "SerialNumber",  "EquipmentNumber",  "Modality",  "HandedOverDate",  "SoftwareVersion", ])
+        self._props = SystemProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "SystemProperties":
+        return self._props
+
+
+class SystemViewer(SystemAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class SystemProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def ProductName(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("ProductName"))
+
+    @property
+    def MaterialNumber(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("MaterialNumber"))
+
+    @property
+    def SerialNumber(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("SerialNumber"))
+
+    @property
+    def EquipmentNumber(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("EquipmentNumber"))
+
+    @property
+    def Modality(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Modality"))
+
+    @property
+    def HandedOverDate(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("HandedOverDate"))
+
+    @property
+    def SoftwareVersion(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("SoftwareVersion"))
+
+    
+
+class TableAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Table")
+        self._properties: typing.Set[str] = set([ "name",  "Continous",  "Stepwise", ])
+        self._props = TableProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TableProperties":
+        return self._props
+
+
+class TableViewer(TableAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TableProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def name(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("name"))
+
+    @property
+    def Continous(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Continous"))
+
+    @property
+    def Stepwise(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Stepwise"))
+
+    
+
+class Table_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Table_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Table_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Table_resultsProperties":
+        return self._props
+
+
+class Table_resultsViewer(Table_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Table_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class TestAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Test")
+        self._properties: typing.Set[str] = set([ "test_name",  "tipo",  "description",  "last_calibration",  "Equipment",  "parameters",  "results", ])
+        self._props = TestProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestProperties":
+        return self._props
+
+
+class TestViewer(TestAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def test_name(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("test_name"))
+
+    @property
+    def tipo(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("tipo"))
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def last_calibration(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("last_calibration"))
+
+    @property
+    def Equipment(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Equipment"))
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def results(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("results"))
+
+    
+
+class TestData_contrastAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_contrast")
+        self._properties: typing.Set[str] = set([ "body", ])
+        self._props = TestData_contrastProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_contrastProperties":
+        return self._props
+
+
+class TestData_contrastViewer(TestData_contrastAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_contrastProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def body(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("body"))
+
+    
+
+class TestData_ctdibodyAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_ctdibody")
+        self._properties: typing.Set[str] = set([ "body",  "bodypediatric", ])
+        self._props = TestData_ctdibodyProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_ctdibodyProperties":
+        return self._props
+
+
+class TestData_ctdibodyViewer(TestData_ctdibodyAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_ctdibodyProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def body(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("body"))
+
+    @property
+    def bodypediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("bodypediatric"))
+
+    
+
+class TestData_ctdidoseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_ctdidose")
+        self._properties: typing.Set[str] = set([ "body",  "bodypediatric",  "head",  "headpediatric", ])
+        self._props = TestData_ctdidoseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_ctdidoseProperties":
+        return self._props
+
+
+class TestData_ctdidoseViewer(TestData_ctdidoseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_ctdidoseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def body(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("body"))
+
+    @property
+    def bodypediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("bodypediatric"))
+
+    @property
+    def head(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("head"))
+
+    @property
+    def headpediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("headpediatric"))
+
+    
+
+class TestData_ctdiheadAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_ctdihead")
+        self._properties: typing.Set[str] = set([ "head",  "headpediatric", ])
+        self._props = TestData_ctdiheadProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_ctdiheadProperties":
+        return self._props
+
+
+class TestData_ctdiheadViewer(TestData_ctdiheadAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_ctdiheadProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def head(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("head"))
+
+    @property
+    def headpediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("headpediatric"))
+
+    
+
+class TestData_homogeneityAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_homogeneity")
+        self._properties: typing.Set[str] = set([ "bodypediatric",  "head",  "headpediatric",  "body", ])
+        self._props = TestData_homogeneityProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_homogeneityProperties":
+        return self._props
+
+
+class TestData_homogeneityViewer(TestData_homogeneityAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_homogeneityProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def bodypediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("bodypediatric"))
+
+    @property
+    def head(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("head"))
+
+    @property
+    def headpediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("headpediatric"))
+
+    @property
+    def body(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("body"))
+
+    
+
+class TestData_mtfAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_mtf")
+        self._properties: typing.Set[str] = set([ "bodypediatric",  "head",  "headpediatric",  "body", ])
+        self._props = TestData_mtfProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_mtfProperties":
+        return self._props
+
+
+class TestData_mtfViewer(TestData_mtfAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_mtfProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def bodypediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("bodypediatric"))
+
+    @property
+    def head(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("head"))
+
+    @property
+    def headpediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("headpediatric"))
+
+    @property
+    def body(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("body"))
+
+    
+
+class TestData_noiseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_noise")
+        self._properties: typing.Set[str] = set([ "bodypediatric",  "head",  "headpediatric",  "body", ])
+        self._props = TestData_noiseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_noiseProperties":
+        return self._props
+
+
+class TestData_noiseViewer(TestData_noiseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_noiseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def bodypediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("bodypediatric"))
+
+    @property
+    def head(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("head"))
+
+    @property
+    def headpediatric(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("headpediatric"))
+
+    @property
+    def body(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("body"))
+
+    
+
+class TestData_sliceAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_slice")
+        self._properties: typing.Set[str] = set([ "body",  "head", ])
+        self._props = TestData_sliceProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_sliceProperties":
+        return self._props
+
+
+class TestData_sliceViewer(TestData_sliceAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_sliceProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def body(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("body"))
+
+    @property
+    def head(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("head"))
+
+    
+
+class TestData_tableAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_table")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = TestData_tableProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_tableProperties":
+        return self._props
+
+
+class TestData_tableViewer(TestData_tableAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_tableProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class TestData_tubeAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("TestData_tube")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = TestData_tubeProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TestData_tubeProperties":
+        return self._props
+
+
+class TestData_tubeViewer(TestData_tubeAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TestData_tubeProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class ToleranceAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Tolerance")
+        self._properties: typing.Set[str] = set([ "lower_bound",  "upper_bound", ])
+        self._props = ToleranceProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ToleranceProperties":
+        return self._props
+
+
+class ToleranceViewer(ToleranceAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ToleranceProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def lower_bound(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("lower_bound"))
+
+    @property
+    def upper_bound(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("upper_bound"))
+
+    
+
+class Topogram_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Topogram_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "modedescription",  "result",  "tolerance",  "status", ])
+        self._props = Topogram_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Topogram_resultsProperties":
+        return self._props
+
+
+class Topogram_resultsViewer(Topogram_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Topogram_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def modedescription(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("modedescription"))
+
+    @property
+    def result(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("result"))
+
+    @property
+    def tolerance(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("tolerance"))
+
+    @property
+    def status(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("status"))
+
+    
+
+class TubeAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Tube")
+        self._properties: typing.Set[str] = set([ "Voltage",  "Current",  "Result",  "status", ])
+        self._props = TubeProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "TubeProperties":
+        return self._props
+
+
+class TubeViewer(TubeAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class TubeProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def Voltage(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Voltage"))
+
+    @property
+    def Current(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Current"))
+
+    @property
+    def Result(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("Result"))
+
+    @property
+    def status(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("status"))
+
+    
+
+class Tube_resultsAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Tube_results")
+        self._properties: typing.Set[str] = set([ "description",  "commonParameters",  "testdata", ])
+        self._props = Tube_resultsProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Tube_resultsProperties":
+        return self._props
+
+
+class Tube_resultsViewer(Tube_resultsAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Tube_resultsProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def description(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("description"))
+
+    @property
+    def commonParameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("commonParameters"))
+
+    @property
+    def testdata(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("testdata"))
+
+    
+
+class Typicalbodymode_contrastAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodymode_contrast")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodymode_contrastProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodymode_contrastProperties":
+        return self._props
+
+
+class Typicalbodymode_contrastViewer(Typicalbodymode_contrastAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodymode_contrastProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodymode_ctdibodyAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodymode_ctdibody")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodymode_ctdibodyProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodymode_ctdibodyProperties":
+        return self._props
+
+
+class Typicalbodymode_ctdibodyViewer(Typicalbodymode_ctdibodyAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodymode_ctdibodyProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodymode_ctdidoseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodymode_ctdidose")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodymode_ctdidoseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodymode_ctdidoseProperties":
+        return self._props
+
+
+class Typicalbodymode_ctdidoseViewer(Typicalbodymode_ctdidoseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodymode_ctdidoseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodymode_homogeneityAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodymode_homogeneity")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultadogeneral",  "resultados", ])
+        self._props = Typicalbodymode_homogeneityProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodymode_homogeneityProperties":
+        return self._props
+
+
+class Typicalbodymode_homogeneityViewer(Typicalbodymode_homogeneityAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodymode_homogeneityProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultadogeneral(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultadogeneral"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodymode_mtfAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodymode_mtf")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodymode_mtfProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodymode_mtfProperties":
+        return self._props
+
+
+class Typicalbodymode_mtfViewer(Typicalbodymode_mtfAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodymode_mtfProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodymode_noiseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodymode_noise")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodymode_noiseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodymode_noiseProperties":
+        return self._props
+
+
+class Typicalbodymode_noiseViewer(Typicalbodymode_noiseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodymode_noiseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodymode_sliceAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodymode_slice")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodymode_sliceProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodymode_sliceProperties":
+        return self._props
+
+
+class Typicalbodymode_sliceViewer(Typicalbodymode_sliceAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodymode_sliceProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodypediatricmode_ctdibodyAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodypediatricmode_ctdibody")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodypediatricmode_ctdibodyProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodypediatricmode_ctdibodyProperties":
+        return self._props
+
+
+class Typicalbodypediatricmode_ctdibodyViewer(Typicalbodypediatricmode_ctdibodyAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodypediatricmode_ctdibodyProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodypediatricmode_ctdidoseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodypediatricmode_ctdidose")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodypediatricmode_ctdidoseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodypediatricmode_ctdidoseProperties":
+        return self._props
+
+
+class Typicalbodypediatricmode_ctdidoseViewer(Typicalbodypediatricmode_ctdidoseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodypediatricmode_ctdidoseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodypediatricmode_homogeneityAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodypediatricmode_homogeneity")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultadogeneral",  "resultados", ])
+        self._props = Typicalbodypediatricmode_homogeneityProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodypediatricmode_homogeneityProperties":
+        return self._props
+
+
+class Typicalbodypediatricmode_homogeneityViewer(Typicalbodypediatricmode_homogeneityAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodypediatricmode_homogeneityProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultadogeneral(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultadogeneral"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodypediatricmode_mtfAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodypediatricmode_mtf")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodypediatricmode_mtfProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodypediatricmode_mtfProperties":
+        return self._props
+
+
+class Typicalbodypediatricmode_mtfViewer(Typicalbodypediatricmode_mtfAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodypediatricmode_mtfProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalbodypediatricmode_noiseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalbodypediatricmode_noise")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalbodypediatricmode_noiseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalbodypediatricmode_noiseProperties":
+        return self._props
+
+
+class Typicalbodypediatricmode_noiseViewer(Typicalbodypediatricmode_noiseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalbodypediatricmode_noiseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalheadmode_ctdidoseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalheadmode_ctdidose")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalheadmode_ctdidoseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalheadmode_ctdidoseProperties":
+        return self._props
+
+
+class Typicalheadmode_ctdidoseViewer(Typicalheadmode_ctdidoseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalheadmode_ctdidoseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalheadmode_ctdiheadAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalheadmode_ctdihead")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalheadmode_ctdiheadProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalheadmode_ctdiheadProperties":
+        return self._props
+
+
+class Typicalheadmode_ctdiheadViewer(Typicalheadmode_ctdiheadAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalheadmode_ctdiheadProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalheadmode_homogeneityAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalheadmode_homogeneity")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultadogeneral",  "resultados", ])
+        self._props = Typicalheadmode_homogeneityProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalheadmode_homogeneityProperties":
+        return self._props
+
+
+class Typicalheadmode_homogeneityViewer(Typicalheadmode_homogeneityAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalheadmode_homogeneityProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultadogeneral(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultadogeneral"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalheadmode_mtfAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalheadmode_mtf")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalheadmode_mtfProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalheadmode_mtfProperties":
+        return self._props
+
+
+class Typicalheadmode_mtfViewer(Typicalheadmode_mtfAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalheadmode_mtfProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalheadmode_noiseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalheadmode_noise")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalheadmode_noiseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalheadmode_noiseProperties":
+        return self._props
+
+
+class Typicalheadmode_noiseViewer(Typicalheadmode_noiseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalheadmode_noiseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalheadmode_sliceAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalheadmode_slice")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalheadmode_sliceProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalheadmode_sliceProperties":
+        return self._props
+
+
+class Typicalheadmode_sliceViewer(Typicalheadmode_sliceAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalheadmode_sliceProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalpediatricheadmode_ctdidoseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalpediatricheadmode_ctdidose")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalpediatricheadmode_ctdidoseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalpediatricheadmode_ctdidoseProperties":
+        return self._props
+
+
+class Typicalpediatricheadmode_ctdidoseViewer(Typicalpediatricheadmode_ctdidoseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalpediatricheadmode_ctdidoseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalpediatricheadmode_ctdiheadAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalpediatricheadmode_ctdihead")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalpediatricheadmode_ctdiheadProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalpediatricheadmode_ctdiheadProperties":
+        return self._props
+
+
+class Typicalpediatricheadmode_ctdiheadViewer(Typicalpediatricheadmode_ctdiheadAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalpediatricheadmode_ctdiheadProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalpediatricheadmode_homogeneityAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalpediatricheadmode_homogeneity")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultadogeneral",  "resultados", ])
+        self._props = Typicalpediatricheadmode_homogeneityProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalpediatricheadmode_homogeneityProperties":
+        return self._props
+
+
+class Typicalpediatricheadmode_homogeneityViewer(Typicalpediatricheadmode_homogeneityAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalpediatricheadmode_homogeneityProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultadogeneral(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultadogeneral"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalpediatricheadmode_mtfAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalpediatricheadmode_mtf")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalpediatricheadmode_mtfProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalpediatricheadmode_mtfProperties":
+        return self._props
+
+
+class Typicalpediatricheadmode_mtfViewer(Typicalpediatricheadmode_mtfAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalpediatricheadmode_mtfProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class Typicalpediatricheadmode_noiseAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("Typicalpediatricheadmode_noise")
+        self._properties: typing.Set[str] = set([ "parameters",  "resultados", ])
+        self._props = Typicalpediatricheadmode_noiseProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "Typicalpediatricheadmode_noiseProperties":
+        return self._props
+
+
+class Typicalpediatricheadmode_noiseViewer(Typicalpediatricheadmode_noiseAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class Typicalpediatricheadmode_noiseProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def parameters(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("parameters"))
+
+    @property
+    def resultados(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("resultados"))
+
+    
+
+class ValueWithUnitAst:
+    def __init__(self, tb: _TypeBuilder):
+        _tb = tb._tb # type: ignore (we know how to use this private attribute)
+        self._bldr = _tb.class_("ValueWithUnit")
+        self._properties: typing.Set[str] = set([ "value",  "unit", ])
+        self._props = ValueWithUnitProperties(self._bldr, self._properties)
+
+    def type(self) -> FieldType:
+        return self._bldr.field()
+
+    @property
+    def props(self) -> "ValueWithUnitProperties":
+        return self._props
+
+
+class ValueWithUnitViewer(ValueWithUnitAst):
+    def __init__(self, tb: _TypeBuilder):
+        super().__init__(tb)
+
+    
+    def list_properties(self) -> typing.List[typing.Tuple[str, ClassPropertyViewer]]:
+        return [(name, ClassPropertyViewer(self._bldr.property(name))) for name in self._properties]
+
+
+
+class ValueWithUnitProperties:
+    def __init__(self, bldr: ClassBuilder, properties: typing.Set[str]):
+        self.__bldr = bldr
+        self.__properties = properties
+
+    
+
+    @property
+    def value(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("value"))
+
+    @property
+    def unit(self) -> ClassPropertyViewer:
+        return ClassPropertyViewer(self.__bldr.property("unit"))
+
+    
 
 
 

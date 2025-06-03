@@ -2,7 +2,7 @@
 #
 #  Welcome to Baml! To use this generated code, please run the following:
 #
-#  $ pip install baml
+#  $ pip install baml-py
 #
 ###############################################################################
 
@@ -15,8 +15,11 @@
 # fmt: off
 import baml_py
 from enum import Enum
+
 from pydantic import BaseModel, ConfigDict
-from typing import Dict, Generic, List, Literal, Optional, TypeVar, Union, TypeAlias
+
+from typing_extensions import TypeAlias, Literal
+from typing import Dict, Generic, List, Optional, TypeVar, Union
 
 
 T = TypeVar('T')
@@ -26,7 +29,6 @@ class Check(BaseModel):
     name: str
     expression: str
     status: str
-
 class Checked(BaseModel, Generic[T,CheckName]):
     value: T
     checks: Dict[CheckName, Check]

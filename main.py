@@ -88,16 +88,16 @@ def ObtainJSON_file(file, pruebas_path='files/llave.json'):
     output = {}
     with open(pruebas_path, 'r') as f:
         pruebas = json.load(f)
-
+    print(pruebas)
     texto = pdf2text(file)
     index = dict(b.CTRT_Indice(texto))
-    print(index)
     constancy=b.CTRT_Constancy_test(texto)
     assert isinstance(constancy, Constancy)
     output["Constancy"] = json.loads(constancy.model_dump_json())
     #for prueba in pruebas:
     for prueba in index['name']:
         # Apply the function of b called prueba to texto
+        print(prueba)
         a = getattr(b, pruebas[prueba]["test"])(texto)
         # Parse the JSON string returned by model_dump_json()
         # Append to output the parsed dictionary
@@ -105,6 +105,7 @@ def ObtainJSON_file(file, pruebas_path='files/llave.json'):
         #print(prueba, expected_type)
         assert isinstance(a, expected_type)
         output[prueba] = json.loads(a.model_dump_json())
+        #print('eo')
 
     with open('output.json', 'w') as f:
         json.dump(output, f, indent=4)
@@ -112,13 +113,14 @@ def ObtainJSON_file(file, pruebas_path='files/llave.json'):
     return None
 
 def main():
-   #listarfunciones()
+    #listarfunciones()
     #SacarJSON()
     #a=pdf2text('files/CTRT.pdf')
     # save the resume to a markdown file
     #with open('CTRT.txt', 'w') as f:
         #f.write(a)
     ObtainJSON_file('files/kaka.pdf')
+    #ObtainJSON('files/kaka.pdf')
     return None
 
 if __name__ == '__main__':
